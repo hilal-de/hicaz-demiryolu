@@ -1,0 +1,45 @@
+name: Tara ve yayınla
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: tara
+  cancel-in-progress: false
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+      - run: node bot/run.mjs
+        env:
+          APP_KEYS: ${{ secrets.APP_KEYS }}
+      - name: Arşive kaydet
+        run: |
+          git config user.name "Hicaz Demiryolu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/data store
+          git diff --cached --quiet || { git commit -qm "Tarama: $(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M')"; git pull -q --rebase; git push -q; }
+      - name: Site açık mı
+        id: site
+        run: echo "acik=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/configure-pages@v5
+        if: steps.site.outputs.acik == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.site.outputs.acik == 'true'
+        with: { path: app }
+      - uses: actions/deploy-pages@v4
+        if: steps.site.outputs.acik == 'true'

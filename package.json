@@ -1,0 +1,7 @@
+{
+  "name": "hicaz-demiryolu",
+  "private": true,
+  "type": "module",
+  "scripts": { "scan": "node bot/run.mjs", "test": "node --test bot/*.test.mjs" },
+  "dependencies": { "web-push": "3.6.7" }
+}

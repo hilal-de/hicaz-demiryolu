@@ -1,0 +1,63 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { webcrypto as wc } from 'node:crypto';
+import { relevant, countries, topics } from './classify.mjs';
+import { parseRss } from './sources.mjs';
+import { merge, worthPush, eveningMessage, istanbul } from './run.mjs';
+import { unseal, validSub } from './push.mjs';
+import { seal } from '../app/seal.js';
+
+const NOW = Date.parse('2026-12-24T12:00:00Z');
+const item = (o) => ({ title: 'Hicaz Demiryolu yeniden canlanıyor', url: 'https://a.tr/1', source: 'A', lang: 'tr', exact: true, date: '2026-12-24T10:00:00Z', ...o });
+
+test('ilgili ve ilgisiz başlıkları ayırır', () => {
+  for (const t of ['HİCAZ DEMİRYOLU için imzalar atıldı', 'Hicaz Demir Yolu Müzesi açıldı', 'Hejaz Railway revival gains pace', 'Historic Hijaz railway station reopens', 'إحياء سكة حديد الحجاز بين الأردن وسوريا', 'الخط الحديدي الحجازي الأردني ينظم رحلات سياحية', 'قطار الحجاز يعود'])
+    assert.ok(relevant(t, '', false), t);
+  for (const t of ['Hicaz mutfağından tarifler', 'Hicaz makamında konser', 'طقس الحجاز اليوم', 'London train strike']) assert.ok(!relevant(t, '', false), t);
+  assert.ok(relevant('Türkiye-Suriye demiryolu hattı için protokol', '', true));
+  assert.ok(!relevant('Osmanlı tarihinde bugün', '', true));
+});
+test('ülke ve konu etiketleri', () => {
+  assert.deepEqual(countries('وزارة النقل الأردنية وسوريا', ''), ['SY', 'JO']);
+  assert.deepEqual(countries('Hicaz Demiryolu', '', 'https://x.com.tr/a', 'tr'), ['TR']);
+  assert.ok(topics('Ulaştırma Bakanı: 30 milyon dolar bütçe ayrıldı').includes('bakanlik'));
+  assert.ok(topics('Ulaştırma Bakanı: 30 milyon dolar bütçe ayrıldı').includes('fon'));
+  assert.deepEqual(topics('Hicaz Demiryolu'), ['haber']);
+  assert.ok(topics('رحلات سياحية').includes('turizm'));
+});
+test('RSS okur', () => {
+  const [r] = parseRss('<rss><item><title>A &amp; B &#39;x&#39; - AA</title><link>https://n/1?a=1&amp;b=2</link><pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate><description>&lt;a href="x"&gt;m&lt;/a&gt;</description><source url="x">AA</source></item></rss>');
+  assert.deepEqual([r.title, r.url, r.desc, r.source], ["A & B 'x' - AA", 'https://n/1?a=1&b=2', 'm', 'AA']);
+});
+test('tekrarları birleştirir, arşivi silmez', () => {
+  const feed = [];
+  assert.equal(merge(feed, [item(), item({ url: 'https://b.tr/2', source: 'B', title: 'Hicaz Demiryolu yeniden canlanıyor!' })], NOW).length, 1);
+  assert.equal(merge(feed, [item({ url: 'https://c.tr/3', source: 'C', title: 'Tarihi Hicaz Demiryolu yeniden canlanıyor' })], NOW).length, 0);
+  assert.equal(feed[0].also.length, 2);
+  assert.equal(merge(feed, [item(), item({ url: 'https://c.tr/3', source: 'C', title: 'Tarihi Hicaz Demiryolu yeniden canlanıyor' })], NOW).length, 0);
+  assert.equal(feed[0].also.length, 2);
+  assert.equal(merge(feed, [item({ url: 'javascript:alert(1)', title: 'Hicaz Demiryolu kötü link' })], NOW).length, 0);
+  assert.equal(merge(feed, [item({ url: 'https://d.tr/9', title: 'Hicaz Demiryolu müzesinde sergi', date: '2025-01-01' })], NOW).length, 1);
+  assert.equal(feed.length, 2);
+  assert.ok(!worthPush(feed[1], NOW)); assert.ok(worthPush(feed[0], NOW));
+});
+test('akşam mesajı', () => {
+  const ist = { day: '2026-12-24', hour: 21 };
+  assert.equal(eveningMessage({ okDay: ist.day }, [], { ...ist, hour: 20 }), null);
+  assert.equal(eveningMessage({ okDay: ist.day }, [], ist).kind, 'yok');
+  assert.equal(eveningMessage({ okDay: 'dün' }, [], ist).kind, 'hata');
+  assert.equal(eveningMessage({ okDay: ist.day }, [{ day: ist.day, kind: 'haber' }], ist), null);
+  assert.equal(eveningMessage({ okDay: ist.day, evening: ist.day }, [], ist), null);
+  assert.deepEqual(istanbul(new Date('2026-12-24T18:07:00Z')), ist);
+});
+test('abonelik telefonda şifrelenir, yalnızca özel anahtarla açılır', async () => {
+  const gen = () => wc.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveKey']);
+  const kp = await gen(), other = await gen();
+  const pub = Buffer.from(await wc.subtle.exportKey('raw', kp.publicKey)).toString('base64url');
+  const sub = { endpoint: 'https://web.push.apple.com/abc', keys: { p256dh: 'x', auth: 'y' } };
+  const s = await seal(sub, pub);
+  assert.ok(s.length < 4000 && !s.includes('apple'));
+  assert.deepEqual(await unseal(s, await wc.subtle.exportKey('jwk', kp.privateKey)), sub);
+  await assert.rejects(unseal(s, await wc.subtle.exportKey('jwk', other.privateKey)));
+  assert.ok(validSub(sub)); assert.ok(!validSub({ ...sub, endpoint: 'https://evil.example/x' }));
+});

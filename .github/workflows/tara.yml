@@ -16,6 +16,9 @@ jobs:
   tara:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -43,4 +46,5 @@ jobs:
         if: steps.site.outputs.acik == 'true'
         with: { path: app }
       - uses: actions/deploy-pages@v4
+        id: yayin
         if: steps.site.outputs.acik == 'true'

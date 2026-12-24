@@ -2,14 +2,14 @@
 const UA = 'HicazDemiryolu/1.0';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(url, type = 'text') {
+async function get(url, type = 'text', tries = 2) {
   let last;
-  for (let i = 0; i < 2; i++) {
+  for (let i = 0; i < tries; i++) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(25000) });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return await r[type]();
-    } catch (e) { last = e; await sleep(3000); }
+    } catch (e) { last = e; if (i + 1 < tries) await sleep(3000); }
   }
   throw last;
 }
@@ -126,7 +126,7 @@ export async function translate(text, lang) {
   if (!text || lang === 'tr') return text;
   const from = lang === 'ar' ? 'ar' : 'en';
   try {
-    const j = await get(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text.slice(0, 450))}&langpair=${from}%7Ctr`, 'json');
+    const j = await get(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text.slice(0, 450))}&langpair=${from}%7Ctr`, 'json', 1);
     const t = j.responseData?.translatedText;
     if (Number(j.responseStatus) === 200 && t && !/MYMEMORY WARNING/i.test(t)) return decode(t);
   } catch { /* sıradaki */ }

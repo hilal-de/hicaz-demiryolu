@@ -70,10 +70,14 @@ async function main() {
   if (health['Google Haberler'].ok || health['Bing Haberler'].ok || health.GDELT.ok) state.okDay = ist.day;
 
   const added = merge(feed, raw);
-  for (const x of feed.filter((x) => x.lang !== 'tr' && !x.tr).slice(0, first ? 250 : 60)) {
+  // Çeviri en çok 4 dakika sürer, kalanlar sonraki taramada tamamlanır
+  const until = Date.now() + 240e3;
+  const todo = feed.filter((x) => x.lang !== 'tr' && !x.tr);
+  const work = async () => { for (let x; Date.now() < until && (x = todo.shift());) {
     const t = await translate(x.title, x.lang); if (t) x.tr = t;
     if (t && x.desc && x.topics[0] !== 'akademik') x.descTr = (await translate(x.desc, x.lang)) || undefined;
-  }
+  } };
+  await Promise.all([work(), work(), work(), work()]);
   console.log(`${raw.length} kayıt okundu, ${added.length} yeni, arşivde ${feed.length}`);
 
   if (keys) {

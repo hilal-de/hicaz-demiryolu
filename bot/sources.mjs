@@ -121,17 +121,18 @@ export const SOURCES = {
   },
 };
 
-// Türkçeye çeviri: önce MyMemory, olmazsa Google. İkisi de olmazsa null (özgün başlık gösterilir).
+// Türkçeye çeviri: önce Google, olmazsa MyMemory. İkisi de olmazsa null (özgün başlık gösterilir).
+// MyMemory kullanıcıların eski çevirilerini de döndürür ve bunlar alakasız çıkabiliyor, bu yüzden yalnızca makine çevirisi alınır.
 export async function translate(text, lang) {
   if (!text || lang === 'tr') return text;
-  const from = lang === 'ar' ? 'ar' : 'en';
-  try {
-    const j = await get(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text.slice(0, 450))}&langpair=${from}%7Ctr`, 'json', 1);
-    const t = j.responseData?.translatedText;
-    if (Number(j.responseStatus) === 200 && t && !/MYMEMORY WARNING/i.test(t)) return decode(t);
-  } catch { /* sıradaki */ }
+  const from = lang === 'ar' ? 'ar' : 'auto';
   try {
     const j = await get(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=${from}&tl=tr&dt=t&q=${encodeURIComponent(text.slice(0, 900))}`, 'json');
-    return j[0].map((x) => x[0]).join('') || null;
+    const t = j[0].map((x) => x[0]).join('').trim();
+    if (t) return t;
+  } catch { /* sıradaki */ }
+  try {
+    const j = await get(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text.slice(0, 450))}&langpair=${lang === 'ar' ? 'ar' : 'en'}%7Ctr`, 'json', 1);
+    return decode(j.matches?.find((m) => /^MT/.test(m['created-by']))?.translation || '') || null;
   } catch { return null; }
 }

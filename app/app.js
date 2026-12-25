@@ -158,10 +158,9 @@ async function resend() {
 }
 function pushCard(st) {
   if (st === 'kapali') return h('section', { class: 'card call' }, h('p', {}, h('b', {}, 'Bildirimleri aç'), h('br'), 'Yeni gelişme olunca telefonuna düşsün.'), btn('Aç', enablePush, 'btn', 'zil'));
-  if (st === 'bekliyor') return h('section', { class: 'card call col' },
-    S.subErr ? h('p', {}, h('b', {}, 'Bildirim kaydı gönderilemedi'), h('br'), 'Yeniden dene. Yine olmazsa kayıt kodunu uygulamayı kurana gönder.', h('br'), h('small', {}, S.subErr))
-      : h('p', {}, h('b', {}, 'Bildirimler hazırlanıyor'), h('br'), 'Onay bildirimi yaklaşık bir saat içinde gelir. Gelmezse kayıt kodunu uygulamayı kurana gönder.'),
-    h('div', { class: 'row' }, S.subErr && btn('Yeniden dene', enablePush), btn('Kodu gönder', shareCode, 'btn quiet')));
+  if (st === 'bekliyor' && S.subErr) return h('section', { class: 'card call col' },
+    h('p', {}, h('b', {}, 'Bildirim kaydı gönderilemedi'), h('br'), 'Yeniden dene. Yine olmazsa kayıt kodunu uygulamayı kurana gönder.', h('br'), h('small', {}, S.subErr)),
+    h('div', { class: 'row' }, btn('Yeniden dene', enablePush), btn('Kodu gönder', shareCode, 'btn quiet')));
   if (st === 'red') return h('section', { class: 'card call' }, h('p', {}, h('b', {}, 'Bildirimler kapalı'), h('br'), 'Telefonda Ayarlar, Bildirimler, Hicaz yolundan izin ver.'));
   return null;
 }
@@ -334,8 +333,8 @@ async function settings() {
       S.books = await db.all('books'); S.notes = await db.all('notes'); sheet.close(); render(); toast(`${books.length} kitap ve ${notes.length} not geri yüklendi`);
     } catch { toast('Bu dosya bir Hicaz yedeği değil'); }
   });
-  const label = { acik: 'Açık. Bu telefon kayıtlı.', bekliyor: 'Kayıt bekleniyor. Onay bildirimi yaklaşık bir saat içinde gelir.', kapali: 'Kapalı.', red: 'Telefon ayarlarından engellenmiş.', yok: 'Uygulama ana ekrana eklenince açılabilir.' }[st];
-  openSheet('Ayarlar', h('h3', {}, 'Bildirimler'), h('p', {}, label), st === 'kapali' && btn('Bildirimleri aç', () => { sheet.close(); enablePush(); }, 'btn', 'zil'),
+  const label = { acik: 'Açık. Bu telefon kayıtlı.', bekliyor: 'Kayıt bekleniyor. Bildirim bir saat içinde gelmezse kayıt kodunu uygulamayı kurana gönder.', kapali: 'Kapalı.', red: 'Telefon ayarlarından engellenmiş.', yok: 'Uygulama ana ekrana eklenince açılabilir.' }[st];
+  openSheet('Ayarlar', h('h3', {}, 'Bildirimler'), h('p', {}, label), st === 'kapali' && btn('Bildirimleri aç', () => { sheet.close(); enablePush(); }, 'btn', 'zil'), st === 'bekliyor' && btn('Kayıt kodunu gönder', shareCode, 'btn quiet'),
     h('h3', {}, 'Yedek'), h('p', {}, 'Kitap kayıtların ve notların yalnızca bu telefonda durur. Uygulama silinirse onlar da silinir, ara sıra yedek al.'),
     h('div', { class: 'row' }, btn('Yedek al', async () => { await share(new Blob([JSON.stringify({ app: 'hicaz', v: 1, t: Date.now(), books: S.books, notes: S.notes })], { type: 'application/json' }), `hicaz-yedek-${new Date().toISOString().slice(0, 10)}.json`); }), btn('Geri yükle', () => file.click(), 'btn quiet')), file,
     h('h3', {}, 'Kaynaklar'), S.status ? h('ul', { class: 'plain' }, Object.keys(S.status.health).map((k) => { const t = S.status.seen?.[k]; return h('li', {}, `${k}: ${!t ? 'henüz yanıt vermedi' : Date.now() - Date.parse(t) < 864e5 ? `çalışıyor, son yanıt ${fmt(t, { timeStyle: 'short' })}` : `yanıt vermiyor, son yanıt ${fmt(t, { dateStyle: 'medium' })}`}`); })) : h('p', {}, 'Henüz tarama yapılmadı.'),

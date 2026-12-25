@@ -25,7 +25,7 @@ main{outline:0;padding-bottom:calc(5.5rem + env(safe-area-inset-bottom));min-hei
 .loco{display:block;width:100%;max-width:30rem;height:auto;touch-action:pan-y;cursor:grab;margin-top:-.75rem}
 .scan{color:#1d1206;font-size:.875rem;margin-bottom:0;text-align:center}
 .card{background:var(--card);border-radius:.75rem;padding:1rem;margin-bottom:1rem}
-.call{display:flex;align-items:center;justify-content:space-between;gap:1rem}.call p{margin:0}
+.call{display:flex;align-items:center;justify-content:space-between;gap:1rem}.call p{margin:0}.call.col{flex-direction:column;align-items:flex-start}
 .fact h2{color:var(--brass);font-size:1.2rem;margin-bottom:.35rem}
 .fact p{font-size:1.125rem;line-height:1.45}
 .fact footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
@@ -94,5 +94,5 @@ dialog[open]{animation:up .22s ease-out}@keyframes up{from{transform:translateY(
 dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;margin:1rem 0}dt{color:var(--soft)}dd{margin:0}
 .orig{color:var(--soft)}.plain{list-style:none;margin:0 0 .75rem;padding:0}.plain li{padding:.35rem 0}.ref{font-size:.95rem}
 #toast{position:fixed;left:1rem;right:1rem;bottom:calc(5.5rem + env(safe-area-inset-bottom));max-width:26rem;margin:auto;background:var(--ink);color:var(--bg);padding:.75rem 1rem;border-radius:.6rem;text-align:center;opacity:0;visibility:hidden;transition:opacity .2s;z-index:9}#toast.on{opacity:1;visibility:visible}
-#splash{position:fixed;inset:0;z-index:20;background:#0f3a31;transition:opacity .4s}#splash img{width:100%;height:100%;object-fit:cover;display:block}#splash.off{opacity:0;pointer-events:none}
+#splash{position:fixed;inset:0;z-index:20;background:#0f3a31;transition:opacity .4s}#splash img{width:100%;height:100%;object-fit:cover;display:block}#splash p{position:absolute;inset:auto 0 0;margin:0;padding:0 2rem calc(env(safe-area-inset-bottom) + 9vh);color:#fff;text-align:center;font-size:1.15rem;line-height:1.5;text-wrap:balance;white-space:pre-line;opacity:0;transition:opacity .5s}#splash p.on{opacity:1}#splash.off{opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -86,8 +86,10 @@ async function main() {
 
   if (keys) {
     try {
-      const fresh = await collect(cfg.topic, subs, keys.seal);
-      if (fresh.length) await send(subs, { title: 'Bildirimler çalışıyor', body: 'Yeni gelişme oldukça buradan haber alacaksın.', url: './' }, keys, fresh);
+      const inbox = existsSync('store/inbox.txt') ? readFileSync('store/inbox.txt', 'utf8').split(/\s+/).filter(Boolean) : [];
+      const fresh = await collect(cfg, subs, keys.seal, inbox);
+      if (inbox.length) writeFileSync('store/inbox.txt', '');
+      if (fresh.length) console.log(`${fresh.length} yeni telefon, onay giden:`, await send(subs, { title: 'Bildirimler çalışıyor', body: 'Yeni gelişme oldukça buradan haber alacaksın.', url: './' }, keys, fresh));
     } catch (e) { console.log('Abonelikler okunamadı:', e.message); }
   } else console.log('APP_KEYS tanımlı değil, bildirim gönderilmeyecek.');
 

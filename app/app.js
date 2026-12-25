@@ -72,10 +72,14 @@ async function loadFeed() {
 }
 
 // ---------- kitap listesi: linkteki anahtarla açılır ----------
-async function unlock(key) {
-  const raw = new Uint8Array(await (await fetch('books.enc')).arrayBuffer());
+async function open(file, key) {
+  const raw = new Uint8Array(await (await fetch(file)).arrayBuffer());
   const k = await crypto.subtle.importKey('raw', dec(key), 'AES-GCM', false, ['decrypt']);
-  const list = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.subarray(0, 12) }, k, raw.subarray(12))));
+  return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.subarray(0, 12) }, k, raw.subarray(12)));
+}
+async function unlock(key) {
+  const list = JSON.parse(await open('books.enc', key));
+  await db.set('k', key);
   if (!(await db.get('seeded'))) {
     const have = new Set((await db.all('books')).map((b) => b.id));
     await db.putAll('books', list.filter((b) => !have.has(b.id)));
@@ -117,9 +121,24 @@ async function pushState() {
   return S.status?.subs?.includes(await sha(sub.endpoint)) ? 'acik' : 'bekliyor';
 }
 async function sendSub(sub) {
-  const r = await fetch(`https://ntfy.sh/${S.cfg.topic}`, { method: 'POST', body: await seal(sub.toJSON(), S.cfg.seal) });
-  if (!r.ok) throw new Error('ntfy');
-  await db.set('subSent', Date.now());
+  const body = await seal(sub.toJSON(), S.cfg.seal), errs = [];
+  // Bir aracıya ulaşılamazsa sıradaki denenir
+  for (const u of S.cfg.relays) {
+    try {
+      const r = await fetch(`${u}/${S.cfg.topic}`, { method: 'POST', body, signal: AbortSignal.timeout(10000) });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      S.subErr = null; await db.set('subSent', Date.now()); return;
+    } catch (e) { errs.push(`${new URL(u).host}: ${e.message || e.name}`); }
+  }
+  S.subErr = errs.join(', ');
+  throw new Error(S.subErr);
+}
+// Aracılara hiç ulaşılamazsa kayıt kodu elden gönderilir. Kod şifrelidir, yalnızca tarama iş akışı açabilir.
+async function shareCode() {
+  const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription();
+  const text = await seal(sub.toJSON(), S.cfg.seal);
+  if (navigator.share) try { await navigator.share({ text }); return; } catch (e) { if (e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text); toast('Kod kopyalandı'); } catch { openSheet('Kayıt kodu', h('textarea', { readonly: true, rows: 10, value: text })); }
 }
 async function enablePush() {
   try {
@@ -128,18 +147,21 @@ async function enablePush() {
     const sub = (await reg.pushManager.getSubscription()) || (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: dec(S.cfg.vapid) }));
     await sendSub(sub);
     toast('Tamam. İlk bildirim yaklaşık bir saat içinde gelir.');
-  } catch { toast('Bağlantı kurulamadı, internetini kontrol edip yeniden dene.'); }
-  render();
+  } catch { toast('Kayıt gönderilemedi'); }
+  render(true);
 }
 // Sunucu aboneliği henüz görmediyse (veya telefon yenilediyse) yeniden bırak
 async function resend() {
   if ((await pushState()) !== 'bekliyor') return;
   if (Date.now() - ((await db.get('subSent')) || 0) < 3 * 36e5) return;
-  await sendSub(await (await navigator.serviceWorker.ready).pushManager.getSubscription());
+  try { await sendSub(await (await navigator.serviceWorker.ready).pushManager.getSubscription()); } finally { if (S.tab === 'akis' && !sheet.open) render(true); }
 }
 function pushCard(st) {
   if (st === 'kapali') return h('section', { class: 'card call' }, h('p', {}, h('b', {}, 'Bildirimleri aç'), h('br'), 'Yeni gelişme olunca telefonuna düşsün.'), btn('Aç', enablePush, 'btn', 'zil'));
-  if (st === 'bekliyor') return h('section', { class: 'card call' }, h('p', {}, h('b', {}, 'Bildirimler hazırlanıyor'), h('br'), 'Onay bildirimi yaklaşık bir saat içinde gelir.'));
+  if (st === 'bekliyor') return h('section', { class: 'card call col' },
+    S.subErr ? h('p', {}, h('b', {}, 'Bildirim kaydı gönderilemedi'), h('br'), 'Yeniden dene. Yine olmazsa kayıt kodunu uygulamayı kurana gönder.', h('br'), h('small', {}, S.subErr))
+      : h('p', {}, h('b', {}, 'Bildirimler hazırlanıyor'), h('br'), 'Onay bildirimi yaklaşık bir saat içinde gelir. Gelmezse kayıt kodunu uygulamayı kurana gönder.'),
+    h('div', { class: 'row' }, S.subErr && btn('Yeniden dene', enablePush), btn('Kodu gönder', shareCode, 'btn quiet')));
   if (st === 'red') return h('section', { class: 'card call' }, h('p', {}, h('b', {}, 'Bildirimler kapalı'), h('br'), 'Telefonda Ayarlar, Bildirimler, Hicaz yolundan izin ver.'));
   return null;
 }
@@ -340,8 +362,15 @@ function route(url) {
   return false;
 }
 
-// Açılış fotoğrafı en az 1,8 saniye kalır, dokununca hemen kapanır
+// Açılış fotoğrafı yazı varsa 4,5, yoksa 1,8 saniye kalır, dokununca hemen kapanır
 const shown = Date.now(), splash = $('#splash');
+const splashText = (async () => {
+  try {
+    const k = keyIn(location.href) || (await db.get('k')); if (!k) return false;
+    const p = splash.querySelector('p'); p.textContent = await open('yazi.enc', k); p.classList.add('on');
+    await db.set('k', k); return true;
+  } catch { return false; }
+})();
 const closeSplash = () => { splash.classList.add('off'); setTimeout(() => splash.remove(), 450); };
 splash.addEventListener('click', closeSplash);
 
@@ -356,7 +385,7 @@ async function start() {
   await Promise.all([loadFeed(), tryUnlock()]);
   [S.books, S.notes] = await Promise.all([db.all('books'), db.all('notes')]);
   if (!route(location.href)) await render();
-  setTimeout(closeSplash, Math.max(0, 1800 - (Date.now() - shown)));
+  setTimeout(closeSplash, Math.max(0, ((await splashText) ? 4500 : 1800) - (Date.now() - shown)));
   resend().catch(() => {});
 }
 document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible' && S.cfg) { await loadFeed(); if (S.tab === 'akis' && !sheet.open && scrollY < 200) render(true); resend().catch(() => {}); } });

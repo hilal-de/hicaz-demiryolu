@@ -4,7 +4,7 @@ import { webcrypto as wc } from 'node:crypto';
 import { relevant, countries, topics } from './classify.mjs';
 import { parseRss } from './sources.mjs';
 import { merge, worthPush, eveningMessage, istanbul, due } from './run.mjs';
-import { unseal, validSub } from './push.mjs';
+import { unseal, validSub, collect } from './push.mjs';
 import { seal } from '../app/seal.js';
 
 const NOW = Date.parse('2026-12-24T12:00:00Z');
@@ -65,4 +65,11 @@ test('makale kaynakları 6 saatte bir, haberler her seferinde sorulur', () => {
   const ago = (h) => new Date(NOW - h * 36e5).toISOString();
   assert.ok(due('Google Haberler', ago(0.1), NOW)); assert.ok(due('OpenAlex', undefined, NOW));
   assert.ok(!due('OpenAlex', ago(2), NOW)); assert.ok(due('OpenAlex', ago(7), NOW));
+});
+test('elden gelen kayıt kodu eklenir, tekrarı ve bozuk kod eklenmez', async () => {
+  const kp = await wc.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveKey']);
+  const pub = Buffer.from(await wc.subtle.exportKey('raw', kp.publicKey)).toString('base64url'), jwk = await wc.subtle.exportKey('jwk', kp.privateKey);
+  const code = await seal({ endpoint: 'https://web.push.apple.com/abc', keys: { p256dh: 'a', auth: 'b' } }, pub), subs = [];
+  assert.equal((await collect({ topic: 'x', relays: [] }, subs, jwk, [code, code, 'bozuk'])).length, 1);
+  assert.equal(subs.length, 1);
 });

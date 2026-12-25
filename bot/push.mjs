@@ -20,21 +20,28 @@ export const validSub = (s) => {
   try { const u = new URL(s.endpoint); return u.protocol === 'https:' && HOSTS.test(u.hostname) && Boolean(s.keys?.p256dh && s.keys?.auth); } catch { return false; }
 };
 
-export async function collect(topic, subs, jwk) {
-  const r = await fetch(`https://ntfy.sh/${topic}/json?poll=1&since=12h`, { signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(`ntfy HTTP ${r.status}`);
-  const fresh = [];
-  for (const line of (await r.text()).split('\n').filter(Boolean)) {
+// Aracılara bırakılan ve elden gelen (inbox) kodları okur, yeni telefonları ekler
+export async function collect({ topic, relays }, subs, jwk, inbox = []) {
+  const codes = [...inbox];
+  await Promise.all(relays.map(async (u) => {
     try {
-      const m = JSON.parse(line);
-      if (m.event !== 'message') continue;
-      const sub = await unseal(m.message.trim(), jwk);
-      if (!validSub(sub)) continue;
+      const r = await fetch(`${u}/${topic}/json?poll=1&since=12h`, { signal: AbortSignal.timeout(20000) });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const got = (await r.text()).split('\n').filter(Boolean).map((l) => JSON.parse(l)).filter((m) => m.event === 'message').map((m) => m.message.trim());
+      console.log(`${u}: ${got.length} kayıt iletisi, CORS ${r.headers.get('access-control-allow-origin')}`);
+      codes.push(...got);
+    } catch (e) { console.log(`${u} okunamadı:`, e.message); }
+  }));
+  const fresh = [];
+  for (const s of codes) {
+    try {
+      const sub = await unseal(s, jwk);
+      if (!validSub(sub)) { console.log('Geçersiz abonelik'); continue; }
       const h = hashOf(sub.endpoint);
-      if (subs.some((s) => s.h === h) || subs.length >= 50) continue;
-      const rec = { h, s: m.message.trim(), t: new Date().toISOString() };
+      if (subs.some((x) => x.h === h) || subs.length >= 50) continue;
+      const rec = { h, s, t: new Date().toISOString() };
       subs.push(rec); fresh.push(rec);
-    } catch { /* bize ait olmayan ileti */ }
+    } catch { console.log('Açılamayan kayıt iletisi'); }
   }
   return fresh;
 }

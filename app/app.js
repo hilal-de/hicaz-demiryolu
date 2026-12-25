@@ -317,15 +317,8 @@ async function settings() {
     h('h3', {}, 'Yedek'), h('p', {}, 'Kitap kayıtların ve notların yalnızca bu telefonda durur. Uygulama silinirse onlar da silinir, ara sıra yedek al.'),
     h('div', { class: 'row' }, btn('Yedek al', async () => { await share(new Blob([JSON.stringify({ app: 'hicaz', v: 1, t: Date.now(), books: S.books, notes: S.notes })], { type: 'application/json' }), `hicaz-yedek-${new Date().toISOString().slice(0, 10)}.json`); }), btn('Geri yükle', () => file.click(), 'btn quiet')), file,
     h('h3', {}, 'Kaynaklar'), S.status ? h('ul', { class: 'plain' }, Object.entries(S.status.health).map(([k, v]) => h('li', {}, `${k}: ${v.ok ? 'çalışıyor' : 'son taramada yanıt vermedi'}`))) : h('p', {}, 'Henüz tarama yapılmadı.'),
-    h('p', { class: 'hint' }, 'Kaynaklar yaklaşık yarım saatte bir taranır. Yabancı başlıklar otomatik çevrilir. Fotoğrafların sahipleri ve lisansları her fotoğrafın altında yazar.'));
-}
-
-// ---------- kurulum ekranı ----------
-function viewInstall() {
-  $('#tabs').hidden = true; document.body.classList.add('kur');
-  return h('div', { class: 'hero full' }, h('h1', {}, 'Hicaz Demiryolu'), loco(),
-    h('ol', { class: 'steps' }, h('li', {}, h('span', {}, h('b', {}, 'Paylaş'), ' düğmesine dokun ', icon('paylas'), h('small', {}, 'Görünmüyorsa önce sağ alttaki üç noktaya dokun.'))), h('li', {}, h('span', {}, h('b', {}, 'Ana Ekrana Ekle'), ' seçeneğine dokun', h('small', {}, 'Listede yoksa aşağı kaydır. "Web Uygulaması Olarak Aç" açık kalsın.'))), h('li', {}, h('span', {}, 'Ana ekrandaki ', h('b', {}, 'Hicaz'), ' simgesini aç ve bildirimlere izin ver'))),
-    btn('Eklemeden göz at', () => { sessionStorage.setItem('gozat', '1'); $('#tabs').hidden = false; document.body.classList.remove('kur'); render(); }, 'txt light'));
+    h('p', { class: 'hint' }, 'Kaynaklar yaklaşık yarım saatte bir taranır. Yabancı başlıklar otomatik çevrilir. Fotoğrafların sahipleri ve lisansları her fotoğrafın altında yazar.'),
+    h('p', { class: 'hint' }, 'Açılış fotoğrafı: Der\'a\'dan Şam\'a giden buharlı tren, 13 Eylül 2000. MaltaGC (Nigel Tout), CC BY-SA 4.0, kırpılıp kenarları uzatıldı. ', link('https://commons.wikimedia.org/wiki/File:328-A5_26_Deraa_20000913.jpg', 'src', 'Özgün fotoğraf')));
 }
 
 // ---------- çatı ----------
@@ -333,7 +326,7 @@ const VIEWS = { akis: ['Akış', viewAkis], istasyon: ['İstasyonlar', viewIstas
 let gen = 0;
 async function render(keep) {
   const my = ++gen, y = scrollY;
-  const nodes = await (ios && !standalone && !sessionStorage.getItem('gozat') ? viewInstall() : VIEWS[S.tab][1]());
+  const nodes = await VIEWS[S.tab][1]();
   if (my !== gen) return;
   const rows = [...view.querySelectorAll('.chips')].map((c) => c.scrollLeft);
   view.replaceChildren(...[nodes].flat(3).filter(Boolean));
@@ -347,6 +340,11 @@ function route(url) {
   return false;
 }
 
+// Açılış fotoğrafı en az 1,8 saniye kalır, dokununca hemen kapanır
+const shown = Date.now(), splash = $('#splash');
+const closeSplash = () => { splash.classList.add('off'); setTimeout(() => splash.remove(), 450); };
+splash.addEventListener('click', closeSplash);
+
 async function start() {
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(() => {});
@@ -358,7 +356,8 @@ async function start() {
   await Promise.all([loadFeed(), tryUnlock()]);
   [S.books, S.notes] = await Promise.all([db.all('books'), db.all('notes')]);
   if (!route(location.href)) await render();
+  setTimeout(closeSplash, Math.max(0, 1800 - (Date.now() - shown)));
   resend().catch(() => {});
 }
 document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible' && S.cfg) { await loadFeed(); if (S.tab === 'akis' && !sheet.open && scrollY < 200) render(true); resend().catch(() => {}); } });
-start().catch((e) => { console.error(e); view.replaceChildren(h('div', { class: 'wrap top' }, h('h1', {}, 'Açılamadı'), h('p', {}, 'İnternet bağlantını kontrol edip yeniden aç.'), btn('Yeniden dene', () => location.reload()))); });
+start().catch((e) => { console.error(e); closeSplash(); view.replaceChildren(h('div', { class: 'wrap top' }, h('h1', {}, 'Açılamadı'), h('p', {}, 'İnternet bağlantını kontrol edip yeniden aç.'), btn('Yeniden dene', () => location.reload()))); });

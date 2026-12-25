@@ -84,6 +84,25 @@
   ]
  },
  {
+  "id": "2356c10ef304",
+  "title": "فسيلة نخيل تعيد زوجين تركيين على دراجتهما النارية إلى المدينة المنورة",
+  "desc": "ماسبيرو - قطع زوجان تركيان 7500 كيلومتر على متن دراجتهما النارية لأداء العمرة والعودة إلى فسيلة نخيل غرساها العام الماضي في المدينة المنورة، مقتفيين أثر سكة حديد الحجاز التاريخية.",
+  "url": "https://www.maspero.eg/entertainment/2026/12/25/1017161/%D9%81%D8%B3%D9%8A%D9%84%D8%A9-%D9%86%D8%AE%D9%8A%D9%84-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B2%D9%88%D8%AC%D9%8A%D9%86-%D8%AA%D8%B1%D9%83%D9%8A%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%AF%D8%B1%D8%A7%D8%AC%D8%AA%D9%87%D9%85%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9",
+  "source": "الهيئة الوطنية للإعلام",
+  "lang": "ar",
+  "date": "2026-12-24T13:10:00.000Z",
+  "found": "2026-12-25T09:46:07.598Z",
+  "countries": [
+   "TR",
+   "SA"
+  ],
+  "topics": [
+   "haber"
+  ],
+  "tr": "Bir palmiye ağacı, bir Türk çifti motosikletleriyle Medine'ye getiriyor",
+  "descTr": "Maspero - Türk çift, umre yapmak için motosikletleriyle 7 bin 500 kilometre yol kat etti ve tarihi Hicaz Demiryolu'nu takip ederek geçen yıl Medine'de diktikleri palmiye ağacına geri döndü."
+ },
+ {
   "id": "f613e52f75a8",
   "title": "İstanbullu çiftin Haydarpaşa Garı'ndan Medine Tren İstasyonu'na motosikletle uzanan umre yolculuğu",
   "desc": "",
@@ -1387,7 +1406,13 @@
   "topics": [
    "bakanlik"
   ],
-  "tr": "Kalkınma Yolu, Hicaz Demiryolu birbirini tamamlıyor: Ulaştırma Bakanı"
+  "tr": "Kalkınma Yolu, Hicaz Demiryolu birbirini tamamlıyor: Ulaştırma Bakanı",
+  "also": [
+   {
+    "source": "en.yenisafak",
+    "url": "https://en.yenisafak.com/world/development-road-hejaz-railway-complement-each-other-minister-says-3725996"
+   }
+  ]
  },
  {
   "id": "81d822a00675",

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { webcrypto as wc } from 'node:crypto';
 import { relevant, countries, topics } from './classify.mjs';
 import { parseRss } from './sources.mjs';
-import { merge, worthPush, eveningMessage, istanbul } from './run.mjs';
+import { merge, worthPush, eveningMessage, istanbul, due } from './run.mjs';
 import { unseal, validSub } from './push.mjs';
 import { seal } from '../app/seal.js';
 
@@ -60,4 +60,9 @@ test('abonelik telefonda şifrelenir, yalnızca özel anahtarla açılır', asyn
   assert.deepEqual(await unseal(s, await wc.subtle.exportKey('jwk', kp.privateKey)), sub);
   await assert.rejects(unseal(s, await wc.subtle.exportKey('jwk', other.privateKey)));
   assert.ok(validSub(sub)); assert.ok(!validSub({ ...sub, endpoint: 'https://evil.example/x' }));
+});
+test('makale kaynakları 6 saatte bir, haberler her seferinde sorulur', () => {
+  const ago = (h) => new Date(NOW - h * 36e5).toISOString();
+  assert.ok(due('Google Haberler', ago(0.1), NOW)); assert.ok(due('OpenAlex', undefined, NOW));
+  assert.ok(!due('OpenAlex', ago(2), NOW)); assert.ok(due('OpenAlex', ago(7), NOW));
 });

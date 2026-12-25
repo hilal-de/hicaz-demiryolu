@@ -74,15 +74,6 @@ export const SOURCES = {
     if (!ok) throw err;
     return out;
   },
-  async GDELT(first) {
-    const q = '("hejaz railway" OR "hijaz railway" OR "hicaz demiryolu" OR "سكة حديد الحجاز" OR "الخط الحديدي الحجازي")';
-    const j = await get(`https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(q)}&mode=artlist&maxrecords=100&sort=datedesc&timespan=${first ? '3months' : '3d'}&format=json`, 'json');
-    const L = { Turkish: 'tr', Arabic: 'ar', English: 'en' };
-    return (j.articles || []).filter((a) => L[a.language]).map((a) => ({
-      title: strip(a.title), url: a.url, desc: '', source: a.domain, lang: L[a.language], exact: true,
-      date: a.seendate?.replace(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/, '$1-$2-$3T$4:$5:$6Z'),
-    }));
-  },
   async OpenAlex() {
     const out = [];
     for (const q of ['"hejaz railway" OR "hijaz railway" OR "hedjaz railway"', '"hicaz demiryolu"', '"سكة حديد الحجاز"']) {

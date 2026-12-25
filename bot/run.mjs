@@ -48,6 +48,9 @@ export function eveningMessage(state, log, ist) {
     : { kind: 'hata', title: 'Bugün kaynaklar taranamadı', body: 'Haber kaynaklarına ulaşılamadı. Yarın yeniden denenecek.' };
 }
 
+// Makale arşivleri sık sorulunca reddediyor ve günde birkaç kez değişiyor, 6 saatte bir sormak yeter
+export const due = (name, last, now = Date.now()) => !['OpenAlex', 'Crossref', 'DOAJ'].includes(name) || !last || now - Date.parse(last) > 6 * 36e5;
+
 const NAMES = { haber: 'Haber', siyaset: 'Siyaset', turizm: 'Turizm', egitim: 'Eğitim', akademik: 'Akademik', bakanlik: 'Bakanlık', fon: 'Fon ve bütçe' };
 const FLAG = { TR: 'Türkiye', SY: 'Suriye', JO: 'Ürdün', SA: 'Suudi Arabistan' };
 
@@ -61,13 +64,14 @@ async function main() {
   const keys = process.env.APP_KEYS ? { ...JSON.parse(process.env.APP_KEYS), vapidPublic: cfg.vapid } : null;
   const first = !feed.length, ist = istanbul();
 
-  const raw = [], health = {};
+  const raw = [], health = {}, seen = (state.seen ||= {});
   await Promise.all(Object.entries(SOURCES).map(async ([name, fn]) => {
-    try { const r = await fn(first); raw.push(...r); health[name] = { ok: true, n: r.length }; }
+    if (!due(name, seen[name])) { health[name] = { ok: true, wait: true }; return; }
+    try { const r = await fn(first); raw.push(...r); health[name] = { ok: true, n: r.length }; seen[name] = new Date().toISOString(); }
     catch (e) { health[name] = { ok: false, error: String(e.message).slice(0, 120) }; }
   }));
   console.log(health);
-  if (health['Google Haberler'].ok || health['Bing Haberler'].ok || health.GDELT.ok) state.okDay = ist.day;
+  if (health['Google Haberler'].ok || health['Bing Haberler'].ok) state.okDay = ist.day;
 
   const added = merge(feed, raw);
   // Çeviri en çok 4 dakika sürer, kalanlar sonraki taramada tamamlanır
@@ -103,7 +107,7 @@ async function main() {
   if (ist.hour >= 21) state.evening = ist.day;
 
   save(`${D}/feed.json`, feed); save(`${D}/notifications.json`, log); save('store/subs.json', subs); save('store/state.json', state);
-  save(`${D}/status.json`, { t: now, health, subs: subs.map((s) => s.h) });
+  save(`${D}/status.json`, { t: now, health, seen, subs: subs.map((s) => s.h) });
 }
 
 if (process.argv[1]?.endsWith('run.mjs')) await main();

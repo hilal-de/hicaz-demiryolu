@@ -4,7 +4,7 @@ Türkiye, Suriye, Ürdün ve Suudi Arabistan'daki Hicaz Demiryolu gelişmelerini
 
 - `app/`: uygulamanın kendisi. Ders kitabı kayıtları `books.enc` içinde şifrelidir, yalnızca kurulum linkiyle açılır. Kişisel notlar telefondan çıkmaz.
 - `bot/`: kaynakları tarayan, çeviren ve bildirim gönderen betik. `npm test` ile denenir.
-- `.github/workflows/tara.yml`: yaklaşık yarım saatte bir tarar, arşive kaydeder, siteyi yayınlar.
+- `.github/workflows/tara.yml`: yaklaşık saatte bir tarar, arşive kaydeder, siteyi yayınlar.
 - `store/`: şifreli bildirim abonelikleri ve tarama durumu.
 
 `APP_KEYS` adlı Actions secret'ı bildirim anahtarlarını taşır. Yoksa tarama çalışır ama bildirim gitmez.

@@ -214,8 +214,8 @@ function logRow(n) {
   const x = S.feed.find((i) => i.id === n.item);
   const body = [h('span', { class: 'meta' }, fmt(n.t, { timeStyle: 'short' })), h('span', { class: 'ttl' }, n.title), h('span', { class: 'meta' }, n.body)];
   if (x) return h('li', { class: 'log', 'data-c': x.countries[0] || '' }, link(x.url, 'item', body), btn('Ayrıntı', () => itemSheet(x), 'txt'));
-  const old = n.kind === 'eski';
-  return h('li', { 'data-c': '' }, h('button', { type: 'button', class: 'item', disabled: !old, onclick: () => { Object.assign(S.f, { seg: 'haber', t: 'eski', c: '', fq: '', n: 40 }); render(true); } }, body));
+  const old = n.kind === 'eski', rep = n.kind === 'rapor';
+  return h('li', { 'data-c': '' }, h('button', { type: 'button', class: 'item', disabled: !old && !rep, onclick: () => { if (rep) { S.tab = 'rapor'; S.f.r = dayKey(n.t) === dayKey(Date.now()) ? '0' : dayKey(n.t) === dayKey(Date.now() - 864e5) ? '1' : '7'; return render(); } Object.assign(S.f, { seg: 'haber', t: 'eski', c: '', fq: '', n: 40 }); render(true); } }, body));
 }
 // ---------- günlük rapor ----------
 // Her kayıt yalnızca bir başlıkta görünür, ilk uyan başlık alınır
@@ -460,7 +460,7 @@ async function render(keep) {
 }
 function route(url) {
   const p = new URL(url, location.href).searchParams, x = p.get('h') && S.feed.find((i) => i.id === p.get('h'));
-  if (p.get('tab') === 'rapor') { S.tab = 'rapor'; render(); return true; }
+  if (p.get('tab') === 'rapor') { S.tab = 'rapor'; S.f.r = '0'; render(); return true; }
   if (x || p.get('tab')) { S.tab = 'akis'; if (p.get('tab') === 'bildirim') S.f.seg = 'bildirim'; if (p.get('tab') === 'eski') { S.f.seg = 'haber'; S.f.t = 'eski'; S.f.c = ''; } render().then(() => x && itemSheet(x)); return true; }
   return false;
 }

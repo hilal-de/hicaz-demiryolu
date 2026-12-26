@@ -44,9 +44,11 @@ test('tekrarları birleştirir, arşivi silmez', () => {
 test('akşam mesajı', () => {
   const ist = { day: '2026-12-24', hour: 21 };
   assert.equal(eveningMessage({ okDay: ist.day }, [], { ...ist, hour: 20 }), null);
-  assert.equal(eveningMessage({ okDay: ist.day }, [], ist).kind, 'yok');
+  assert.equal(eveningMessage({ okDay: ist.day }, [], ist), null);
   assert.equal(eveningMessage({ okDay: 'dün' }, [], ist).kind, 'hata');
-  assert.equal(eveningMessage({ okDay: ist.day }, [{ day: ist.day, kind: 'haber' }], ist), null);
+  const bul = [{ title: 'A', found: '2026-12-24T09:00:00Z' }, { title: 'B', found: '2026-12-23T09:00:00Z' }];
+  assert.equal(eveningMessage({ okDay: ist.day }, bul, ist).title, 'Günlük rapor hazır, 1 yeni kayıt');
+  assert.equal(eveningMessage({ okDay: ist.day, evening: ist.day }, bul, ist), null);
   assert.equal(eveningMessage({ okDay: ist.day, evening: ist.day }, [], ist), null);
   assert.deepEqual(istanbul(new Date('2026-12-24T18:07:00Z')), ist);
 });

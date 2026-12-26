@@ -60,12 +60,12 @@ export function merge(feed, raw, now = Date.now()) {
 // Eski bir haber yeni bulunduysa arşive girer ama bildirim olarak gitmez
 export const worthPush = (x, now = Date.now(), days = 30) => x.topics[0] !== 'arsiv' && now - Date.parse(x.date) < (x.topics[0] === 'akademik' ? 180 : days) * DAY;
 
-export function eveningMessage(state, log, ist) {
+// Akşam bildirimi: o gün yeni kayıt varsa rapor hazır denir, yoksa bildirim gitmez. Kaynaklara hiç ulaşılamadıysa ayrıca söylenir.
+export function eveningMessage(state, feed, ist) {
   if (ist.hour < 21 || state.evening === ist.day) return null;
-  if (log.some((n) => n.day === ist.day && (n.kind === 'haber' || n.kind === 'eski'))) return null;
-  return state.okDay === ist.day
-    ? { kind: 'yok', title: 'Bugün yeni gelişme yok', body: 'Hicaz Demiryolu ile ilgili bugün yeni bir haber çıkmadı.' }
-    : { kind: 'hata', title: 'Bugün kaynaklar taranamadı', body: 'Haber kaynaklarına ulaşılamadı. Yarın yeniden denenecek.' };
+  const n = feed.filter((x) => istanbul(new Date(x.found)).day === ist.day);
+  if (n.length) return { kind: 'rapor', title: `Günlük rapor hazır, ${n.length} yeni kayıt`, body: n.slice(0, 3).map((x) => x.tr || x.title).join(' · ').slice(0, 220) };
+  return state.okDay === ist.day ? null : { kind: 'hata', title: 'Bugün kaynaklar taranamadı', body: 'Haber kaynaklarına ulaşılamadı. Yarın yeniden denenecek.' };
 }
 
 // Makale dizinleri 6 saatte bir, kütüphane ve arşivler günde bir sorulur
@@ -145,10 +145,10 @@ async function main() {
     if (news.length > 4) await send(subs, { title: `${news.length - 3} yeni gelişme daha`, body: 'Hepsi uygulamada kayıtlı, açıp bakabilirsin.', url: './?tab=bildirim', id: `ozet-${now}` }, keys);
     for (const x of direct) { const n = log.find((l) => l.id === x.id); await send(subs, { title: n.title, body: n.body, url: `./?h=${x.id}`, id: x.id }, keys); }
   }
-  const ev = eveningMessage(state, log, ist);
+  const ev = eveningMessage(state, feed, ist);
   if (ev) {
     log.unshift({ id: `${ev.kind}-${ist.day}`, day: ist.day, t: now, ...ev });
-    if (keys && subs.length) await send(subs, { title: ev.title, body: ev.body, url: './?tab=bildirim', id: `${ev.kind}-${ist.day}` }, keys);
+    if (keys && subs.length) await send(subs, { title: ev.title, body: ev.body, url: ev.kind === 'rapor' ? './?tab=rapor' : './?tab=bildirim', id: `${ev.kind}-${ist.day}` }, keys);
   }
   if (ist.hour >= 21) state.evening = ist.day;
 

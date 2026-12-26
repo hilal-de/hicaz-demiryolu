@@ -5873,7 +5873,8 @@
   "yildiz": 4,
   "neden": "Kültürel miras gelişmesi",
   "g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWThLbFhINng4V3JoX2t3Q1JFMndNRnFHVEtqYzFwa0NOc0tDQnRURjVmV1pONG53UGlvMGhIcjFWUnF2N0hJRXRwbTNEXzNMR3A2Y1pUcGh3WnBZcGVWZ053UXpCd0lGc1QwQng4aHU1ZTc5bE9YdFVmZw?oc=5",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "24d26e75135c",
@@ -6073,7 +6074,8 @@
   "yildiz": 2,
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNY2d0RUtHeVJ5VkNHM2gya2JKNExXRnRYTWN5ZWlFTmdodW4wcXhPbEx3S0xJeTdKcTZkcFk1a3B0ZkJMNWk2eDhwX1dOclRuWWlRMGxIV2hJNE1ObFRDS1dOX2JJUldMeERMOG5PclF2ajhIRHdlQVVmWjlTQUc4S1p5djIxVF9IbVdsbFBBckY2Mi1kMzVlemo3R2lYOW5YZHl2Z3VxbHhfVWEzTVRLRDV4cXZweXR4enZSaE5RUFZIZTIzSVJ2MEh3MV9iR25URGw3VHFFMnVBeUJNXzdrakljaEkyekIzTk1rX0VyV1RyWVRhNm1GcWpwai1yQ3d5cENyUll3d1ZMc2h0SFhNTTRNZHFMNG53R1pwVTNET0dSQThvaTVUMHV6eTNnUXhuWnVkY3hJT2NNaF83STg2MTM2VzhoVDVlaWt6VTdRX3dhNi1qYlNzVW5zRDZaSWVBTjVYQ0hOM2syUmhxRGU4MjQ1M1dUcFdqSm1xX0VyYXRGWGZzNHpyZGpTcUdZQl9pUTdkSkYxamNZZ0Z1WHMtQWtUV210eTRZVVFfMGRrZzg5bmVPTnhhN1drU0VBT2VKbUViVnZhcGUwVVBrMmNpZ0VyRXdOaURCUFBidEJ5N0pGYUIwN2ZPNFg4SGpvYXRteDItUEg0eDdPcW00dnFOZzFJdjk5QVJOSllkQmpaNkhYdmhxd0VaWFNhNlRJTlVzcm92TngtSjlJUHZ5b0E?oc=5",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "3567bfa1e10e",
@@ -6336,7 +6338,8 @@
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90aEFwRlJRemNvM0k3WWhjQXNxdnk1RFB4OU0zQlVEU1c3TWR2WmNwSWdGaGx1Y3dlM1B3ZEJYdUQtWGVLdmNiYnZR?oc=5",
   "site": "cratar.net",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "9adb567e392f",
@@ -6652,7 +6655,8 @@
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjRuUDd0QzgyWDJLQ3d4LXpHTDRFYWtmaFFmYlBTWDFkLWNjeF9EdGxXUFdWcXhCSFBSWlVIaEtmaUxoOHpzTTNRTzB3ZW1sbjFXVUhJUjNBLW90VERfZGdYQnYteXk1MUt3b3QyekJGbjE3cDByNDZBVnkwVUJqLV9vY0hqN0xnNEN6YnF1b3NxOTZraTFRNFNjNjVhX0poYkxxV3RFSTZLMFFobWhLbg?oc=5",
   "site": "intellinews.com",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "77ca7f60f135",
@@ -7113,7 +7117,18 @@
   "yildiz": 4,
   "neden": "Güncel resmî açıklama",
   "g": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxS2swVTZraUg5WndCOWhaNHlyOEVJYkM4c1lyYVUyaWZBNGhNVS02TUU2WkJBejVVOHlTNmJxNXJhV3BVQV9J?oc=5",
-  "tries": 1
+  "tries": 1,
+  "q": [
+   "المؤسسة العامة للخط الحديدي الحجازي تُجري رحلة تجريبية لقطار النزهة في دمشق تمهيداً لإعادة تأهيله",
+   "أجرت المؤسسة العامة للخط الحديدي الحجازي اليوم رحلة تجريبية لقطار النزهة في دمشق، بهدف تقييم وضعه الفني والتشغيلي، ودراسة متطلبات إعادة تأهيله تمهيداً لإعادته إلى الخدمة."
+  ],
+  "sum": "أجرت المؤسسة العامة للخط الحديدي الحجازي اليوم رحلة تجريبية لقطار النزهة في دمشق",
+  "v": "okundu",
+  "sumTr": "Hicaz Demiryolu Genel Kurumu bugün Şam'da Nozha treninin test uçuşunu gerçekleştirdi",
+  "qTr": [
+   "Hicazi Demiryolu Genel Kurumu, rehabilitasyona hazırlık amacıyla Şam'da Nozha treninin test uçuşunu gerçekleştiriyor",
+   "Bugün Hicazi Demiryolu Genel Kurumu, Nozha treninin teknik ve operasyonel durumunu değerlendirmek ve hizmete geri döndürme hazırlığı için rehabilitasyon gerekliliklerini incelemek amacıyla Şam'da bir test uçuşu gerçekleştirdi."
+  ]
  },
  {
   "id": "8d08552cb80a",
@@ -7264,7 +7279,8 @@
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZm1yZHZ0Q0RfbGZnSUlIQU9QZnhqVW81QktOWXNZUFF4UkkxWWNzNnk3dzNTRzVBaDhUT0JGNlhZQW1tM3NreE1Jdnp4U0RNLTkyWDVJZGloeEhHYW5qVUxuNlB5RkRhVi1WVUFRcFJiRnV1dDNNRjl0amlOQ3NnQ1JVV1hnOEZ1aktad1lzazYzM0ZWUWx5V2RDemU3dGNVelE?oc=5",
   "site": "almamlakatv.com",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "7e0bdeef0b2d",
@@ -7452,7 +7468,8 @@
   "yildiz": 2,
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUhMdEJ4cG5NeWdaQU9TWTNmd1Z4WUJoX0hWNHBSTE1EemVTX05hMmhNLXlqaG00ZENpSGdhUk1tc2VCdnNfVm81bWIwcmhXOXRGWFNPVkZoZW9sWF9Rb2ZyNWlZTnZ1N1RKQTNqMFF2NHhfYzhBdEFTR2JCX2NYWEJIcFhJYS1yUWVidU10N2phUVRWaFlieTlJYmNHMmlaaGhpM2dTRXUydw?oc=5",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "9abfae43e2da",
@@ -7483,7 +7500,8 @@
   "yildiz": 2,
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPUDJhZUNQeFNJSGpERXF5ZjFEeV9xeGpkcEUwdmUzRldwRldjYUNHeERNclVSQUR6WXRud0tvY1ZfMTR4a3RabmtCcW5JMTB4MWNSeWtQcjU4RE5Dc2UtUER4U0Q4cUdHdTVING1HcG9sbzlYRWR5X3B1ZGxLV2h3bFdIX1Nlc213ZUFDdXVuYWlNc2FHRTNMdzRHdjV1QjFiZnlIQUppLUFneWsyRGFpU1QweWp1ZWh0dTVCbml3eVZyaWtxdjVVMGRjYTUtZU9lZUcxanpzUm1SQzUtSXplQlZmbW9IWi0xTFZKbWFGSEliYm04dW5hUmFYeWtGVUhMU00tOXNNMXhWNmk3SGFGUVBfc0ZVUE4zcWNZNFo1M3l3N1BSY1ZWWXQ1VmVoOFVKM1JpY3ZBOE0tV1RrNzRCVDktUDVHd2NmUGYzZlhaMERVbzZnTmwyY2ZqcE5Gc2NOcTAyUUN5QUE5QWltdlBLb05xb1FDd1BLRmpnQTFZMEZXSGVfcWs3YjJ6aE1yendaYlNhSlVBQUlaTU42RWZFeV80dWFidE5PaTByQlV6alJpbUhMcXk4NlhRNzFGSXItY1hhZ0NiV1ZZVGhLbWVjbHpWSWs4bnBDczJ3MkdQOTdreno0MFd0ejRtRzF5a0JLdkZuVWZYTFYtVXplX3E0MDQ2Z3AyZHc1X3pJ?oc=5",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "e0c8949b620d",
@@ -7514,7 +7532,8 @@
   "yildiz": 4,
   "neden": "Güncel resmî açıklama",
   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUVqV05DU25UaHo3aTN5aEk2UjI3cEpZNmkyZFJVaFBWQlhUcUMxNVh2Um8weDlhU0I4ak11RG5Od1RRSVY4VXJSRXJMRDR4ZTE0SnRHX050VDh3UFcxbV90OWJFUS1IZ2VyRXRUNHlCY1N3MUEtM1VXOXRFWGJXT2hPT3lsWmR1cmg0eEhSVGRId1J2a0ZKZg?oc=5",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "fe0553fb5861",
@@ -7705,7 +7724,8 @@
   "yildiz": 2,
   "neden": "Dolaylı ilişkili haber",
   "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvVFRRdnA2ZFdTYmxBdzExa0Z4OWNOZ3NGS2RCYXVhdDl3QThYZFBWMHBRLTQ4WEdhemRxandETlB1UEl1VVY2bFFJb0N0amRyQ0xobmF0d2pDWHJkaHNkZWl3UWdaV2dyZ2RQYVNQZ1lscUh1VzhGU2hQd0hjUQ?oc=5",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "5f91fb1a18ae",
@@ -8139,7 +8159,8 @@
   "neden": "Tarih anlatımı veya miras teması içeren haber",
   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0ZnV2hYaC1uUDE5dElSYlJVQlo2SHRxQTFuUmRZenJfR1p1ekwzVXh3bXg0QXRudzZHQ0hqcUd0bXhkSktjaHNxdngwSXhRWGNGOE5ER2RoQUJXc3FpQnd3dUNXSm1wc2FIVDNldTZkR05aRk9Ja043UXZ1bEVMTXV2YW5naHpEcVZVNWkxNWNpc3VWdUplTlJTc0VTNGZkNzQxSmxIS0llYlkxa3A1MnhmOFVMU1NCelE?oc=5",
   "site": "ensonhaber.com",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "ba33ef5b7576",
@@ -8319,13 +8340,14 @@
   "neden": "Güncel resmî açıklama",
   "g": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPWGNNdWtwWGZIdU42ZlpYWFZWVk1oeGRlN1Vadm9JZ29rUGZLWU5jY2NIY082bnRsbjFOWll3NGFzWjBuMlhyTUlPUXhwenhYTG5qdzg1eGd2X3A4Si04Y0ZsaTV0aXdNZndTdjM1NHdqZVRJWXZQblQwUnU4cV9FLWlTUEFNQlR2ZTl3ajczcmZOZ19paXB6VGRyRGtxMVEzWDFhZ1MzSzBaczhUWDVhamRTdXVGclp1TzBlSlU2aEY5dlJIRmg1ZTlETmJzQjl3WWYzTjY4aWRpV2RPUWxFOVVIaUh5ZW5la3FUeU5uVTNfamxNd2UtUS1OZzdHb2pQci0zVExfcENwc2lhNG5CX3JiWWxFclJxYjRmOVJUdWRhYVNhdms4UTVLc3lsZkFXNDYtQmZDWHZtQXpUYzF4ektSS1Z3dXBNaU1iLWpjbnVzMlFHUnBMV1VsN2hGTHViNTVNZ3ZlTDVCZzFMcmhSNEFBR09XTjlFQ3FDNERNNlh1V1RySGktOV9QQVQ5S0kxd3o0OEVJRE1IVVlQRWt2MWdxcGxmSlAwX2lLU2d6UGFFNTJJN1JkLS15TmlWTXd0SGd0X3BOTDJBSzhYR3gtNWJDdEJIRnB1dXQtU1Exb1JOZlFLQkNpRGJzSHVfdy1HUGU5QnlaV1pBZ19jNjF5QmZaNlJYLXdhYmRhNWVibmpqTlN3WXV4TDA2a1ctRHkwWm9lbXBlY1ZyLUh2dUU2QkxwS3FkX3RieURoLVV6YWw5UQ?oc=5",
   "site": "petra.gov.jo",
-  "tries": 1
+  "tries": 2,
+  "v": "kapali"
  },
  {
   "id": "49dfd0f88f0e",
   "title": "Bakan Uraloğlu’ndan Hicaz Demir Yolu Açıklaması: Kalkınma Yolu ile Canlanıyor",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjEzejYxSHZZbXZwMm9LQU9MakdZOEF1Zjg2TFg5UEE2dHZqWFpsbmZMNmk1MkJRcXgyNUdaUVNSOXprQUVDUGNpU3Z3bFFyRTVnR2U3eUt2dl9jWDJUQTlWd0ZiLTBkU1FWQ05WZjdGM1VNdDlENWl1YUdTd1pGNnREWVpQTjBfeDdDdC03cWhVSXhSV01r?oc=5",
+  "url": "https://www.haberege.com.tr/bakan-uraloglundan-hicaz-demir-yolu-paylasimi-1788256630-3662150",
   "source": "Haber Ege",
   "lang": "tr",
   "date": "2026-09-01T07:00:00.000Z",
@@ -8347,13 +8369,15 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    188
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjEzejYxSHZZbXZwMm9LQU9MakdZOEF1Zjg2TFg5UEE2dHZqWFpsbmZMNmk1MkJRcXgyNUdaUVNSOXprQUVDUGNpU3Z3bFFyRTVnR2U3eUt2dl9jWDJUQTlWd0ZiLTBkU1FWQ05WZjdGM1VNdDlENWl1YUdTd1pGNnREWVpQTjBfeDdDdC03cWhVSXhSV01r?oc=5",
+  "tries": 1
  },
  {
   "id": "3a2c47c0dcf7",
   "title": "Hicaz Demir Yolu nedir? Hicaz Demir Yolu projesi ve güzergahı...",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUDFlZ0NpZlN4Qnc5MnBaWTNfY25qcDhzZzJEZFdSdklmMktHdXd2aHhUdUN6b0hOZEk4eGd0SGIxOXo2ejMtTlk2LTNVUjlBQWlRYU81dlNPZ29aWWZTQ2dNRHNMaFhYM1ltWHQ3Rm9zc1NvbC1lTzRGRjBfczjSAYQBQVVfeXFMTVpsSXZzT2JoZjFuS0VEQUllRjg4MTlrRDItMEJTemdvYk5nWHUzMTdVZGh3ZXJYYjJmenAxSFJzOS03UHdYRTBja2k2VmRlZ3lyUUdpMHFRWHN0YThlV0hXT24xNDV3clc5MXdVdmpZREVPelpacm1STlFKWG9FMkJxMkZ1?oc=5",
+  "url": "https://www.fikriyat.com/galeri/tarih/hicaz-demir-yolunun-huzunlu-hikayesi",
   "source": "Fikriyat",
   "lang": "tr",
   "date": "2026-08-30T07:00:00.000Z",
@@ -8369,13 +8393,16 @@
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUDFlZ0NpZlN4Qnc5MnBaWTNfY25qcDhzZzJEZFdSdklmMktHdXd2aHhUdUN6b0hOZEk4eGd0SGIxOXo2ejMtTlk2LTNVUjlBQWlRYU81dlNPZ29aWWZTQ2dNRHNMaFhYM1ltWHQ3Rm9zc1NvbC1lTzRGRjBfczjSAYQBQVVfeXFMTVpsSXZzT2JoZjFuS0VEQUllRjg4MTlrRDItMEJTemdvYk5nWHUzMTdVZGh3ZXJYYjJmenAxSFJzOS03UHdYRTBja2k2VmRlZ3lyUUdpMHFRWHN0YThlV0hXT24xNDV3clc5MXdVdmpZREVPelpacm1STlFKWG9FMkJxMkZ1?oc=5",
+  "site": "fikriyat.com",
+  "tries": 1
  },
  {
   "id": "1a496b4fbe23",
   "title": "Suriye ve Suudi Arabistan arasında yeni Hicaz Demiryolu Projesi'ni de ilgilendiren işbirliği anlaşmaları imzalandı",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlo4TGtoa0k5WUVHYXBrRGtQSUFTS3NYRDVXQ3d1ZEZCVDRqSFB0WDJUenZUeUVuT1R4OVJKZVk3VkRuRElSN3J0bUxKQ2JYUVJKMF8xZEdKMTlLVDZQSTZFblJBT2ZWdXZBOEgzb09xVUg3RmNnUVAzWDBnSWpyVXZTSm9ldDNFRnc1clpCV0h1UnloSHV6MUpPRkRXRExNcHpUdEdKellLOVhOLTJ0ODlLN2lTVWJSV09vNzNiWXpScXJCWUpVZ0Q4ck1hRXpyUzdSSUFpci1JN2Z5Y0xn?oc=5",
+  "url": "https://www.patronlardunyasi.com/suriye-ve-suudi-arabistan-arasinda-yeni-hicaz-demiryolu-projesini-de-ilgilendiren-isbirligi-anlasmalari-imzalandi",
   "source": "Patronlar Dünyası",
   "lang": "tr",
   "date": "2026-08-27T12:29:45.000Z",
@@ -8391,19 +8418,32 @@
   "hat": "koridor",
   "no": 1270,
   "kod": [
+   "C2",
+   "D2",
+   "D7",
    "G2",
-   "G4"
+   "G4",
+   "G5",
+   "G6"
   ],
   "kat": "Uluslararası anlaşma",
   "stage14": 4,
   "yildiz": 3,
-  "neden": "Projede somut aşama bildiren haber"
+  "neden": "Projede somut aşama bildiren haber",
+  "g": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlo4TGtoa0k5WUVHYXBrRGtQSUFTS3NYRDVXQ3d1ZEZCVDRqSFB0WDJUenZUeUVuT1R4OVJKZVk3VkRuRElSN3J0bUxKQ2JYUVJKMF8xZEdKMTlLVDZQSTZFblJBT2ZWdXZBOEgzb09xVUg3RmNnUVAzWDBnSWpyVXZTSm9ldDNFRnc1clpCV0h1UnloSHV6MUpPRkRXRExNcHpUdEdKellLOVhOLTJ0ODlLN2lTVWJSV09vNzNiWXpScXJCWUpVZ0Q4ck1hRXpyUzdSSUFpci1JN2Z5Y0xn?oc=5",
+  "q": [
+   "Şam ile Riyad arasında demiryolu alanında imzalanan yeni anlaşma, Türkiye, Suriye, Ürdün ve Suudi Arabistan'ın tarihi Hicaz Demiryolu güzergâhını yeniden canlandırma planlarının da önemli bir parçası olarak öne çıkıyor.",
+   "Osmanlı döneminde Şam’dan başlayarak Ürdün üzerinden Medine’ye ulaşan Hicaz Demiryolu'nun modern bir ulaşım koridoruna dönüştürülmesi için son dönemde bölge ülkeleri arasında peş peşe anlaşmalar imzalanmıştı."
+  ],
+  "sum": "Suriye ve Suudi Arabistan, demiryolu ve lojistik alanlarında işbirliğini güçlendirecek iki mutabakat zaptı imzaladı. Anlaşma, Türkiye, Suriye, Ürdün ve Suudi…",
+  "au": "Mustafa Ali Aykol",
+  "v": "okundu"
  },
  {
   "id": "53c8f70c4dc4",
   "title": "وزير النقل السعودي: 4 اتفاقيات مع سوريا للطرق والسكك الحديدية والبريد والطيران",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JX0I1bTMwQmtoUlV5NENfWmxZckV0V1l5azdHYm9PUTdfNGJ6Q3UzLV9IcnJQWmJBNEJiZUlPdDhuZ2twamEyeUtMLXE4M2xZWllLUThyUFlDTVgzQ2kxRWoxdC1ucmhKekhCLUhNcV9WZw?oc=5",
+  "url": "https://www.albiladpress.com/news/2026/6527/finance/1016392.html",
   "source": "جريدة البلاد",
   "lang": "ar",
   "date": "2026-08-27T07:00:00.000Z",
@@ -8425,13 +8465,15 @@
   "kat": "Uluslararası anlaşma",
   "stage14": 2,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JX0I1bTMwQmtoUlV5NENfWmxZckV0V1l5azdHYm9PUTdfNGJ6Q3UzLV9IcnJQWmJBNEJiZUlPdDhuZ2twamEyeUtMLXE4M2xZWllLUThyUFlDTVgzQ2kxRWoxdC1ucmhKekhCLUhNcV9WZw?oc=5",
+  "tries": 1
  },
  {
   "id": "8fe20f696f34",
   "title": "خارطة طريق سورية لبنانية لإحياء الربط السككي وتسهيل التجارة الإقليمية",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNTURQakpKQWlfN3J1bTZ6dDZUNDdqWHI2c0FiajVVVWNULXFvOU93eHBkODJNQkJ1MTBDR2gyaHNDc3hDVkQ3RzN5YWlQRUMxbmlPTkdsRWx1Y2piaHg4YmRpLXF3aXN0YnczOUQycXFIRXg3TFdva216NTlweHpUWllTVmxIcnhkaXBmaTZNd0J1VU5GVEZobE94V1k3R19adlhodTNzd2dSTm1Pc0tMNFhwVm92aURidmgxQ0FialIwcW43VGxCVGRDUmtDTVQyRERWdWxlUzNsUWJ0bWZVOEROYmYtU19NelZtUzhCcnFPZTQyR1pyLWEtLW5hOFZvLXVwdHk3MElHMmVmX1dseGlkU1VTMjJvdjF2QUZFa1UzYTljSVd0OVFkUmkwSVpub3NhWXN1enRBWjFxY3d2RjIzS3UzQXRwaG5yc2VpN1VJV3hrYU52cQ?oc=5",
+  "url": "https://www.aljazeera.net/ebusiness/2026/8/25/%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AA%D8%AA%D8%B9%D9%87%D8%AF%D8%A7%D9%86-%D8%A8%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B1%D8%A8%D8%B7",
   "source": "الجزيرة نت",
   "lang": "ar",
   "date": "2026-08-25T07:00:00.000Z",
@@ -8449,19 +8491,24 @@
   "tr": "Demiryolu bağlantısını canlandıracak ve bölgesel ticareti kolaylaştıracak bir Suriye-Lübnan yol haritası",
   "kod": [
    "D1",
+   "D2",
    "F9",
    "G6"
   ],
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 3,
-  "neden": "Tarih anlatımı veya miras teması içeren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNTURQakpKQWlfN3J1bTZ6dDZUNDdqWHI2c0FiajVVVWNULXFvOU93eHBkODJNQkJ1MTBDR2gyaHNDc3hDVkQ3RzN5YWlQRUMxbmlPTkdsRWx1Y2piaHg4YmRpLXF3aXN0YnczOUQycXFIRXg3TFdva216NTlweHpUWllTVmxIcnhkaXBmaTZNd0J1VU5GVEZobE94V1k3R19adlhodTNzd2dSTm1Pc0tMNFhwVm92aURidmgxQ0FialIwcW43VGxCVGRDUmtDTVQyRERWdWxlUzNsUWJ0bWZVOEROYmYtU19NelZtUzhCcnFPZTQyR1pyLWEtLW5hOFZvLXVwdHk3MElHMmVmX1dseGlkU1VTMjJvdjF2QUZFa1UzYTljSVd0OVFkUmkwSVpub3NhWXN1enRBWjFxY3d2RjIzS3UzQXRwaG5yc2VpN1VJV3hrYU52cQ?oc=5",
+  "sum": "أعلن وزيرا النقل في سوريا ولبنان من دمشق عن خارطة طريق لتطوير الربط السككي والبري، تشمل خط طرابلس-حمص وافتتاح معابر جديدة، لتعزيز النمو الاقتصادي وربط المتوسط بالخليج العربي وتركيا والعراق.",
+  "v": "gecmiyor",
+  "sumTr": "Suriye ve Lübnan Ulaştırma Bakanları Şam'dan, ekonomik büyümeyi artırmak ve Akdeniz'i Basra Körfezi, Türkiye ve Irak'a bağlamak amacıyla Trablus-Humus hattı ve yeni geçişlerin açılması da dahil olmak üzere demiryolu ve kara bağlantısının geliştirilmesine yönelik bir yol haritası duyurdu."
  },
  {
   "id": "3d84a32b0764",
   "title": "متصرف الجيزة: اطلاق حملة نظافة شاملة في منطقة الخط الحديدي الحجازي",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOMzhWLUJSSF9QcUd5cDZOTUhlaFZQNXR4VmtZOUJ5UUtzdmNuMmM1NXBjZVRPa1JERE8ydVFyRExJTkdlcHNfblkxMHZuRkpWN193WXdzT2JrZVhSQi1nR0tTLUxxUHdUTTU1NG5PX1JRTjJNXzJFU1BjR1J4NV94UFo2d0xzVVo4bnE2VmpEZ3VVMElKbFZhcUI5dzczRU5ad0tlMFhMNHVSLVJxTnhCaDZjZkdWZ3l6WE1udkVtOGFRU1JXREtCa3I2ZDJRbzBhUGY1V25nRWtlNnZPWnJrN01lVmo3SG9ETFhVZml4RHl1ZTdjRkJHMWVqb1RjX3BIbWsxVUJRbVlLMkhPel9MbmRWbGw0aFhKMjJ3ejlEVE9RZEZvbnB3dTgxRTRNajdKN1FxaGZYakdRLUZWZE9ja0h6SHVYdGJqeTlEV21HWGJ3MHR0cFZQTkc5eUx6ODUzWGRaZHQyc0lSRkkzc2dIMFpHVlpuVkY0djFPTXQyampKS0lFT19XaWdzSlZJYW9tY201SHVaOWtmeks5VjlBQ3hwNWxqeGxQSFRaQnZjYmJMUnpNNUtjT3dnUEEtanRlaVNIVV9LNG9QTHVhT2h6NUk1eWdSdlBZdWJtQ0J3UEw2dmdaVjVYWjRfMHFIOExseGVCZUppandGT1FuSmVQdXJPZnVpMEtIN0VscTJmUkNyNGRONjAtSXpLcw?oc=5",
+  "url": "https://www.addustour.com/articles/1585296-%D9%85%D8%AA%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D8%A7%D8%B7%D9%84%D8%A7%D9%82-%D8%AD%D9%85%D9%84%D8%A9-%D9%86%D8%B8%D8%A7%D9%81%D8%A9-%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A",
   "source": "جريدة الدستور",
   "lang": "ar",
   "date": "2026-08-20T07:00:00.000Z",
@@ -8472,16 +8519,32 @@
   ],
   "tr": "Gize Valiliği: Hegazy Demiryolu bölgesinde kapsamlı bir temizlik kampanyası başlatılıyor",
   "no": 185,
-  "kod": [],
+  "kod": [
+   "G2"
+  ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOMzhWLUJSSF9QcUd5cDZOTUhlaFZQNXR4VmtZOUJ5UUtzdmNuMmM1NXBjZVRPa1JERE8ydVFyRExJTkdlcHNfblkxMHZuRkpWN193WXdzT2JrZVhSQi1nR0tTLUxxUHdUTTU1NG5PX1JRTjJNXzJFU1BjR1J4NV94UFo2d0xzVVo4bnE2VmpEZ3VVMElKbFZhcUI5dzczRU5ad0tlMFhMNHVSLVJxTnhCaDZjZkdWZ3l6WE1udkVtOGFRU1JXREtCa3I2ZDJRbzBhUGY1V25nRWtlNnZPWnJrN01lVmo3SG9ETFhVZml4RHl1ZTdjRkJHMWVqb1RjX3BIbWsxVUJRbVlLMkhPel9MbmRWbGw0aFhKMjJ3ejlEVE9RZEZvbnB3dTgxRTRNajdKN1FxaGZYakdRLUZWZE9ja0h6SHVYdGJqeTlEV21HWGJ3MHR0cFZQTkc5eUx6ODUzWGRaZHQyc0lSRkkzc2dIMFpHVlpuVkY0djFPTXQyampKS0lFT19XaWdzSlZJYW9tY201SHVaOWtmeks5VjlBQ3hwNWxqeGxQSFRaQnZjYmJMUnpNNUtjT3dnUEEtanRlaVNIVV9LNG9QTHVhT2h6NUk1eWdSdlBZdWJtQ0J3UEw2dmdaVjVYWjRfMHFIOExseGVCZUppandGT1FuSmVQdXJPZnVpMEtIN0VscTJmUkNyNGRONjAtSXpLcw?oc=5",
+  "site": "addustour.com",
+  "q": [
+   "متصرف الجيزة: اطلاق حملة نظافة شاملة في منطقة الخط الحديدي الحجازي",
+   "أطلقت متصرفية لواء الجيزة، بالتعاون مع البلدية والشرطة المجتمعية، حملة نظافة شاملة في منطقة الجيزة الخط الحديدي الحجازي الأردني."
+  ],
+  "sum": "الجيزة - الدستور - أحمد الحراوي&nbsp; أطلقت متصرفية لواء الجيزة، بالتعاون مع البلدية والشرطة المجتمعية،&nbsp; حملة نظافة شاملة في منطقة الجيزة&nbsp; الخط الحديدي الحجازي الأردني. واُنطلقت فعاليات الحملة بمشاركة واسعة من كوادر النظافة والآليات...",
+  "au": "حمزة ابو رمان",
+  "v": "okundu",
+  "sumTr": "Giza - Al-Dustour - Ahmed Al-Harrawi Giza Bölge Belediyesi, belediye ve toplum polisi ile işbirliği içinde, Ürdün Hicazi Demiryolu olan Giza bölgesinde kapsamlı bir temizlik kampanyası başlattı. Kampanya faaliyetleri temizlik personeli ve makinelerin geniş katılımıyla başlatıldı...",
+  "qTr": [
+   "Gize Valiliği: Hegazy Demiryolu bölgesinde kapsamlı bir temizlik kampanyası başlatılıyor",
+   "Giza Bölge Belediyesi, belediye ve toplum polisi ile işbirliği içinde, Ürdün Hicazi Demiryolu olan Giza bölgesinde kapsamlı bir temizlik kampanyası başlattı."
+  ]
  },
  {
   "id": "f3f1b58efaf7",
   "title": "الحكومة الأردنية تعلن وظيفة قيادية شاغرة.. مدير عام الخط الحديدي الحجازي الأردني | مدار الساعة",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcjNrencteFZ2U2pobUlmT2tna2ZYM1NZYU42TTFkSENJaDBKY1FyUWh2TWl6VFVPa2ZMcjVjNllKY2FOUFZWa2xMSF9FOU95akJRT3BnX1dhSVVlVERac3Vjck5TanBHdWMtV05IQkY2aklFejQ0S3ZoRTVaUXhGQ2JvX0tCa3NTZXk1TTgyajhZbURhSnpyMUtDUnJJM3JQbjdvMFRMWnRlR0VIY1pESG1Qem1DbUtGU28td1hJbHpoZkoyTU41eFRuSTJYOGh0T1gyb0tiU29KY240a2tXVms0bk90bENieFNyZGJqSVJCNnVYNkF5aHdmdHdCRmlsV05tLVVDcGJZRERN0gGHAkFVX3lxTE91RzI2SVY1X3d6RmhvdHdSQ2NhYXdpUjhlS2NvNmxxWFFIVE5mNExNMGotYlFJQW4wYkVqVVhqZXpGMVowRl9CVFdFWmRpOHV2UVhrZzlXZzNvNEJveTFpMVVRUUpsaWxwY3dHZTRlZ2E0M2NGNGYzWXlqSExIdGQ3amxIeVpiZFEtLUZVYUEyLXRnQXpXdmpydmxGdmNjVHN0QnRQRlRNNlR5V2RXa2tmOFliT2g1YjhxUUoweDZyYkw0Z2R0ckRqMkR5OEJYRTU1LUhmZlp1OXFudWdzTUpkUXRoMnpDWnpQUUc3SjFtZmhLc2p5REJlajVRTGk5cVBqbmJHYk1Z?oc=5",
+  "url": "https://alsaa.net/article/648774/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%88%D8%B8%D9%8A%D9%81%D8%A9",
   "source": "مدار الساعة",
   "lang": "ar",
   "date": "2026-08-18T07:00:00.000Z",
@@ -8500,13 +8563,26 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    165
+  ],
+  "g": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcjNrencteFZ2U2pobUlmT2tna2ZYM1NZYU42TTFkSENJaDBKY1FyUWh2TWl6VFVPa2ZMcjVjNllKY2FOUFZWa2xMSF9FOU95akJRT3BnX1dhSVVlVERac3Vjck5TanBHdWMtV05IQkY2aklFejQ0S3ZoRTVaUXhGQ2JvX0tCa3NTZXk1TTgyajhZbURhSnpyMUtDUnJJM3JQbjdvMFRMWnRlR0VIY1pESG1Qem1DbUtGU28td1hJbHpoZkoyTU41eFRuSTJYOGh0T1gyb0tiU29KY240a2tXVms0bk90bENieFNyZGJqSVJCNnVYNkF5aHdmdHdCRmlsV05tLVVDcGJZRERN0gGHAkFVX3lxTE91RzI2SVY1X3d6RmhvdHdSQ2NhYXdpUjhlS2NvNmxxWFFIVE5mNExNMGotYlFJQW4wYkVqVVhqZXpGMVowRl9CVFdFWmRpOHV2UVhrZzlXZzNvNEJveTFpMVVRUUpsaWxwY3dHZTRlZ2E0M2NGNGYzWXlqSExIdGQ3amxIeVpiZFEtLUZVYUEyLXRnQXpXdmpydmxGdmNjVHN0QnRQRlRNNlR5V2RXa2tmOFliT2g1YjhxUUoweDZyYkw0Z2R0ckRqMkR5OEJYRTU1LUhmZlp1OXFudWdzTUpkUXRoMnpDWnpQUUc3SjFtZmhLc2p5REJlajVRTGk5cVBqbmJHYk1Z?oc=5",
+  "site": "alsaa.net",
+  "q": [
+   "مدار الساعة - أعلنت رئاسة الوزراء اليوم الثلاثاء عن توافر شاغر وظيفة مدير عام مؤسسة الخط الحديدي الحجازي الأردني.",
+   "مدار الساعةأخبار الأردنرئاسة الوزراءمؤسسة الخط الحديدي الحجازي الأردنيالخط الحديدي الحجازي"
+  ],
+  "sum": "أعلنت رئاسة الوزراء اليوم الثلاثاء عن توافر شاغر وظيفة مدير عام مؤسسة الخط الحديدي الحجازي الأردني.ودعت رئاسة الوزراء من تتوافر فيه متطلبات إشغال هذه",
+  "v": "okundu",
+  "sumTr": "Başbakan bugün, Salı günü, Ürdün Hicazi Demiryolu Şirketi Genel Müdürü pozisyonu için boş bir pozisyon bulunduğunu duyurdu. Başbakan, şartları taşıyan kişileri bu göreve davet etti.",
+  "qTr": [
+   "24 saat - Başbakan bugün Salı günü, Ürdün Hicazi Demiryolu Şirketi Genel Müdürü pozisyonu için boş bir pozisyon bulunduğunu duyurdu.",
+   "24 saat, Jordan News, Başbakan, Ürdün Hicazi Demiryolu Şirketi, Hicazi Demiryolu"
   ]
  },
  {
   "id": "65a92f56386e",
   "title": "Türkiye, Suriye, Ürdün ve Suudi Arabistan’ın Hicaz Demiryolu’nu canlandırma projesine BAE ve Umman da katılmak istiyor",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSmtiRTk0cVpLUmNYa29ZSjR1YkZ5Um85Q093UDNFR2NvdFJxM3kyTVA1d1dza20tMjJIeldfWWtTUXBUdmtjbE1YRkpwbUlNWU1uaTRyNE53aGREOXZhMWozZkN6Nms5RG9yb1RRSWFlZU5CVENIN05fLU9wRFZJd3RtV19wVjF4dDJSWmxFQURsMFZBeXhrVlkwWFVBaUJPeDk1YUk5VnBqU2FhaWoyWFRDWjVWNnhlNEtCUWdOcmxPcE95SlloaXpITEJvdm90MU5EdDdoQXFZYWNjYmJ5QQ?oc=5",
+  "url": "https://www.patronlardunyasi.com/turkiye-suriye-urdun-ve-suudi-arabistanin-hicaz-demiryolunu-canlandirma-projesine-bae-ve-umman-da-katilmak-istiyor",
   "source": "Patronlar Dünyası",
   "lang": "tr",
   "date": "2026-08-17T14:22:44.000Z",
@@ -8522,17 +8598,29 @@
    "SA"
   ],
   "no": 1267,
-  "kod": [],
+  "kod": [
+   "B1",
+   "D2",
+   "G6"
+  ],
   "kat": "Güncel gelişme",
   "stage14": 1,
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSmtiRTk0cVpLUmNYa29ZSjR1YkZ5Um85Q093UDNFR2NvdFJxM3kyTVA1d1dza20tMjJIeldfWWtTUXBUdmtjbE1YRkpwbUlNWU1uaTRyNE53aGREOXZhMWozZkN6Nms5RG9yb1RRSWFlZU5CVENIN05fLU9wRFZJd3RtV19wVjF4dDJSWmxFQURsMFZBeXhrVlkwWFVBaUJPeDk1YUk5VnBqU2FhaWoyWFRDWjVWNnhlNEtCUWdOcmxPcE95SlloaXpITEJvdm90MU5EdDdoQXFZYWNjYmJ5QQ?oc=5",
+  "q": [
+   "Osmanlı İmparatorluğu’nun en önemli ulaşım projelerinden biri olan Hicaz Demiryolu, aradan geçen 118 yılın ardından bu kez çok daha büyük bir bölgesel ulaşım projesinin omurgası olmaya hazırlanıyor.",
+   "Abdülhamid döneminde yapımına başlanan ve 1908’de Medine’ye ulaşan Hicaz Demiryolu, Şam ile Medine arasında doğrudan demiryolu bağlantısı kurmuştu."
+  ],
+  "sum": "İstanbul ile Mekke’yi 118 yıl sonra yeniden bağlayacak Hicaz Demiryolu için Türkiye, Suriye, Ürdün ve Suudi Arabistan anlaşmıştı. Hürmüz Krizi’nin bir türlü…",
+  "au": "Edanur Aktürk Aykol",
+  "v": "okundu"
  },
  {
   "id": "3310dc8d0846",
   "title": "Von Istanbul nach Bagdad: Die Rückkehr der Hedschasbahn",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHdlZra0FUY1dJZTRVMHN0ME5QdE1XOWRpVl9DaWVUYU9sRUpXcjRFOXE0S1lKYWlmVk1CYkNWNUZ1aVU1QWJoVnluTTJORVloNW9XWDY1Q044eW5LWU1qeFhLckMxRDZFblpHSEdYbGFEUVQ3dEE?oc=5",
+  "url": "https://esut.de/2026/08/meldungen/73034/rueckkehr-der-hedschasbahn/",
   "source": "ESUT - Europäische Sicherheit & Technik",
   "lang": "de",
   "date": "2026-08-14T07:00:00.000Z",
@@ -8546,16 +8634,31 @@
   ],
   "no": 1266,
   "tr": "İstanbul'dan Bağdat'a: Hicaz Demiryolunun Dönüşü",
-  "kod": [],
+  "kod": [
+   "A1"
+  ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHdlZra0FUY1dJZTRVMHN0ME5QdE1XOWRpVl9DaWVUYU9sRUpXcjRFOXE0S1lKYWlmVk1CYkNWNUZ1aVU1QWJoVnluTTJORVloNW9XWDY1Q044eW5LWU1qeFhLckMxRDZFblpHSEdYbGFEUVQ3dEE?oc=5",
+  "q": [
+   "Mehr als ein Jahrhundert nach ihrer Eröffnung könnte die Hedschasbahn vor einer Renaissance stehen.",
+   "Besonders die sogenannte Hedschasbahn über Damaskus, Amman und Ma‘an bis hin zu den Heiligen Stätten in Mekka und Medina erleichterte nicht nur Pilgerreisen in die Geburtsregion des Islam, sondern auch die militärische Kontrolle bis tief in die Wüstengebiete der Arabischen Halbinsel."
+  ],
+  "sum": "Mehr als ein Jahrhundert nach ihrer Eröffnung könnte die Hedschasbahn vor einer Renaissance stehen. Ankara, Damaskus und Amman planen die",
+  "au": "ES&amp;T Redaktion",
+  "v": "okundu",
+  "sumTr": "Hicaz Demiryolu, açılışının üzerinden bir asırdan fazla süre geçtikten sonra bir rönesansın eşiğinde olabilir. Ankara, Şam ve Amman bunu planlıyor",
+  "qTr": [
+   "Hicaz Demiryolu, açılışının üzerinden bir asırdan fazla süre geçtikten sonra bir rönesansın eşiğinde olabilir.",
+   "Özellikle Şam, Amman ve Ma'an üzerinden Mekke ve Medine'deki kutsal yerlere giden Hicaz Demiryolu, yalnızca İslam'ın doğduğu yere yapılan hac ziyaretlerini kolaylaştırmakla kalmadı, aynı zamanda Arap Yarımadası'nın çöl bölgelerinin derinliklerindeki askeri kontrolü de kolaylaştırdı."
+  ]
  },
  {
   "id": "ff27af103057",
   "title": "Bakan Uraloğlu: Orta Koridor, Kalkınma Yolu Koridoru ve Hicaz Demir Yolu Avrupa'ya doğru gitmeli",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3haLXUydm9iZVlacU5qamIxSXlkTWVEZktSRHh0SGF1RDZUN0xEcU1CZWhUS1NmY3FQTXA2UmVrOXFtU3RlcFlwbnZPbnNCUlpURjlIeWFIVmRtb3lCeDZ2WERqSDRCUjdFLURDT2JZb0lqRENaLWt1TGd2Xy01WVlfc2tmUE8tNjRNc0lueG5LM3BEcDZtMExHdXdHZS1IWDNEbzRVMW0wVTRNTjVqc0xyRzBiM1g3R29ZdnZTaktmVk1tMzFQLVdn?oc=5",
+  "url": "https://aa.com.tr/tr/ekonomi/bakan-uraloglu-orta-koridor-kalkinma-yolu-koridoru-ve-hicaz-demir-yolu-avrupaya-dogru-gitmeli/4026557",
   "source": "Anadolu Ajansı",
   "lang": "tr",
   "date": "2026-08-13T07:00:00.000Z",
@@ -8569,19 +8672,29 @@
   "hat": "koridor",
   "no": 183,
   "kod": [
+   "D2",
    "D5",
-   "D7"
+   "D7",
+   "G4"
   ],
   "kat": "Güncel gelişme",
   "stage14": 2,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3haLXUydm9iZVlacU5qamIxSXlkTWVEZktSRHh0SGF1RDZUN0xEcU1CZWhUS1NmY3FQTXA2UmVrOXFtU3RlcFlwbnZPbnNCUlpURjlIeWFIVmRtb3lCeDZ2WERqSDRCUjdFLURDT2JZb0lqRENaLWt1TGd2Xy01WVlfc2tmUE8tNjRNc0lueG5LM3BEcDZtMExHdXdHZS1IWDNEbzRVMW0wVTRNTjVqc0xyRzBiM1g3R29ZdnZTaktmVk1tMzFQLVdn?oc=5",
+  "site": "aa.com.tr",
+  "q": [
+   "Türkiye olarak, Uzak Doğu’dan gelen Orta Koridor, Irak'tan gelen Kalkınma Yolu Koridoru, Suudi Arabistan'dan başlayıp Ürdün'den, Suriye'den Türkiye'ye gelen modern Hicaz Demir Yolu'nun elbette nihai noktasının Türkiye olmadığı, bunun mutlaka Avrupa'ya doğru gitmesi gerektiği konusunda hemfikiriz."
+  ],
+  "sum": "Ulaştırma ve Altyapı Bakanı Uraloğlu, Türkiye olarak Orta Koridor'un, Kalkınma Yolu Koridoru'nun, modern Hicaz Demir Yolu'nun nihai noktasının Türkiye olmadığını belirterek, \"Bunun mutlaka Avrupa'ya doğru gitmesi gerektiği konusunda hemfikiriz\" dedi. | Anadolu Ajansı",
+  "au": "Dzhanan Mehmed Ismail",
+  "v": "okundu"
  },
  {
   "id": "6a53dd57e17d",
   "title": "قطار الحجاز يعود.. كيف سيرسم مشروع السكك الجديد تحالفات المنطقة؟",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZ2hiR2lkOGFUQVZDNzZrUWFDX1JuSWFETmVRckRLNXdwUkEwakdBVG45cUNxOXJrcDd2VndZOVcyS2w5YVdicE5HaGFSdmNEU0J2aDY0MjlILTQzUTBwcVJnb1JSbEFKV2J5T2k2NzR3blhleWVMcm1wSklRYWlPdFYyS3gwdEl6S3U5SVYyMm4yLXJEYXVTVlpkazA3bXNrQXlmU1JWZ2ZWb2FDXzFRUHViVXZZTGZ1bEJOZGZsUDdfYjdPSDR4S1czQ3B2TUtTZTFUMEhFWmN6UnZsdUhzUkhmdFhib29Bak02WUdyTjFFYmtBWU9nTm1OTjY5QjNMQzNaWm9fdHN2Z3Jnb0hkNzYtMlJ4a3Q0V0RmUGttWDZQOHUwR1ZBT2o4QV9lalNhWk5zaTZ5dEVCLVdmVnp4V2pLZFUxZ3VkaWpvRi15UmFOSk1VY25jVmI2ZzhMN2N6UnpwdTd3?oc=5",
+  "url": "https://www.aljazeera.net/video/scales/2026/8/12/%D9%82%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D9%8A%D8%B9%D9%88%D8%AF-%D9%83%D9%8A%D9%81-%D8%B3%D9%8A%D8%B1%D8%B3%D9%85-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B3%D9%83%D9%83",
   "source": "الجزيرة نت",
   "lang": "ar",
   "date": "2026-08-12T07:00:00.000Z",
@@ -8592,16 +8705,39 @@
   ],
   "tr": "Hicaz treni geri dönüyor.. Yeni demiryolu projesi bölge ittifaklarını nasıl şekillendirecek?",
   "no": 182,
-  "kod": [],
+  "kod": [
+   "A1",
+   "C3",
+   "C4",
+   "D1",
+   "D7",
+   "F9",
+   "G5",
+   "G6",
+   "G9"
+  ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZ2hiR2lkOGFUQVZDNzZrUWFDX1JuSWFETmVRckRLNXdwUkEwakdBVG45cUNxOXJrcDd2VndZOVcyS2w5YVdicE5HaGFSdmNEU0J2aDY0MjlILTQzUTBwcVJnb1JSbEFKV2J5T2k2NzR3blhleWVMcm1wSklRYWlPdFYyS3gwdEl6S3U5SVYyMm4yLXJEYXVTVlpkazA3bXNrQXlmU1JWZ2ZWb2FDXzFRUHViVXZZTGZ1bEJOZGZsUDdfYjdPSDR4S1czQ3B2TUtTZTFUMEhFWmN6UnZsdUhzUkhmdFhib29Bak02WUdyTjFFYmtBWU9nTm1OTjY5QjNMQzNaWm9fdHN2Z3Jnb0hkNzYtMlJ4a3Q0V0RmUGttWDZQOHUwR1ZBT2o4QV9lalNhWk5zaTZ5dEVCLVdmVnp4V2pLZFUxZ3VkaWpvRi15UmFOSk1VY25jVmI2ZzhMN2N6UnpwdTd3?oc=5",
+  "site": "aljazeera.net",
+  "q": [
+   "سلطت حلقة (2026/8/12) من برنامج \"موازين\" الضوء على مشروع الربط السككي بين المملكة العربية السعودية وتركيا عبر الأردن وسوريا، بوصفه ممرا بريا إستراتيجيا يصل آسيا بأوروبا، ويعيد إلى الواجهة إرث سكة حديد الحجاز بعد أكثر من قرن على توقفها.",
+   "وتعيد هذه الخريطة إلى الذاكرة سكة حديد الحجاز، التي ربطت المدينة المنورة بدمشق ثم بالأراضي التركية، وأسهمت في نقل الحجاج والأفراد والبضائع وتعزيز التبادل الاقتصادي والثقافي بين مدن المنطقة، قبل أن تتوقف بعد نحو 8 سنوات بسبب الحرب العالمية الأولى والثورة العربية."
+  ],
+  "sum": "يعيد مشروع السكك السعودية التركية إحياء مسار الحجاز عبر ممر يربط آسيا بأوروبا، وسط رهانات اقتصادية وأمنية قد تعيد تشكيل طرق التجارة والتحالفات في المنطقة.",
+  "v": "okundu",
+  "sumTr": "Suudi-Türk demiryolu projesi, bölgedeki ticaret yollarını ve ittifakları yeniden şekillendirebilecek ekonomik ve güvenlik bahisleri ortasında, Asya'yı Avrupa'ya bağlayan bir koridor üzerinden Hicaz rotasını yeniden canlandırıyor.",
+  "qTr": [
+   "“Mawazine” programının (8/12/2026) bölümü, Ürdün ve Suriye üzerinden Suudi Arabistan Krallığı ile Türkiye arasındaki, Asya'yı Avrupa'ya bağlayan stratejik bir kara koridoru olan ve durdurulduktan bir asırdan fazla bir süre sonra Hicaz Demiryolunun mirasını yeniden ön plana çıkaran demiryolu bağlantısı projesine ışık tuttu.",
+   "Bu harita, Medine'yi Şam'a, oradan da Türk topraklarına bağlayan, hacıların, bireylerin ve eşyaların taşınmasına, bölge şehirleri arasındaki ekonomik ve kültürel alışverişin artırılmasına katkıda bulunan Hicaz Demiryolu'nun, Birinci Dünya Savaşı ve Arap Devrimi nedeniyle yaklaşık 8 yıl sonra durdurulmasının anılarını hatırlatıyor."
+  ]
  },
  {
   "id": "3371b9049673",
   "title": "בתקציב של 10 מיליארד שקלים: פרויקט מסילת מנשה יחבר את מסילת 'רכבת העמק' לעמק חפר ולמרכז",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQRGhUMU54eEIzSjF6aENkT2hYbUVkTzk2MFNqeW1pa09uMUQ4YjAtRXN3UmRpSmtkM1BIV1doMWpQNDAtUUtPY0VJbHh5SHJiZ3dPUFhTcVdUbE9INTVmUEd4RmpmODk0SUItREplM2o2RVotWk1qZnFPZHdVZzNsU04xaXp3QmFrUW5SU1BGR0FfUzUzMnpOWmFWV2I4aWFuVzVRR0JOMUR0UkF3U3IzdjdCTjZhODVQb3JKM0pKRlR1SjlrY0c4OEFjY0w5MXVBTEQwUjROUlpxYzJHenpMZ1FCSE5kWXZvYkEyU2JUQV85XzVtZ2ZiQUt4MmtFeDF0VlU4YXJkaDlPNWxzcXZpXzBtdEh2eGNiNlZPMnNxaFp6amllZ1RVeXNyUUdNcU43akdJcDRvbmJEcVk4aEpv?oc=5",
+  "url": "https://emeknews.co.il/%D7%91%D7%AA%D7%A7%D7%A6%D7%99%D7%91-%D7%A9%D7%9C-10-%D7%9E%D7%99%D7%9C%D7%99%D7%90%D7%A8%D7%93-%D7%A9%D7%A7%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%9E%D7%A1%D7%99%D7%9C%D7%AA/",
   "source": "עמקניוז",
   "lang": "he",
   "date": "2026-08-10T07:00:00.000Z",
@@ -8622,13 +8758,25 @@
   "kat": "İhale ve finansman",
   "stage14": 1,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQRGhUMU54eEIzSjF6aENkT2hYbUVkTzk2MFNqeW1pa09uMUQ4YjAtRXN3UmRpSmtkM1BIV1doMWpQNDAtUUtPY0VJbHh5SHJiZ3dPUFhTcVdUbE9INTVmUEd4RmpmODk0SUItREplM2o2RVotWk1qZnFPZHdVZzNsU04xaXp3QmFrUW5SU1BGR0FfUzUzMnpOWmFWV2I4aWFuVzVRR0JOMUR0UkF3U3IzdjdCTjZhODVQb3JKM0pKRlR1SjlrY0c4OEFjY0w5MXVBTEQwUjROUlpxYzJHenpMZ1FCSE5kWXZvYkEyU2JUQV85XzVtZ2ZiQUt4MmtFeDF0VlU4YXJkaDlPNWxzcXZpXzBtdEh2eGNiNlZPMnNxaFp6amllZ1RVeXNyUUdNcU43akdJcDRvbmJEcVk4aEpv?oc=5",
+  "q": [
+   "התוכנית שתייתר את העיקוף שעושה כיום 'רכבת העמק' דרך חיפה, כוללת הקמת מסילת ברזל כפולה באורך של כ-50 ק\"מ לאורך כביש 6 וחיבורה למסילה המזרחית בחלקה הדרומי ומסילת 'רכבת העמק' בחלקה הצפוני.",
+   "עפולה מתקרבת למרכז: המועצה הארצית לתכנון ולבנייה אישרה להפקדה את פרויקט מסילת מנשה שתחבר את מסילת 'רכבת העמק' ליישובי עמק חפר בפרט ואזור המרכז בכלל."
+  ],
+  "sum": "עמקניוז - אתר החדשות המוביל בעמקים, מביא לכם את כל מה שמעניין וחדש בעמק, פוליטיקה, פלילים עסקים וקהילה. היכנסו לצפות בכתבה בתקציב של 10 מיליארד שקלים: פרויקט מסילת מנשה יחבר את מסילת 'רכבת העמק' לעמק חפר ולמרכז",
+  "v": "okundu",
+  "sumTr": "Emekim'in önde gelen haber sitesi Emeknews, Emekim'e, siyasete, suçlara, iş dünyasına ve topluma dair ilginç ve yeni olan her şeyi sizlerle buluşturuyor. 10 milyar şekel bütçeli makaleyi görüntülemek için girin: Menashe Demiryolu projesi 'Ravat Ha'emek' demiryolunu Emek Hefer'e ve merkeze bağlayacak",
+  "qTr": [
+   "Şu anda 'Vadi Demiryolu'nun Hayfa üzerinden yaptığı dolambaçlı yolu ortadan kaldıracak plan, Güzergah 6 boyunca yaklaşık 50 km uzunluğunda çift demiryolunun inşasını ve güney kesimde Mizrahi demiryoluna ve kuzey kesimde 'Vadi Demiryolu' demiryoluna bağlantı yapılmasını içeriyor.",
+   "Afula merkeze yaklaşıyor: Ulusal Planlama ve İnşaat Konseyi, 'Rabet Ha'emek' demiryolunu özelde Emek Hefer yerleşimlerine ve genel olarak merkez bölgeye bağlayacak Menashe Demiryolu projesini depozitolu olarak onayladı."
+  ]
  },
  {
   "id": "9bf3e3ec7719",
   "title": "תוכנית מסילת מנשה עולה שלב: הרכבת שתחבר בין המסילה המזרחית למסילת העמק",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxPaUxETVc1RWFpTWhnR3F5YjdkaG9nNXMzdkZZVnpENHRPNFZLanpOWTFqUkVFbUhVaEl0bGN1XzhmaDRDZGE0bTRjblFQM1lzT0FWNTB1VDJVMlBWUk1QNi1RNXhsOXFIdmFvT1paLWRWOFc5RmZ0VExkakF3UjZhQ0VvTXpKbmZhbnNaWV9vQ2VRWnNhVzJUYXZqTDU4STNpMm1KUjVhMjFZUmZ5UzRqZEJaOTlYdmZBUHNEOHltQWVqQTBvZWZaaTNpR1ZJQUtOY3VqQndvSmdXUVF1NEJGWFFGNkR5NXZWSzRQSmU1SkMycXZtVG9SRVpkUkNYV3BBSVJ0ZXlVWmU2RC1BdGIzU3l1TmlvRUVIa2ptYlFFd1hEbkVjWFUwV2V3THI0QXdKMkNuajVPOWFuNnBQU3JwaXlNanczUWNMUWF1RTJaQWhMTm42R0hnYmhaYkwxVXRJSWgzbGZScUEySXNpUFpMU1hkRVRYWW0yTFhaQnVPWktUWnVzVEwxVGdLVGR5RFdMVlRfVkNmMWc3cWZLaXQtT1pQa2d3UF9qY2JiYWRBRmliU1ZCR2xIeHdoZGtVYVhtbEloWGwtSk1ya1FKYkk3Q0N1czFjOTN6MFFGWDdweFZxN2V0S0U5TXhjYVM5WDZteDJoelJGTlpiNl95YTl1SHFzX1RsZ0FUbFVnSTQ2Vl92aGxSaVVua0o1X3lGZ2NUTURrTG1Pa3puVEZncEt6c0lrN2hham9XbmQ3bFczZThzc1VIQkxJTHFwZGc2a210dGpsNnVLYmQzcC1ZYmt3M1NaMDM5em1qd3BYdS11OGdJU0xZdnhTTUhHUU9ZcDM0MmJYREhRQ0xQWkdZaXZid25wb0dZZ2YzclRaS2FRMGRMbzA3cjlCbmdDckpuNENiLTU1VFZvUUFGZGJXemJwLWkzZHRvZlhpSjZfY1FxbjM3OVhIa0hUWkZR?oc=5",
+  "url": "https://www.port2port.co.il/article/%D7%94%D7%95%D7%91%D7%9C%D7%94-%D7%99%D7%91%D7%A9%D7%AA%D7%99%D7%AA/%D7%94%D7%95%D7%91%D7%9C%D7%94-%D7%91%D7%A8%D7%9B%D7%91%D7%AA/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9E%D7%A1%D7%99%D7%9C%D7%AA-%D7%9E%D7%A0%D7%A9%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%A9%D7%9C%D7%91-%D7%94%D7%A8%D7%9B%D7%91%D7%AA-%D7%A9%D7%AA%D7%97%D7%91%D7%A8-%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%A1%D7%99%D7%9C%D7%94-%D7%94%D7%9E%D7%96%D7%A8%D7%97%D7%99%D7%AA-%D7%9C%D7%9E%D7%A1%D7%99%D7%9C%D7%AA-%D7%94%D7%A2%D7%9E%D7%A7/",
   "source": "PORT2PORT",
   "lang": "he",
   "date": "2026-08-05T07:00:00.000Z",
@@ -8648,13 +8796,15 @@
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxPaUxETVc1RWFpTWhnR3F5YjdkaG9nNXMzdkZZVnpENHRPNFZLanpOWTFqUkVFbUhVaEl0bGN1XzhmaDRDZGE0bTRjblFQM1lzT0FWNTB1VDJVMlBWUk1QNi1RNXhsOXFIdmFvT1paLWRWOFc5RmZ0VExkakF3UjZhQ0VvTXpKbmZhbnNaWV9vQ2VRWnNhVzJUYXZqTDU4STNpMm1KUjVhMjFZUmZ5UzRqZEJaOTlYdmZBUHNEOHltQWVqQTBvZWZaaTNpR1ZJQUtOY3VqQndvSmdXUVF1NEJGWFFGNkR5NXZWSzRQSmU1SkMycXZtVG9SRVpkUkNYV3BBSVJ0ZXlVWmU2RC1BdGIzU3l1TmlvRUVIa2ptYlFFd1hEbkVjWFUwV2V3THI0QXdKMkNuajVPOWFuNnBQU3JwaXlNanczUWNMUWF1RTJaQWhMTm42R0hnYmhaYkwxVXRJSWgzbGZScUEySXNpUFpMU1hkRVRYWW0yTFhaQnVPWktUWnVzVEwxVGdLVGR5RFdMVlRfVkNmMWc3cWZLaXQtT1pQa2d3UF9qY2JiYWRBRmliU1ZCR2xIeHdoZGtVYVhtbEloWGwtSk1ya1FKYkk3Q0N1czFjOTN6MFFGWDdweFZxN2V0S0U5TXhjYVM5WDZteDJoelJGTlpiNl95YTl1SHFzX1RsZ0FUbFVnSTQ2Vl92aGxSaVVua0o1X3lGZ2NUTURrTG1Pa3puVEZncEt6c0lrN2hham9XbmQ3bFczZThzc1VIQkxJTHFwZGc2a210dGpsNnVLYmQzcC1ZYmt3M1NaMDM5em1qd3BYdS11OGdJU0xZdnhTTUhHUU9ZcDM0MmJYREhRQ0xQWkdZaXZid25wb0dZZ2YzclRaS2FRMGRMbzA3cjlCbmdDckpuNENiLTU1VFZvUUFGZGJXemJwLWkzZHRvZlhpSjZfY1FxbjM3OVhIa0hUWkZR?oc=5",
+  "tries": 1
  },
  {
   "id": "509e8d5d70a8",
   "title": "Hicaz Demiryolu İçin Dört Ülkeden Ortak Adım",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nQU93UkR1aVFGQ0FuMUNyZFBqTzBFUU5qcEF3WExPTTFwRVR4UzhHUndYS0J2c0VpNXZCUndWQTdwa3FWckhXZksweHNmQV92N3ZqclhSRGV0WjRsQlg3OFlReUVGU1hUczRfOFV2VXR5TktJNlJKc24ySElYWE0?oc=5",
+  "url": "https://rayhaber.com/2026/07/hicaz-demiryolu-icin-dort-ulkeden-ortak-adim/",
   "source": "RayHaber",
   "lang": "tr",
   "date": "2026-07-31T07:00:00.000Z",
@@ -8666,16 +8816,29 @@
    "haber"
   ],
   "no": 181,
-  "kod": [],
+  "kod": [
+   "B1",
+   "D2",
+   "D8",
+   "G5"
+  ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nQU93UkR1aVFGQ0FuMUNyZFBqTzBFUU5qcEF3WExPTTFwRVR4UzhHUndYS0J2c0VpNXZCUndWQTdwa3FWckhXZksweHNmQV92N3ZqclhSRGV0WjRsQlg3OFlReUVGU1hUczRfOFV2VXR5TktJNlJKc24ySElYWE0?oc=5",
+  "site": "rayhaber.com",
+  "q": [
+   "Abdülhamid’in öncülüğünde inşa edilen ve bölgenin en önemli ulaşım projelerinden biri olarak kabul edilen Hicaz Demiryolu’nun yeniden faaliyete geçirilmesi için Türkiye, Suriye, Ürdün ve Suudi Arabistan ortak çalışma başlattı.",
+   "Osmanlı döneminde Hicaz Demiryolu’nun önemli bölümlerinin Konya üzerinden geçtiğini hatırlatan Arabacı, hattın yalnızca bir ulaşım yatırımı olmadığını, aynı zamanda İslam coğrafyasını ortak bir hedef etrafında buluşturan önemli bir sembol niteliği taşıdığını ifade etti."
+  ],
+  "sum": "Osmanlı döneminde II. Abdülhamid’in öncülüğünde inşa edilen ve bölgenin en önemli ulaşım projelerinden biri olarak kabul edilen Hicaz Demiryolu’nun yeniden faaliyete geçirilmesi için Tü…",
+  "v": "okundu"
  },
  {
   "id": "725df9df264f",
   "title": "الضرورات العصرية لإحياء مشروع سكة حديد الحجاز",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZ3FWeXFFSnZrQ3QzeUlEQUJiMGFBNzdCblRpUU9JWWZNYjdOdzRQRjExUVZtcmt2RTgyTkk1XzJJQmlDXzhxeXZ4VEd1Y2o4QlVkRWlfSWlfQXczZ2c?oc=5",
+  "url": "https://akhbar-alkhaleej.com/news/article/1445914",
   "source": "أخبار الخليج",
   "lang": "ar",
   "date": "2026-07-31T07:00:00.000Z",
@@ -8687,21 +8850,27 @@
   "countries": [],
   "no": 1263,
   "tr": "Hicaz Demiryolu Projesinin canlandırılması için modern ihtiyaçlar",
-  "kod": [],
+  "kod": [
+   "B1"
+  ],
   "kat": "Güncel gelişme",
   "hat": "isletme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber",
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
   "rel": [
    1234,
    1201
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZ3FWeXFFSnZrQ3QzeUlEQUJiMGFBNzdCblRpUU9JWWZNYjdOdzRQRjExUVZtcmt2RTgyTkk1XzJJQmlDXzhxeXZ4VEd1Y2o4QlVkRWlfSWlfQXczZ2c?oc=5",
+  "sum": "في‭ ‬السياسة،‭ ‬كثيراً‭ ‬ما‭ ‬تعود‭ ‬الأفكار‭ ‬الكبرى‭ ‬إلى‭ ‬الواجهة‭ ‬عندما‭ ‬تتشابه‭ ‬الظروف،‭ ‬وإن‭ ‬اختلفت‭ ‬الأزمنة‭. ‬وهذا‭ ‬ما‭ ‬يحدث‭ ‬اليوم‭ ‬مع‭ ‬سكة‭ ‬حديد‭ ‬الحجاز،‭ ‬المشروع‭ ‬الذي‭ ‬حمل‭ ‬رايته‭ ‬السلطان‭ ‬عبدالحميد‭ ‬الثاني‭ ‬قبل‭ ‬أكثر‭ ‬من‭ ‬قرن،‭ ‬ويعود‭ ‬اليوم‭ ‬ليُطرح‭ ‬من‭ ‬جديد‭ ‬في‭ ‬ظل‭ ‬التحولات‭ ‬الكبرى‭ ‬التي‭ ‬يشهدها‭ ‬الشرق‭ ‬الأوسط‭.‬",
+  "v": "gecmiyor",
+  "sumTr": "Siyasette, zamanlar farklı olsa bile koşullar benzer olduğunda büyük fikirler sıklıkla ön plana çıkar. Bir asırdan fazla bir süre önce bayrağını Sultan II. Abdülhamid'in taşıdığı ve Ortadoğu'da yaşanan büyük dönüşümler ışığında bugün yeniden teklif edilen Hicaz Demiryolu projesinin bugün durumu da budur."
  },
  {
   "id": "4db4826eec76",
   "title": "Yıllar sonra yeniden! Konya'dan Medine'ye tren için düğmeye basıldı",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSDI0cWJucEdmMWk2UEJDY1doUEdTdTNBWWt3QXBKQnFwUE8tQ3V3ZDlKNEJRaWZQQ1FibEJIN3lIVHowelJGdnVhN2hST0VERC1zdE1JUmdoYUtMNEJnMXYxLUdwS0VVb2JyNzROb3luaVFoRWFtd3BubDJmVURQMkdTMnpvMnZBNzl0Nm9qbWd3UmM0WUpOcUVqNllnYTY1TG5uUWtOTQ?oc=5",
+  "url": "https://www.yenihaberden.com/yillar-sonra-yeniden-konya-dan-medine-ye-tren-icin-dugmeye-basildi/1857338/",
   "source": "Konya Yeni Haber",
   "lang": "tr",
   "date": "2026-07-30T07:00:00.000Z",
@@ -8717,7 +8886,9 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,
-  "neden": "Tema kodu bulunamadı, arşiv için saklandı"
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı",
+  "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSDI0cWJucEdmMWk2UEJDY1doUEdTdTNBWWt3QXBKQnFwUE8tQ3V3ZDlKNEJRaWZQQ1FibEJIN3lIVHowelJGdnVhN2hST0VERC1zdE1JUmdoYUtMNEJnMXYxLUdwS0VVb2JyNzROb3luaVFoRWFtd3BubDJmVURQMkdTMnpvMnZBNzl0Nm9qbWd3UmM0WUpOcUVqNllnYTY1TG5uUWtOTQ?oc=5",
+  "tries": 1
  },
  {
   "id": "227fe85da833",
@@ -8747,13 +8918,25 @@
   "kat": "Restorasyon",
   "stage14": 2,
   "yildiz": 4,
-  "neden": "Güncel resmî açıklama"
+  "neden": "Güncel resmî açıklama",
+  "q": [
+   "تركز اجتماع وزير النقل يعرب بدر مع محافظ درعا أنور الزعبي على مشروع إعادة تأهيل الطريق الدولي دمشق–درعا، وواقع مديرية النقل، ومشاريع استثمار الخط الحديدي الحجازي، وتسريع تنفيذ مشاريع البنية التحتية لقطاع النقل ودورها في تحسين حركة التنقل وتعزيز النشاط الاقتصادي ورفع مستوى السلامة المرورية.",
+   "حضر الاجتماع معاون وزير النقل لشؤون النقل البري محمد رحال، وممثلون عن مديرية النقل الطرقي والمؤسسة العامة للخط الحديدي الحجازي."
+  ],
+  "sum": "تركز اجتماع وزير النقل يعرب بدر مع محافظ درعا أنور الزعبي على مشروع إعادة تأهيل الطريق الدولي دمشق–درعا، وواقع مديرية النقل، ومشاريع استثمار الخط الحديدي الحجازي",
+  "au": "Ola Othman",
+  "v": "okundu",
+  "sumTr": "Ulaştırma Bakanı Yarab Bedir'in Dera Valisi Anwar Al-Zoubi ile yaptığı görüşmede Şam-Dara uluslararası yolunun rehabilite edilmesine yönelik proje, Ulaştırma Müdürlüğü'nün gerçekliği ve Hicaz Demiryolu yatırım projeleri üzerinde duruldu.",
+  "qTr": [
+   "Ulaştırma Bakanı Yarab Badr'ın Daraa Valisi Anwar Al-Zoubi ile yaptığı görüşmede, Şam-Daraa Uluslararası Karayolunu rehabilite etme projesi, Ulaştırma Müdürlüğü'nün gerçekliği, Hicaz Demiryolu yatırım projeleri, ulaştırma sektörüne yönelik altyapı projelerinin uygulanmasının hızlandırılması ve bunların hareketliliğin iyileştirilmesi, ekonomik aktivitenin arttırılması ve trafik güvenliği seviyesinin yükseltilmesindeki rolü üzerinde duruldu.",
+   "Toplantıya Kara Ulaştırma İşlerinden Sorumlu Ulaştırma Bakan Yardımcısı Muhammad Rahhal, Karayolu Ulaştırma Müdürlüğü ve Hicaz Demiryolu Genel Kurumu temsilcileri katıldı."
+  ]
  },
  {
   "id": "f505b70e2594",
   "title": "سكة حديد الحجاز... عودة الحلم القديم",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZGRWSUhpM0I3U3l5NHctOW1UWC1LTGRUVjBLV001Q3VQUk1oeGlZS2YzdjExYXdWTDY4QWtrbVFHV0x1aURWcXk5cUhjTklXUFpma2ZnYl9vQTMteUVUdU9FU1NweUtBNllIRU9YNlNhSUFwa1VhT3ZnVGVySWc0bklWa2FNelZUYWhtYzJkUnRNLTNOc3hYWXNaQ25WRDI3dV9VQzRfYnk4Yk5rRFhSZC13TXl3dDRsMHZmT2dla2hTWHluTlV4MlJvdnFlWHE0Ni1CMGVsajRCbkV4eXZWclB0ZkUxTnBkOGJuMlRvc2NQTTFkYWp0TnJ6NUtqR1U2andLTUF4MFZaRlBxdkpSdll6UzhhVHBxUUpVeXlJQUg0cDA3ZWxoOWhtZEk1UdIBswJBVV95cUxPVGtvSXB4dEJGNHRpVE90U2RBNFFzYkQ5VExZNTJSQWVaWWtIbXhXejlDSWZYV2FXVFVmWGN1dG1iOTdYQVBDUHBZdEYxeGdtTmNfV0NBQ1UtZHlpcmNYWnF5NXpjOUhyY2k0bDhOVXgwb3BEcWQ2RzZEVG5TZVpBbVpWRVZuTEZ5TTJ6T0VJODcydlg4OENkV2ZGT0g1NG5DcG80bU0tSkFiQVBHaEZNdzRURUdHR3UtNGtRaVpRb29Gb3BvOWRRdkVtaVFNTmgwT3ZSNnloWnZLUEtEdG9iVWNBc0NBRHZ4eTJ1SWlXMnFvbE9RcHFvV1NNOHppbk55OVZEVzJ1aDRHZ2dqbzdPOHJYaWxNVk1TSkROVmdJbDlMVVdDeDJFYUhXTW1RTG5BdldN?oc=5",
+  "url": "https://www.alaraby.co.uk/blogs/%D8%B3%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%84%D9%85-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85",
   "source": "العربي الجديد",
   "lang": "ar",
   "date": "2026-07-28T07:00:00.000Z",
@@ -8765,16 +8948,34 @@
   "countries": [],
   "no": 1260,
   "tr": "Hicaz Demiryolu...eski rüyanın dönüşü",
-  "kod": [],
+  "kod": [
+   "A1",
+   "A7",
+   "B1",
+   "G5"
+  ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZGRWSUhpM0I3U3l5NHctOW1UWC1LTGRUVjBLV001Q3VQUk1oeGlZS2YzdjExYXdWTDY4QWtrbVFHV0x1aURWcXk5cUhjTklXUFpma2ZnYl9vQTMteUVUdU9FU1NweUtBNllIRU9YNlNhSUFwa1VhT3ZnVGVySWc0bklWa2FNelZUYWhtYzJkUnRNLTNOc3hYWXNaQ25WRDI3dV9VQzRfYnk4Yk5rRFhSZC13TXl3dDRsMHZmT2dla2hTWHluTlV4MlJvdnFlWHE0Ni1CMGVsajRCbkV4eXZWclB0ZkUxTnBkOGJuMlRvc2NQTTFkYWp0TnJ6NUtqR1U2andLTUF4MFZaRlBxdkpSdll6UzhhVHBxUUpVeXlJQUg0cDA3ZWxoOWhtZEk1UdIBswJBVV95cUxPVGtvSXB4dEJGNHRpVE90U2RBNFFzYkQ5VExZNTJSQWVaWWtIbXhXejlDSWZYV2FXVFVmWGN1dG1iOTdYQVBDUHBZdEYxeGdtTmNfV0NBQ1UtZHlpcmNYWnF5NXpjOUhyY2k0bDhOVXgwb3BEcWQ2RzZEVG5TZVpBbVpWRVZuTEZ5TTJ6T0VJODcydlg4OENkV2ZGT0g1NG5DcG80bU0tSkFiQVBHaEZNdzRURUdHR3UtNGtRaVpRb29Gb3BvOWRRdkVtaVFNTmgwT3ZSNnloWnZLUEtEdG9iVWNBc0NBRHZ4eTJ1SWlXMnFvbE9RcHFvV1NNOHppbk55OVZEVzJ1aDRHZ2dqbzdPOHJYaWxNVk1TSkROVmdJbDlMVVdDeDJFYUhXTW1RTG5BdldN?oc=5",
+  "q": [
+   "وهذا ما يحدث اليوم مع سكة حديد الحجاز، المشروع الذي حمل رايته السلطان عبد الحميد الثاني قبل أكثر من قرن، ويعود اليوم ليُطرح من جديد في ظل التحولات الكبرى التي يشهدها الشرق الأوسط.",
+   "عندما قرر السلطان عبد الحميد الثاني إنشاء سكة حديد الحجاز، لم يكن يفكر في نقل المسافرين أو تسهيل رحلة الحجاج إلى الديار المقدسة فحسب، بل كان ينظر إلى المشروع باعتباره أداة لبناء القوة."
+  ],
+  "sum": "ربما لا تكون سكة حديد الحجاز مجرد خط يعود إلى العمل، بل رمزاً لعودة فكرة قديمة بصيغة جديدة؛ فقوة المنطقة لا تُبنى بالمواجهة وحدها، بل بالمشاريع المشتركة.",
+  "au": "محمد محمود رمي",
+  "v": "okundu",
+  "sumTr": "Belki de Hicaz Demiryolu sadece yeniden faaliyete geçen bir hat değil, eski bir fikrin yeni bir formla geri dönüşünün sembolüdür. Bölgenin gücü yalnızca karşı karşıya gelmeyle değil, ortak projelerle inşa ediliyor.",
+  "qTr": [
+   "Bir asırdan fazla bir süre önce bayrağını Sultan II. Abdülhamid'in taşıdığı ve Ortadoğu'da yaşanan büyük dönüşümler ışığında bugün yeniden teklif edilen Hicaz Demiryolu projesinin bugün durumu da budur.",
+   "Sultan II. Abdülhamid, Hicaz Demiryolu'nu kurmaya karar verdiğinde, yalnızca yolcu taşımayı veya hacıların Kutsal Topraklara yolculuğunu kolaylaştırmayı düşünmüyordu, projeyi güç inşa etmenin bir aracı olarak görüyordu."
+  ]
  },
  {
   "id": "0dd2f580e4cd",
   "title": "Tracks of Reunion: How Reviving the Hejaz Railway Could Redraw Middle East Politics and Shorten the Road to Hajj",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdG15QUJjRzRJMUJPZUppZ2IyeUhhNzROWTNwSlk3TVRsaTJmWktJRXlYb0djUk1RWVNYdEVPdnlUaTJtUDF4VXNRMEhfWTBrZlpyUk5FZzhnd0xTRUI2Y1lST2NuaENqMTJ4UnJQVmJRa0t5Q3AwNUlMQjZyR1BrNGp5N2dINXhRRk1UR085bUc5R3hqQ1BFall30gGYAUFVX3lxTE43M1pReXBHWndscjdmLUtNd1VqQVlPTl9HMGpOTnYyN2dSdGZDLVlQT0VrWUt0aGwwVnNjcjEwSXNSVF91eDVIbGIyMDVNRUFKbU1EemEwVFhwSzc4QWkzMlAxZklKM09kOFdRLVdXZW5yVmxYY3FVOGJzejNIdkh5NHd4R3V2UVJRRWMwZ3BoQ2hSREJvYzRo?oc=5",
+  "url": "https://www.modernghana.com/news/1513995/tracks-of-reunion-how-reviving-the-hejaz-railway.html",
   "source": "Modern Ghana",
   "lang": "en",
   "date": "2026-07-27T07:00:00.000Z",
@@ -8792,13 +8993,16 @@
   "kat": "Güncel gelişme",
   "hat": "isletme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdG15QUJjRzRJMUJPZUppZ2IyeUhhNzROWTNwSlk3TVRsaTJmWktJRXlYb0djUk1RWVNYdEVPdnlUaTJtUDF4VXNRMEhfWTBrZlpyUk5FZzhnd0xTRUI2Y1lST2NuaENqMTJ4UnJQVmJRa0t5Q3AwNUlMQjZyR1BrNGp5N2dINXhRRk1UR085bUc5R3hqQ1BFall30gGYAUFVX3lxTE43M1pReXBHWndscjdmLUtNd1VqQVlPTl9HMGpOTnYyN2dSdGZDLVlQT0VrWUt0aGwwVnNjcjEwSXNSVF91eDVIbGIyMDVNRUFKbU1EemEwVFhwSzc4QWkzMlAxZklKM09kOFdRLVdXZW5yVmxYY3FVOGJzejNIdkh5NHd4R3V2UVJRRWMwZ3BoQ2hSREJvYzRo?oc=5",
+  "site": "modernghana.com",
+  "tries": 1
  },
  {
   "id": "0d6ed40a689c",
   "title": "ماذا يعني إحياء خط سكة حديد الحجاز بالنسبة إلى الأردن؟",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vUE5VeUttdlN1RThaN0xvQXRuanhCbmRNaWRkdE13bU9td1FVNTc5YjB4cEdhM044T1hfMk4yS2xIeUgzUEp1NC1oeEo?oc=5",
+  "url": "https://www.turkpress.co/node/111266",
   "source": "ترك برس",
   "lang": "ar",
   "date": "2026-07-25T07:00:00.000Z",
@@ -8812,19 +9016,37 @@
   "tr": "Hicaz Demiryolu'nun yeniden canlandırılması Ürdün için ne anlama geliyor?",
   "no": 179,
   "kod": [
-   "G5"
+   "D1",
+   "D2",
+   "G2",
+   "G5",
+   "G9",
+   "H7"
   ],
   "kat": "Güncel gelişme",
   "stage14": 1,
   "hat": "isletme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vUE5VeUttdlN1RThaN0xvQXRuanhCbmRNaWRkdE13bU9td1FVNTc5YjB4cEdhM044T1hfMk4yS2xIeUgzUEp1NC1oeEo?oc=5",
+  "site": "turkpress.co",
+  "q": [
+   "سلّط مركز «أورسام» التركي لدراسات الشرق الأوسط الضوء على الفرص الاقتصادية والجيوسياسية التي قد يوفرها إحياء سكة حديد الحجاز للأردن، مؤكداً أن المشروع يمكن أن يحوّل المملكة إلى حلقة وصل استراتيجية بين تركيا وسوريا ودول الخليج، ويعزز دور العقبة في التجارة وسلاسل الإمداد الإقليمية.",
+   "وأعادت الاضطرابات التي شهدتها منطقة مضيق هرمز إحياء الاهتمام الإقليمي بمشروعات الربط البديلة، كما مهّدت الطريق أمام مناقشات بشأن التعاون في مجال النقل بين الأردن وتركيا وسوريا، وإعادة تشغيل خط سكة حديد الحجاز التاريخي."
+  ],
+  "sum": "ترك برس سلّط مركز «أورسام» التركي لدراسات الشرق الأوسط الضوء على الفرص الاقتصادية والجيوسياسية التي قد يوفرها إحياء سكة حديد الحجاز للأردن، مؤكداً أن المشروع يمكن أن يحوّل المملكة إلى حلقة وصل استراتيجية بين تركيا وسوريا ودول الخليج، ويعزز دور العقبة في التجارة وسلاسل الإمداد الإقليمية. وأعادت الاضطرابات التي شهدتها منطقة مضيق هرمز إحياء الاهتمام الإقليمي بمشروعات الربط",
+  "v": "okundu",
+  "sumTr": "Türk Basını Türk Orsam Orta Doğu Araştırmaları Merkezi, Hicaz Demiryolu'nun yeniden canlandırılmasının Ürdün'e sağlayabileceği ekonomik ve jeopolitik fırsatlara dikkat çekerek, projenin Krallığı Türkiye, Suriye ve Körfez ülkeleri arasında stratejik bir bağlantıya dönüştürebileceğini ve Akabe'nin ticaret ve bölgesel tedarik zincirlerindeki rolünü artırabileceğini vurguladı. Hürmüz Boğazı bölgesinde yaşanan huzursuzluk, bölgesel bağlantı projelerine olan ilgiyi yeniden canlandırdı",
+  "qTr": [
+   "Türkiye Orsam Orta Doğu Araştırmaları Merkezi, Hicaz Demiryolu'nun yeniden canlandırılmasının Ürdün'e sağlayabileceği ekonomik ve jeopolitik fırsatlara dikkat çekerek, projenin Krallığı Türkiye, Suriye ve Körfez ülkeleri arasında stratejik bir bağlantıya dönüştürebileceğini ve Akabe'nin ticaret ve bölgesel tedarik zincirlerindeki rolünü artırabileceğini vurguladı.",
+   "Hürmüz Boğazı bölgesinde yaşanan huzursuzluk, bölgesel olarak alternatif bağlantı projelerine olan ilgiyi canlandırırken, Ürdün, Türkiye ve Suriye arasında ulaştırma iş birliği ve tarihi Hicaz Demiryolu'nun yeniden başlatılmasına ilişkin görüşmelerin de önünü açtı."
+  ]
  },
  {
   "id": "a20818415a97",
   "title": "بعد طرحه في أنقرة... هل للبنان دور في مشروع سكة حديد الحجاز؟",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQdnFHazZ0ZFVJemhFeEEzQTBiWGp2T2N4T240RXdGSU5fYnp4TFhRU3gydVlOZGJKWGxkWFY1aVBUSC1lbDJQaXNvajJ5YnFlaWNEWVNLREhYNktJNEVYZWNieF9wbGt5NGpFc1F2VmN2SkJ0T3UzdC1PZ2l4SXZPQ2RLbk9RZHBHYzNuNXVPSjZYOGZaY1NVTktZNVpZVVRtUWxDZ0ltaUp6NVYyQ1ZJRFhUVFNUZTNUTFMxU0ZzRktzOUdJc2ZLdU9zckxRZFJBYjN0emFwYXJwT001X2ozMTV4UFNubzRYWG1McGVCdVF4d3RPeWVBZjBiZUdjczRCRTBWblczSlFfWUVWck5rS2lZSHB3MXZwdU5DYTcwSjF2c3VCYVM1WEkwV2pJUWd5MEUzbnhLN240OTBONVBHMWZoTkpPeUhWeXE3V1pvYWoyWkZBUVc3b1U3c1NTUnQ2NHMxTHZaMTktaUhSalZjUENLM2tsTmpvODBwQmYtY09IYU4xSHY3aXpWRjVnbUJOS0xiRjNqRC1qYmJmQ0ZnUS1wTmNaeFBNWVVQV1VCUHhRRzhGNl9aclBWTzkwRlRWRWtSdWQtMA?oc=5",
+  "url": "https://www.annahar.com/economy/332488/%D8%A8%D8%B9%D8%AF-%D8%B7%D8%B1%D8%AD%D9%87-%D9%81%D9%8A-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D9%87%D9%84-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AF%D9%88%D8%B1-%D9%81%D9%8A-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B3%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2",
   "source": "annahar.com",
   "lang": "ar",
   "date": "2026-07-23T07:00:00.000Z",
@@ -8838,11 +9060,33 @@
   ],
   "tr": "Ankara'da sunulduktan sonra... Hicaz Demiryolu Projesi'nde Lübnan'ın rolü var mı?",
   "no": 178,
-  "kod": [],
+  "kod": [
+   "C2",
+   "D1",
+   "D2",
+   "G2",
+   "G5",
+   "G8",
+   "G9"
+  ],
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQdnFHazZ0ZFVJemhFeEEzQTBiWGp2T2N4T240RXdGSU5fYnp4TFhRU3gydVlOZGJKWGxkWFY1aVBUSC1lbDJQaXNvajJ5YnFlaWNEWVNLREhYNktJNEVYZWNieF9wbGt5NGpFc1F2VmN2SkJ0T3UzdC1PZ2l4SXZPQ2RLbk9RZHBHYzNuNXVPSjZYOGZaY1NVTktZNVpZVVRtUWxDZ0ltaUp6NVYyQ1ZJRFhUVFNUZTNUTFMxU0ZzRktzOUdJc2ZLdU9zckxRZFJBYjN0emFwYXJwT001X2ozMTV4UFNubzRYWG1McGVCdVF4d3RPeWVBZjBiZUdjczRCRTBWblczSlFfWUVWck5rS2lZSHB3MXZwdU5DYTcwSjF2c3VCYVM1WEkwV2pJUWd5MEUzbnhLN240OTBONVBHMWZoTkpPeUhWeXE3V1pvYWoyWkZBUVc3b1U3c1NTUnQ2NHMxTHZaMTktaUhSalZjUENLM2tsTmpvODBwQmYtY09IYU4xSHY3aXpWRjVnbUJOS0xiRjNqRC1qYmJmQ0ZnUS1wTmNaeFBNWVVQV1VCUHhRRzhGNl9aclBWTzkwRlRWRWtSdWQtMA?oc=5",
+  "site": "annahar.com",
+  "q": [
+   "ويأتي الحديث عن إحياء مسارات تاريخية، من بينها مشروع سكة حديد الحجاز الذي يعود إلى بدايات القرن العشرين، ضمن مسعى لبناء شبكة نقل إقليمية أكثر ترابطا، تصل الخليج بالمشرق العربي وتركيا، وصولا إلى الأسواق الأوروبية.",
+   "تحوّل مشروع إحياء سكة حديد الحجاز من فكرة تاريخية إلى تصور اقتصادي واستراتيجي، مع توقيع السعودية وتركيا مذكرة تفاهم للتعاون في قطاعي السكك الحديد والخدمات اللوجيستية، توازيا مع تفاهمات مرتبطة بإعادة تأهيل شبكات النقل بين تركيا وسوريا والأردن والسعودية."
+  ],
+  "sum": "مشروع إحياء سكة حديد الحجاز يربط الخليج بأوروبا عبر لبنان، مع تطوير شبكات السكك الحديدية والخدمات اللوجستية لتعزيز التجارة الإقليمية.",
+  "au": "سلوى بعلبكي",
+  "v": "okundu",
+  "sumTr": "Hicaz Demiryolunu Yeniden Canlandırma Projesi, Körfez'i Lübnan üzerinden Avrupa'ya bağlarken, bölgesel ticareti artırmak için demiryolu ağları ve lojistik hizmetleri geliştiriyor.",
+  "qTr": [
+   "Yirminci yüzyılın başlarından kalma Hicaz Demiryolu projesi de dahil olmak üzere tarihi rotaların yeniden canlandırılmasına ilişkin konuşma, Körfez'i Arap Levant'ına ve Türkiye'ye Avrupa pazarlarına bağlayan daha bağlantılı bir bölgesel ulaşım ağı oluşturma çabasının bir parçası olarak geliyor.",
+   "Hicaz Demiryolu'nun yeniden canlandırılması projesi, Türkiye, Suriye, Ürdün ve Suudi Arabistan arasındaki ulaşım ağlarının rehabilitasyonuna ilişkin mutabakatlara paralel olarak Suudi Arabistan ve Türkiye'nin demiryolu ve lojistik hizmetler sektörlerinde iş birliğine yönelik mutabakat zaptı imzalamasıyla tarihi bir fikirden ekonomik ve stratejik bir vizyona dönüştü."
+  ]
  },
  {
   "id": "0cbd0daf3e45",
@@ -8881,7 +9125,7 @@
   "id": "8249d4c57e1d",
   "title": "\"الخط الحديدي الحجازي\" تعلن برنامج رحلاتها إلى الجيزة يومي الجمعة والسبت",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQRl9MZlkzR2p3QUpZRG1nU2NDUFlpWlBGalozdVJCTk9wVmFiMTJaUGo4M0xZcl8zUm1SWTgwT1dKWEtoeFN4a0RxcDk0TFl4VjdoRnQ5Y1FhdXRzUWNNdHhJWjE5RWxtNEM2aHVwdFpUbm02d0thM0lQMWpuSU1Xd0RXSDlnUHo0dTN3d0lhMWkxckFrVTVXOVJWb3FhSGxpdnI1d09pYXRMRC1Tdml0dnFiQ0M3RmlzYjFFX1YtNWdOdDh5VzdRSzI5Y1FvdWtVcTBkdENjOFNRa0hNVmJUTmZmU3RZMUJaSHVfWVBrUWJkMno0WU80c1FRWjdxc3RzTkV1UUwxMF84LUZRdDM4RUp2RGJVMWJUdE54T2dQOWl5cV9rYU1QQUZwTE05czZKbFRObnRQVlFtZld2R3hIX0tVVUZXLWxiZjVKR3pQMk5sakwteGhBdXZrM0V6UV9acHZTYjV3WEZoVGVVSTRIdmZyWUg0LU9TS095WXJrVEdqZGd0cVZwVHk3S2xrSzNMeFVoZVRtaXdPQUxiQTd4LWNFT0h2TDBMYzRvWGU0RG5NNVFkTGhGdmt2aEZ0RERQMTcxbTNQdFpSX0Rfb2U0Q0RjNy1pTTNtOUNvMUdRaTIyWU1UeUxLbk00NFRnbnl0aG5wZ2pHOUFXbFNldURvMTNZM3liMGlJMzdDdmVackdZckt6WVFnQzVINWIyaDJpSkdYQ3NkcGo3V0hDNk5xWXFka2pxdFljVXlNSmFB?oc=5",
+  "url": "https://almamlakatv.com/ar/news/205144-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D9%8A%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
   "source": "قناة المملكة",
   "lang": "ar",
   "date": "2026-07-20T07:00:00.000Z",
@@ -8895,13 +9139,16 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQRl9MZlkzR2p3QUpZRG1nU2NDUFlpWlBGalozdVJCTk9wVmFiMTJaUGo4M0xZcl8zUm1SWTgwT1dKWEtoeFN4a0RxcDk0TFl4VjdoRnQ5Y1FhdXRzUWNNdHhJWjE5RWxtNEM2aHVwdFpUbm02d0thM0lQMWpuSU1Xd0RXSDlnUHo0dTN3d0lhMWkxckFrVTVXOVJWb3FhSGxpdnI1d09pYXRMRC1Tdml0dnFiQ0M3RmlzYjFFX1YtNWdOdDh5VzdRSzI5Y1FvdWtVcTBkdENjOFNRa0hNVmJUTmZmU3RZMUJaSHVfWVBrUWJkMno0WU80c1FRWjdxc3RzTkV1UUwxMF84LUZRdDM4RUp2RGJVMWJUdE54T2dQOWl5cV9rYU1QQUZwTE05czZKbFRObnRQVlFtZld2R3hIX0tVVUZXLWxiZjVKR3pQMk5sakwteGhBdXZrM0V6UV9acHZTYjV3WEZoVGVVSTRIdmZyWUg0LU9TS095WXJrVEdqZGd0cVZwVHk3S2xrSzNMeFVoZVRtaXdPQUxiQTd4LWNFT0h2TDBMYzRvWGU0RG5NNVFkTGhGdmt2aEZ0RERQMTcxbTNQdFpSX0Rfb2U0Q0RjNy1pTTNtOUNvMUdRaTIyWU1UeUxLbk00NFRnbnl0aG5wZ2pHOUFXbFNldURvMTNZM3liMGlJMzdDdmVackdZckt6WVFnQzVINWIyaDJpSkdYQ3NkcGo3V0hDNk5xWXFka2pxdFljVXlNSmFB?oc=5",
+  "site": "almamlakatv.com",
+  "tries": 1
  },
  {
   "id": "39927bfc6648",
   "title": "Four nations restart work on century-old Hejaz Railway line",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGRTMlBRUmRjY1ZDaWtuT1E5bWR1aU40dGt2QnJtelBlRXhFUG9ITV9OMDZCVU9WTGpXM3ZBeXNJQzFaUW5NNW1QNkJha25nT2gzYzJIZ3o4MWpvd0tsSzE2NU9NZ2FLODlDTkxwUGdtZl9NMEhPMEtHVUNoS0tUbklETWdxbkNmV0JnV09MUTZES21rM2lpZDNtaW1Lc3c?oc=5",
+  "url": "https://en.yenisafak.com/world/four-nations-restart-work-on-century-old-hejaz-railway-line-3721006",
   "source": "Yeni Safak English",
   "lang": "en",
   "date": "2026-07-20T07:00:00.000Z",
@@ -8912,16 +9159,34 @@
   ],
   "tr": "Dört ülke asırlık Hicaz Demiryolu hattında çalışmalara yeniden başlıyor",
   "no": 176,
-  "kod": [],
+  "kod": [
+   "A7",
+   "B1",
+   "D8",
+   "G5"
+  ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGRTMlBRUmRjY1ZDaWtuT1E5bWR1aU40dGt2QnJtelBlRXhFUG9ITV9OMDZCVU9WTGpXM3ZBeXNJQzFaUW5NNW1QNkJha25nT2gzYzJIZ3o4MWpvd0tsSzE2NU9NZ2FLODlDTkxwUGdtZl9NMEhPMEtHVUNoS0tUbklETWdxbkNmV0JnV09MUTZES21rM2lpZDNtaW1Lc3c?oc=5",
+  "site": "en.yenisafak.com",
+  "q": [
+   "Technical delegations from four countries have launched joint fieldwork to revive the Hejaz Railway, the historic rail line first commissioned by Ottoman Sultan Abdulhamid II to link Anatolia with the holy cities of the Arabian Peninsula.",
+   "Delegations from the four countries are continuing negotiations and are expected to finalize both the technical design and financing structure of the Hejaz Railway project by the end of this year, with construction targeted for completion within three years of final agreements."
+  ],
+  "sum": "Technical teams from Türkiye, Syria, Jordan and Saudi Arabia have launched fieldwork to revive the historic Hejaz Railway, first built under Sultan Abdulhamid II to connect Anatolia with the holy cities. The project has regained urgency following shipping disruptions linked to the Iran-U.S. standoff over the Strait of Hormuz, with officials aiming to complete the line within three years.",
+  "v": "okundu",
+  "sumTr": "Türkiye, Suriye, Ürdün ve Suudi Arabistan'dan teknik ekipler, Anadolu'yu kutsal şehirlere bağlamak amacıyla Sultan II. Abdülhamid döneminde inşa edilen tarihi Hicaz Demiryolu'nun yeniden canlandırılması için saha çalışması başlattı. Proje, İran-ABD bağlantılı nakliye kesintilerinin ardından yeniden aciliyet kazandı. Yetkililer Hürmüz Boğazı'nda hattın üç yıl içinde tamamlanmasını hedefliyor.",
+  "qTr": [
+   "Anadolu'yu Arap Yarımadası'nın kutsal şehirlerine bağlamak amacıyla ilk kez Osmanlı Sultanı II. Abdülhamid tarafından yaptırılan tarihi demiryolu hattı Hicaz Demiryolu'nun yeniden canlandırılması için dört ülkeden gelen teknik heyetler ortak saha çalışması başlattı.",
+   "Dört ülkeden heyetler müzakerelere devam ediyor ve Hicaz Demiryolu projesinin hem teknik tasarımını hem de finansman yapısını bu yılın sonuna kadar tamamlamaları bekleniyor. İnşaatın nihai anlaşmalardan sonra üç yıl içinde tamamlanması hedefleniyor."
+  ]
  },
  {
   "id": "a22d277b18ba",
   "title": "القطامين: سكة حديد العقبة ركيزة لتعزيز الأمن الاقتصادي ومكانة الأردن اللوجستية",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxQcU9yZ2s1ajVlRjY2Q0hWRzFQRkYxN1FCYktzWEtJc3FYbmp1eDRUckNtNTNjSmlCOWhrSkFMRnBEUFUxNFYySlVVMU9vc3VQOHFTRjZUOHV4cE1Qb2tDN0hDM0dhemVZSWxFWWE0MWd2VGhBY2NaNlRlTldHN25IZjM5elFFWmdSTXQ2N29wSkZEMGltMnkycU9LNUJITXB4dkxsNk5BZGp5d3lNdVJEVGQ2dDdSY1hpd0tQenZFOVk0NGE2WmotWGIwMjJrMVQ0YnVZb0kyTi0wZEZKOHZ3STJYUjZGLVdFazk4ck1raTB2Z0Q3dkN0dC11Ry1Ga0tZWWkxalpsTElIQnVIT2QyZVd5ZHRSTE9EQkhtX0FPNG5IRzdPOEsta1Q4akl3Z0NNbldZZnhaR0lrWU9KWnptcl9tVmhtTjVMSVJRY01RLXN5RTVsYWgzc1FoT3lUbk1BcTZwZ0ZKcl9MaXh4TnR5S0dFdnpBZzY5TGxHWU9fM0swUzNzbGladWtPOHJIQjljQzd1Wkk0OGd0YjFtMDBDdVBPM3pGZFVHT1E4ZzVydTNhZWREV2t2TFJURzB4aGMzWTdlLTllQ1lRQVV5TDRTR1dyZjdCUDNnUFVBSWFRWFZqNUtIUUhsU0RYYjJheXk4ZzJiRXJrZ255OHpfTG0zM0gtUUs4QkswbWttT19lUTZ6NkVzYWV0YUk1WURucmNldlJPdDhfc0pKcE1tNlhRVU92QUMtUkhWdUdnVUcwR05QTS1JNzE5RUhXaXJrNGZxd0UxVjZOeEV1NjRGX2ZGaUo5TlZFOTJoNjFqRko1dFV5WlhBZ3c?oc=5",
+  "url": "https://almamlakatv.com/ar/news/205177-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A%D9%86-%D8%B3%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%82%D8%A8%D8%A9-%D8%B1%D9%83%D9%8A%D8%B2%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D9%88%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%A7%D9%84%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A9",
   "source": "قناة المملكة",
   "lang": "ar",
   "date": "2026-07-20T07:00:00.000Z",
@@ -8940,13 +9205,15 @@
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxQcU9yZ2s1ajVlRjY2Q0hWRzFQRkYxN1FCYktzWEtJc3FYbmp1eDRUckNtNTNjSmlCOWhrSkFMRnBEUFUxNFYySlVVMU9vc3VQOHFTRjZUOHV4cE1Qb2tDN0hDM0dhemVZSWxFWWE0MWd2VGhBY2NaNlRlTldHN25IZjM5elFFWmdSTXQ2N29wSkZEMGltMnkycU9LNUJITXB4dkxsNk5BZGp5d3lNdVJEVGQ2dDdSY1hpd0tQenZFOVk0NGE2WmotWGIwMjJrMVQ0YnVZb0kyTi0wZEZKOHZ3STJYUjZGLVdFazk4ck1raTB2Z0Q3dkN0dC11Ry1Ga0tZWWkxalpsTElIQnVIT2QyZVd5ZHRSTE9EQkhtX0FPNG5IRzdPOEsta1Q4akl3Z0NNbldZZnhaR0lrWU9KWnptcl9tVmhtTjVMSVJRY01RLXN5RTVsYWgzc1FoT3lUbk1BcTZwZ0ZKcl9MaXh4TnR5S0dFdnpBZzY5TGxHWU9fM0swUzNzbGladWtPOHJIQjljQzd1Wkk0OGd0YjFtMDBDdVBPM3pGZFVHT1E4ZzVydTNhZWREV2t2TFJURzB4aGMzWTdlLTllQ1lRQVV5TDRTR1dyZjdCUDNnUFVBSWFRWFZqNUtIUUhsU0RYYjJheXk4ZzJiRXJrZ255OHpfTG0zM0gtUUs4QkswbWttT19lUTZ6NkVzYWV0YUk1WURucmNldlJPdDhfc0pKcE1tNlhRVU92QUMtUkhWdUdnVUcwR05QTS1JNzE5RUhXaXJrNGZxd0UxVjZOeEV1NjRGX2ZGaUo5TlZFOTJoNjFqRko1dFV5WlhBZ3c?oc=5",
+  "tries": 1
  },
  {
   "id": "56200f0f1c0e",
   "title": "\"معاريف\": سكة حديد الحجاز تهدد مكانة إسرائيل وتقلص نفوذها الإقليمي",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNcjVYTzB1T281UU9BS1FzdnlnWXFUQVJXc21ISjVqVkZ3YnBzdmZJTGdUN1U4NUY5N0xpeUs4TXQwSDFGSC1NZWtpVlZUU0sxckZFSnZzeGRmbFJScVQzVEI0MVNiNkhNZVhrcGtCMU1zMWdpeFk0a21VUlJCUWdlWGNKQm9tbm5YWWIxQzdyWlJ2c1ZjYnJ0YkZTSjhJaTdRM2FzNDhxeXR5ako5ZXVWZkN0UWRod1JmLXBUYlc5RXNzSHpaWG56WF8tWEYyNjVyYzNTazhYOXFheTVzUUpLdVlxQk0xeWJJendIVFhTTnFGR0wzRUswb0E4YnlzeXdPUTJWLW1pcXhieXdKR3JmZnd0VVRvSUtNT2lZUDRUSzNLcl9WaTlrVlhtY0lDSlcwNmMzVTVtME1uWHJkV1FJcExrcjhBUi1FR0RScC1kZ1hTV2g2OVhQUjk1d3lvMUNqZTZFSURnVFQ3X1JZQ084eFE1NlRBVlFXSUsxTkNCVDhJMFhzS1VERHZGOHFWLTlzWjBsMjdDVWY4S2t6X3ptZXlLRXNXano5VW50d0RneElGbjd5V3k3WEFqQXQtS2F5cDFlLURPZkE3SXdidVF5bjgzTjRVVEVLVTVaODlGeXFxNkJGU3FvcXB0eFdKUzdHVmZ3US1hakNOQ0w4aTYzUUl3OEl2QQ?oc=5",
+  "url": "https://arabi21.com/story/1775899/%D9%85%D8%B9%D8%A7%D8%B1%D9%8A%D9%81-%D8%B3%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D8%AA%D9%87%D8%AF%D8%AF-%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D8%AA%D9%82%D9%84%D8%B5-%D9%86%D9%81%D9%88%D8%B0%D9%87%D8%A7-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A",
   "source": "عربي21",
   "lang": "ar",
   "date": "2026-07-19T07:00:00.000Z",
@@ -8961,13 +9228,15 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNcjVYTzB1T281UU9BS1FzdnlnWXFUQVJXc21ISjVqVkZ3YnBzdmZJTGdUN1U4NUY5N0xpeUs4TXQwSDFGSC1NZWtpVlZUU0sxckZFSnZzeGRmbFJScVQzVEI0MVNiNkhNZVhrcGtCMU1zMWdpeFk0a21VUlJCUWdlWGNKQm9tbm5YWWIxQzdyWlJ2c1ZjYnJ0YkZTSjhJaTdRM2FzNDhxeXR5ako5ZXVWZkN0UWRod1JmLXBUYlc5RXNzSHpaWG56WF8tWEYyNjVyYzNTazhYOXFheTVzUUpLdVlxQk0xeWJJendIVFhTTnFGR0wzRUswb0E4YnlzeXdPUTJWLW1pcXhieXdKR3JmZnd0VVRvSUtNT2lZUDRUSzNLcl9WaTlrVlhtY0lDSlcwNmMzVTVtME1uWHJkV1FJcExrcjhBUi1FR0RScC1kZ1hTV2g2OVhQUjk1d3lvMUNqZTZFSURnVFQ3X1JZQ084eFE1NlRBVlFXSUsxTkNCVDhJMFhzS1VERHZGOHFWLTlzWjBsMjdDVWY4S2t6X3ptZXlLRXNXano5VW50d0RneElGbjd5V3k3WEFqQXQtS2F5cDFlLURPZkE3SXdidVF5bjgzTjRVVEVLVTVaODlGeXFxNkJGU3FvcXB0eFdKUzdHVmZ3US1hakNOQ0w4aTYzUUl3OEl2QQ?oc=5",
+  "tries": 1
  },
  {
   "id": "40c389a836a3",
   "title": "אדם נהרג מפגיעת רכבת חולפת בתחנת מגדל העמק כפר ברוך",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9maElFU1RXUVZ2WGJOaW9WZTVRaUZkMFV4X2tMMDhKZ3dBbVlkbEE5aHRfejE1N0VIemJiSnR1XzdHWGw2Q19rbTdjdndNeklFUG5NN2pZdUthUQ?oc=5",
+  "url": "https://www.ynet.co.il/news/article/s18002v4gx",
   "source": "YNET",
   "lang": "he",
   "date": "2026-07-15T07:00:00.000Z",
@@ -8982,18 +9251,30 @@
   "no": 1256,
   "tr": "Migdal HaEmek Kfar Baruch istasyonundan geçen trenin çarpması sonucu bir kişi hayatını kaybetti",
   "kod": [
+   "H1",
    "H5"
   ],
   "kat": "Güncel gelişme",
   "hat": "tarihi",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9maElFU1RXUVZ2WGJOaW9WZTVRaUZkMFV4X2tMMDhKZ3dBbVlkbEE5aHRfejE1N0VIemJiSnR1XzdHWGw2Q19rbTdjdndNeklFUG5NN2pZdUthUQ?oc=5",
+  "q": [
+   "רכבת ישראל עדכנה על עיכובים ושינויים בתנועת הרכבות בקו רכבת העמק (בית שאן-עתלית)."
+  ],
+  "sum": "אדם נהרג מפגיעת רכבת חולפת בתחנת מגדל העמק כפר ברוך",
+  "au": "סיון חילאי, איתן גליקמן",
+  "v": "okundu",
+  "sumTr": "Migdal HaEmek Kfar Baruch istasyonundan geçen trenin çarpması sonucu bir adam hayatını kaybetti",
+  "qTr": [
+   "İsrail Demiryolları, Valley Demiryolu hattındaki (Beit Shean-Etlit) tren trafiğindeki gecikmeler ve değişiklikler hakkında güncelleme yaptı."
+  ]
  },
  {
   "id": "be7c24d5e99c",
   "title": "טרגדיה: גבר נהרג לאחר שנפגע מרכבת בשטח המסילה בתחנת מגדל העמק – כפר ברוך",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPajAtOHk2UFNBUUhRVkY2UFd5cEh0NE5hQ3BScVJhLTZzRU1pN1J1YnJBYVVuNEExZ0RGM3piWmtScmZlUjlXMVg1TTg1ckEwaHRnb2NkMXhhWVN2eUlpTlpRSmNzLVhjOHJ6Z01VRTE1NEdxMlJ1XzFoVm5UWktIVnVaYWpOaFRZQVVaanFVUy1vRDNMYTlSRWUwMWhadGU2NGVzbzBqV2h6N25naGt2ejlfNmxQMUV1QjY3akszYk1SSGw1UWoxeFFlUXhjNDNYSE5uYnlTNDljb2R0RzdacEwwNGZEeUwyNEtHVWxXV0JzVVNxaXV6WEl1aFVoYjhUd0hvaDNkS1J5Z05XY3VwTFV4alV6REJ6OENueXVFVGtPVDhwZkJEcUc4c2k3dWxOZUoyUm1vbUpKRUVqakZhRHI3NDZzZw?oc=5",
+  "url": "https://emeknews.co.il/%D7%98%D7%A8%D7%92%D7%93%D7%99%D7%94-%D7%92%D7%91%D7%A8-%D7%A0%D7%94%D7%A8%D7%92-%D7%9C%D7%90%D7%97%D7%A8-%D7%A9%D7%A0%D7%A4%D7%92%D7%A2-%D7%9E%D7%A8%D7%9B%D7%91%D7%AA-%D7%91%D7%A9%D7%98%D7%97-%D7%94/",
   "source": "עמקניוז",
   "lang": "he",
   "date": "2026-07-15T07:00:00.000Z",
@@ -9008,6 +9289,7 @@
   "no": 1257,
   "tr": "Trajedi: Migdal HaEmek istasyonundaki ray alanında trenin çarpması sonucu bir adam öldürüldü - Kfar Baruch",
   "kod": [
+   "H1",
    "H5"
   ],
   "kat": "Güncel gelişme",
@@ -9016,6 +9298,16 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    1256
+  ],
+  "g": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPajAtOHk2UFNBUUhRVkY2UFd5cEh0NE5hQ3BScVJhLTZzRU1pN1J1YnJBYVVuNEExZ0RGM3piWmtScmZlUjlXMVg1TTg1ckEwaHRnb2NkMXhhWVN2eUlpTlpRSmNzLVhjOHJ6Z01VRTE1NEdxMlJ1XzFoVm5UWktIVnVaYWpOaFRZQVVaanFVUy1vRDNMYTlSRWUwMWhadGU2NGVzbzBqV2h6N25naGt2ejlfNmxQMUV1QjY3akszYk1SSGw1UWoxeFFlUXhjNDNYSE5uYnlTNDljb2R0RzdacEwwNGZEeUwyNEtHVWxXV0JzVVNxaXV6WEl1aFVoYjhUd0hvaDNkS1J5Z05XY3VwTFV4alV6REJ6OENueXVFVGtPVDhwZkJEcUc4c2k3dWxOZUoyUm1vbUpKRUVqakZhRHI3NDZzZw?oc=5",
+  "q": [
+   "בשל האירוע נרשמים שינויים ועיכובים בתנועת הרכבות בקו רכבת העמק (בית שאן-עתלית)"
+  ],
+  "sum": "עמקניוז - אתר החדשות המוביל בעמקים, מביא לכם את כל מה שמעניין וחדש בעמק, פוליטיקה, פלילים עסקים וקהילה. היכנסו לצפות בכתבה טרגדיה: גבר נהרג לאחר שנפגע מרכבת בשטח המסילה בתחנת מגדל העמק - כפר ברוך",
+  "v": "okundu",
+  "sumTr": "Emekim'in önde gelen haber sitesi Emeknews, Emekim'e, siyasete, suçlara, iş dünyasına ve topluma dair ilginç ve yeni olan her şeyi sizlerle buluşturuyor. Trajedi makalesini görüntülemek için girin: Migdal HaEmek istasyonunda trenin çarpması sonucu bir adam öldürüldü - Kfar Baruch",
+  "qTr": [
+   "Olay nedeniyle Emek tren hattında (Beit Shean-Atlit) tren trafiğinde değişiklik ve gecikmeler yaşandı."
   ]
  },
  {
@@ -9047,7 +9339,7 @@
   "id": "ad166e155cd9",
   "title": "אלון עלי: רוח הסולטן – כך חוזרת הרכבת החיג'אזית לשנות את המזרח התיכון",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92aTNmbDBHTGtWVjdkWDdoV0Q2WTk2R3RKbDlvRmtxbFE5OVM1b1FMUUJBLTFKMjVibnFXeTY4R1BBZDE3?oc=5",
+  "url": "https://www.zman.co.il/702560/",
   "source": "זמן ישראל",
   "lang": "he",
   "date": "2026-07-13T12:02:00.000Z",
@@ -9064,13 +9356,15 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92aTNmbDBHTGtWVjdkWDdoV0Q2WTk2R3RKbDlvRmtxbFE5OVM1b1FMUUJBLTFKMjVibnFXeTY4R1BBZDE3?oc=5",
+  "tries": 1
  },
  {
   "id": "917ea7c13929",
   "title": "Rivalries and anxieties: Reviving the Hejaz railway",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnAyUXRkbHNjRkdiQ0xDNkNWYTFORUphVW5Xd3ZvcW1sTUwxZkVNUG9IYWREeDlybEZQRnNRV1VmNjhVM3g1bkF4MVN3c2dCLUJSZG5OdEt5MEw4OEFtQ1BoNkI5Y0NKQ1V4MDVNaUVCTWtFX21CZ1hxeEprYVRHTjRlTHdyMzBJb01YazFneldJU0lNX09IcWd30gGfAUFVX3lxTE9SanZmc3NpX2taTC0xNG9HQXByVWFxZmZrQXhhblRPNXF3QUUtZjFoU1FfaVpOaE5RQWtRaFljUHlkcEFxQ0lsWG5uckktSlRwdTBFMGR5MUNLUkZ5ZWROR2VSOWhmYWlvSy1IbmJYSDNHMGhEN1BRVVgxVHE0R294RlFYY1pKMUs1RzdTc25wTktsQTFMNW9kelF2T1ExRQ?oc=5",
+  "url": "https://www.middleeastmonitor.com/20260713-rivalries-and-anxieties-reviving-the-hejaz-railway/",
   "source": "Middle East Monitor",
   "lang": "en",
   "date": "2026-07-13T07:00:00.000Z",
@@ -9096,13 +9390,16 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    155
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnAyUXRkbHNjRkdiQ0xDNkNWYTFORUphVW5Xd3ZvcW1sTUwxZkVNUG9IYWREeDlybEZQRnNRV1VmNjhVM3g1bkF4MVN3c2dCLUJSZG5OdEt5MEw4OEFtQ1BoNkI5Y0NKQ1V4MDVNaUVCTWtFX21CZ1hxeEprYVRHTjRlTHdyMzBJb01YazFneldJU0lNX09IcWd30gGfAUFVX3lxTE9SanZmc3NpX2taTC0xNG9HQXByVWFxZmZrQXhhblRPNXF3QUUtZjFoU1FfaVpOaE5RQWtRaFljUHlkcEFxQ0lsWG5uckktSlRwdTBFMGR5MUNLUkZ5ZWROR2VSOWhmYWlvSy1IbmJYSDNHMGhEN1BRVVgxVHE0R294RlFYY1pKMUs1RzdTc25wTktsQTFMNW9kelF2T1ExRQ?oc=5",
+  "site": "middleeastmonitor.com",
+  "tries": 1
  },
  {
   "id": "e3edd279520d",
   "title": "نشر نتائج الفرز الأولي لوظيفة المدير العام لمؤسسة الخط الحديدي الحجازي",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxNREJJMFBOUXlZX1hZenZnMTVwcjZYSXJwQ2ZrM1BWZU8wRW10cGNSZDU0R2M3S3c2NTZtcFFQRS1OSmJuUTdiZ1diNXVCNVIyaHNRQUF1VnVJcnhLVkd5TUR2OWVvek5oS3hvTFNvRHgwbFN3RjdOb2EzTUV2MU8wNkFWSXVXZUhsQmhnN3R5bWNlTEsyOVVVS3ZFejhpUHBYa3EydHc4Y2taWXZjaldpQXFIQWhuempkQnE0THh2TDNGR0NHdXdKQ0NsR0tidGNwbHo3TUxNU0lQaWpsSGZTR3hfN2dBZjdlUFZZRjVXUnhnZS04TkYyQVVSZExwMWhvckFZb3hGbGlyZXBNRF9xYWpyWXRoYy1rQ3hBTmFOdWlRYnVta1dhOTBIVEVwMzNKNW84alJrWHVpOHd6UjVTY1c1LXdiTU9tSzU2NUEwTzkydWhsR1RPYlpMOEtfYXVLN1RZdmZhbG1GelhzSkZ2RTNhVEEwbWQ0ZllBWlowQTZLNGVRNFJRbjF1c3V6ZXExWnFkd3Zld1FaRURwb0x5Z1dYd2FJZGVMOGdHUWwtTnEyY1d1QXVGbzROU3hMbW56Tm1ULU9UeXplUDRQZW9tRG4tbEVtR1ZVNENsdUhkTWRuMjFMeXJlYlhlZWpPZDA0N2JybVZlVjQwZEtRdy1URTgtVjd6MnNOZ1BIc095eGExUDNIRzdjRVVuMjg4OGhYaG5yODA3cUhDNDZCS2ZmZjdCRG9SX3BHb2c?oc=5",
+  "url": "https://almamlakatv.com/news/204516-%D9%86%D8%B4%D8%B1-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D9%81%D8%B1%D8%B2-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A-%D9%84%D9%88%D8%B8%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A",
   "source": "قناة المملكة",
   "lang": "ar",
   "date": "2026-07-13T07:00:00.000Z",
@@ -9120,13 +9417,15 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    189
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiugRBVV95cUxNREJJMFBOUXlZX1hZenZnMTVwcjZYSXJwQ2ZrM1BWZU8wRW10cGNSZDU0R2M3S3c2NTZtcFFQRS1OSmJuUTdiZ1diNXVCNVIyaHNRQUF1VnVJcnhLVkd5TUR2OWVvek5oS3hvTFNvRHgwbFN3RjdOb2EzTUV2MU8wNkFWSXVXZUhsQmhnN3R5bWNlTEsyOVVVS3ZFejhpUHBYa3EydHc4Y2taWXZjaldpQXFIQWhuempkQnE0THh2TDNGR0NHdXdKQ0NsR0tidGNwbHo3TUxNU0lQaWpsSGZTR3hfN2dBZjdlUFZZRjVXUnhnZS04TkYyQVVSZExwMWhvckFZb3hGbGlyZXBNRF9xYWpyWXRoYy1rQ3hBTmFOdWlRYnVta1dhOTBIVEVwMzNKNW84alJrWHVpOHd6UjVTY1c1LXdiTU9tSzU2NUEwTzkydWhsR1RPYlpMOEtfYXVLN1RZdmZhbG1GelhzSkZ2RTNhVEEwbWQ0ZllBWlowQTZLNGVRNFJRbjF1c3V6ZXExWnFkd3Zld1FaRURwb0x5Z1dYd2FJZGVMOGdHUWwtTnEyY1d1QXVGbzROU3hMbW56Tm1ULU9UeXplUDRQZW9tRG4tbEVtR1ZVNENsdUhkTWRuMjFMeXJlYlhlZWpPZDA0N2JybVZlVjQwZEtRdy1URTgtVjd6MnNOZ1BIc095eGExUDNIRzdjRVVuMjg4OGhYaG5yODA3cUhDNDZCS2ZmZjdCRG9SX3BHb2c?oc=5",
+  "tries": 1
  },
  {
   "id": "a36528dc67c3",
   "title": "Hicaz demiryolu için düğmeye basıldı",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2JEdGV0dnhQNE9wTDdoWDBWY1MtVnQtZGVSejlQRXU1VC1WRmt2cGpaVUs0Wl83T0FfbmF2MlBRMWVtaDVQWHJCRndpZV8wR0EwMVlxMW04V0t6aklnM1VEVlB0VUhHT2ItLVZoUXNoLWlJa3BDUm1wT2VIUGV4eA?oc=5",
+  "url": "https://www.odatv.com/guncel/hicaz-demiryolu-icin-dugmeye-basildi-120154266",
   "source": "Odatv",
   "lang": "tr",
   "date": "2026-07-12T07:00:00.000Z",
@@ -9141,13 +9440,16 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2JEdGV0dnhQNE9wTDdoWDBWY1MtVnQtZGVSejlQRXU1VC1WRmt2cGpaVUs0Wl83T0FfbmF2MlBRMWVtaDVQWHJCRndpZV8wR0EwMVlxMW04V0t6aklnM1VEVlB0VUhHT2ItLVZoUXNoLWlJa3BDUm1wT2VIUGV4eA?oc=5",
+  "site": "odatv.com",
+  "tries": 1
  },
  {
   "id": "a6ce8a283131",
   "title": "Hicaz Demiryolu’nu yeniden aktif hale getirmek için çalışmalar başladı",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXVUWk5IcEV5TUVRQk9naTZqZzdkcVBUbGNhTDQ0UllreDFWYnhfWVJ6WmUzLVZNUTQtNW9vTGlEdm4yMFdRSFlQUmdBcWRLdjBqZjh5NGU3WWVHT3pScEdUc2NzUE1ZZk94TUFOdDgzclBrX0FjMFhVd3FuYmY5cTVOV3BPdkRXOTdqQ1VYbnpaMTNhYllEZ1EyLThrZjFuSGNHX3ZXS2dEajZRZUdTZnhXRzJxY1FN?oc=5",
+  "url": "https://www.yenisafak.com/galeri/gundem/hicaz-demiryolunu-yeniden-aktif-hale-getirmek-icin-calismalar-basladi-4839699",
   "source": "Yeni Şafak",
   "lang": "tr",
   "date": "2026-07-12T07:00:00.000Z",
@@ -9159,17 +9461,27 @@
    "haber"
   ],
   "no": 173,
-  "kod": [],
+  "kod": [
+   "A7",
+   "B1"
+  ],
   "kat": "Güncel gelişme",
   "stage14": 11,
   "yildiz": 3,
-  "neden": "Projede somut aşama bildiren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXVUWk5IcEV5TUVRQk9naTZqZzdkcVBUbGNhTDQ0UllreDFWYnhfWVJ6WmUzLVZNUTQtNW9vTGlEdm4yMFdRSFlQUmdBcWRLdjBqZjh5NGU3WWVHT3pScEdUc2NzUE1ZZk94TUFOdDgzclBrX0FjMFhVd3FuYmY5cTVOV3BPdkRXOTdqQ1VYbnpaMTNhYllEZ1EyLThrZjFuSGNHX3ZXS2dEajZRZUdTZnhXRzJxY1FN?oc=5",
+  "site": "yenisafak.com",
+  "q": [
+   "İran-ABD savaşında yaşanan Hürmüz ve Babul Mendep kriziyle 100 yıl sonra yeniden gündeme gelen Hicaz Demiryolu projesini canlandırmak için çalışmalara hız verildi."
+  ],
+  "sum": "Abdülhamid Han’ın Anadolu ile kutsal toprakları birbirine bağlamak amacıyla hayata geçirdiği Hicaz Demiryolu’nu yeniden aktif hale getirmek için çalışmalar başladı. Türkiye, Suriye, Ürdün ve Suudi Arabistan’dan ekipler proje için sahaya indi.",
+  "v": "okundu"
  },
  {
   "id": "d8509b79b044",
   "title": "Dört ülke yeni Hicaz Demiryolu için sahaya indi: Tarih rayına oturacak",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmlwbWd6RVRrcDl3QUg3TVd6VjdJTjh2Zk1YSVRRZDl5RUlnQURRLWdaallrVzQxM3FFNGlQZTdYNngwU2tZVnYwaW1EQzA4YWNuaEcyMGxpeUVnREd1eFQ3a3U4SWRsTnlqaUxhZk40OE1pVVFGSm9iRHVHMk5QMS1hczBWVTdVOVdSNGg2aVY2Y3RlNHhhOWJLN01RMDluWVNfcS02dWxXVGdZV1g2Ug?oc=5",
+  "url": "https://www.yenisafak.com/ekonomi/dort-ulke-yeni-hicaz-demiryolu-icin-sahaya-indi-tarih-rayina-oturacak-4839614",
   "source": "Yeni Şafak",
   "lang": "tr",
   "date": "2026-07-12T07:00:00.000Z",
@@ -9184,17 +9496,26 @@
   "hat": "koridor",
   "no": 1252,
   "kod": [
+   "A7",
+   "B1",
    "G4"
   ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmlwbWd6RVRrcDl3QUg3TVd6VjdJTjh2Zk1YSVRRZDl5RUlnQURRLWdaallrVzQxM3FFNGlQZTdYNngwU2tZVnYwaW1EQzA4YWNuaEcyMGxpeUVnREd1eFQ3a3U4SWRsTnlqaUxhZk40OE1pVVFGSm9iRHVHMk5QMS1hczBWVTdVOVdSNGg2aVY2Y3RlNHhhOWJLN01RMDluWVNfcS02dWxXVGdZV1g2Ug?oc=5",
+  "q": [
+   "İran-ABD savaşında yaşanan Hürmüz ve Babul Mendep kriziyle 100 yıl sonra yeniden gündeme gelen Hicaz Demiryolu projesini canlandırmak için çalışmalara hız verildi.",
+   "Güney Asya ve Uzak Doğu’dan gelen mal ve ürünlerin Umman’a oradan da Hicaz Demiryolu aracılığıyla Avrupa’ya taşınması da projeksiyonun parçası."
+  ],
+  "sum": "Abdülhamid Han’ın Anadolu ile kutsal toprakları birbirine bağlamak amacıyla hayata geçirdiği Hicaz Demiryolu’nu yeniden aktif hale getirmek için çalışmalar başladı. Türkiye-Suriye-Ürdün ve Suudi Arabistan’dan ekipler proje için sahaya indi.",
+  "v": "okundu"
  },
  {
   "id": "484a01a9236e",
   "title": "הקטר מספר ושר: סוף שבוע של חוויה רב-דורית באתר רכבת העמק בכפר יהושע",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQOVRQd1pPSmdMTGdRaHgxck5GbUhHQVFEcUU4N2pSc1hINWNXTUFvN0g2MVRwVkN3b0FHNFdGcU5WcVZZVG5hNDJGR1otMDRZTE9ZMjlGMWw2bUIyUWhZRTFLNGRHOXlsOXRPS0Q5VU1vUE91UXlXYmtuY18zczJJU1dFNFZyQnVDZU1fdnV0VTYwWVlIZnJMV0l6RDlQMnVrQy1DOXd0WXJubXdOZFpEVk5QMEIyWUN6cHlBTnB5RFZITV9ELTdBdERDX04wR0Iwa19rblNoRFhUQTU5ZnpkZHBGdEFtTmhxejFlN1JHRUlpRDhMdktjNmJ4TlM5ek52dGRjXzBCNldsTFI3bVdRY0h3UHpfdElQOEFPUDEyci1xZVl0U3R4Ym1GMTJxaDFncUhFdlNqbXJTb2JDVWsw?oc=5",
+  "url": "https://emeknews.co.il/%D7%94%D7%A7%D7%98%D7%A8-%D7%9E%D7%A1%D7%A4%D7%A8-%D7%95%D7%A9%D7%A8-%D7%A1%D7%95%D7%A3-%D7%A9%D7%91%D7%95%D7%A2-%D7%A9%D7%9C-%D7%97%D7%95%D7%95%D7%99%D7%94-%D7%A8%D7%91-%D7%93%D7%95%D7%A8%D7%99/",
   "source": "עמקניוז",
   "lang": "he",
   "date": "2026-07-09T07:00:00.000Z",
@@ -9209,17 +9530,28 @@
   "no": 1251,
   "tr": "Lokomotif anlatıyor ve şarkı söylüyor: Kfar Yehoshua'daki Emek Demiryolu tesisinde çok nesilli deneyimlerle dolu bir hafta sonu",
   "kod": [
+   "E12",
    "H1"
   ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQOVRQd1pPSmdMTGdRaHgxck5GbUhHQVFEcUU4N2pSc1hINWNXTUFvN0g2MVRwVkN3b0FHNFdGcU5WcVZZVG5hNDJGR1otMDRZTE9ZMjlGMWw2bUIyUWhZRTFLNGRHOXlsOXRPS0Q5VU1vUE91UXlXYmtuY18zczJJU1dFNFZyQnVDZU1fdnV0VTYwWVlIZnJMV0l6RDlQMnVrQy1DOXd0WXJubXdOZFpEVk5QMEIyWUN6cHlBTnB5RFZITV9ELTdBdERDX04wR0Iwa19rblNoRFhUQTU5ZnpkZHBGdEFtTmhxejFlN1JHRUlpRDhMdktjNmJ4TlM5ek52dGRjXzBCNldsTFI3bVdRY0h3UHpfdElQOEFPUDEyci1xZVl0U3R4Ym1GMTJxaDFncUhFdlNqbXJTb2JDVWsw?oc=5",
+  "q": [
+   "המועצה לשימור אתרי מורשת בישראל מזמינה את הציבור לקחת חלק באירוע \"הקטר מספר ושר\" – סוף שבוע של חוויה רב-דורית באתר רכבת העמק בכפר יהושע."
+  ],
+  "sum": "עמקניוז - אתר החדשות המוביל בעמקים, מביא לכם את כל מה שמעניין וחדש בעמק, פוליטיקה, פלילים עסקים וקהילה. היכנסו לצפות בכתבה הקטר מספר ושר: סוף שבוע של חוויה רב-דורית באתר רכבת העמק בכפר יהושע",
+  "v": "okundu",
+  "sumTr": "Emekim'in önde gelen haber sitesi Emeknews, Emekim'e, siyasete, suçlara, iş dünyasına ve topluma dair ilginç ve yeni olan her şeyi sizlerle buluşturuyor. Makaleyi izlemek için girin Lokomotif anlatıyor ve şarkı söylüyor: Kfar Yehoshua'daki Emek tren sahasında çok nesilli bir hafta sonu deneyimi",
+  "qTr": [
+   "İsrail'deki Miras Alanlarını Koruma Konseyi, halkı Kfar Yehoshua'daki Emek Demiryolu sahasında çok kuşaklı bir deneyimin yaşandığı bir hafta sonu olan \"Lokomotif numaraları ve şarkı söylüyor\" etkinliğine katılmaya davet ediyor."
+  ]
  },
  {
   "id": "6e0f72c11a52",
   "title": "\"سكة الحجاز\" الجديدة تقلق إسرائيل",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE51WkUxelZNeGJhNDE3S3E4bkVIM0lVNjd6RHpFR2xHRnNYZ2ZaNlFhalFVWkkyVjlfc1RQLTFR?oc=5",
+  "url": "https://alhurra.com/25260",
   "source": "الحرة",
   "lang": "ar",
   "date": "2026-07-07T07:00:00.000Z",
@@ -9230,20 +9562,40 @@
   ],
   "tr": "Yeni \"Hicaz Demiryolu\" İsrail'i endişelendiriyor",
   "no": 170,
-  "kod": [],
+  "kod": [
+   "D1",
+   "D7",
+   "G5",
+   "G6",
+   "G8"
+  ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    152,
    104
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE51WkUxelZNeGJhNDE3S3E4bkVIM0lVNjd6RHpFR2xHRnNYZ2ZaNlFhalFVWkkyVjlfc1RQLTFR?oc=5",
+  "site": "alhurra.com",
+  "q": [
+   "ويشير اليامي إلى خط الحديد الحجازي، الذي أنشأه العثمانيون عام 1900 وامتد من دمشق إلى المدينة المنورة بطول يزيد على 1300 كيلومتر.",
+   "يدعم تقرير لـ”مؤسسة الدفاع عن الديمقراطيات” في واشنطن المخاوف الإسرائيلية، بالتأكيد على أن “دعم تركيا لمشروع إحياء سكة حديد الحجاز ينبع من رغبتها في تقليص الدور الذي تلعبه إسرائيل في حركة التجارة الإقليمية”."
+  ],
+  "sum": "يثير مشروع تركي – سعودي لربط الخليج بأوروبا عبر شبكة سكك حديدية تمر بالأردن وسوريا وتركيا قلقا في إسرائيل، التي ترى في الممر الجديد تهديدا لموقعها في طرق التجارة الإقليمية ومنافسا للممر الذي كانت تراهن عليه لربط الهند بأوروبا عبر الخليج وإسرائيل.",
+  "au": "مصطفى خطيب",
+  "v": "okundu",
+  "sumTr": "Körfez'i Ürdün, Suriye ve Türkiye üzerinden geçen bir demiryolu ağı aracılığıyla Avrupa'ya bağlamaya yönelik bir Türk-Suudi projesi, yeni koridoru bölgesel ticaret yollarındaki konumuna yönelik bir tehdit ve Hindistan'ı Körfez ve İsrail üzerinden Avrupa'ya bağlamak için üzerine iddiaya girdiği koridora rakip olarak gören İsrail'de endişe yaratıyor.",
+  "qTr": [
+   "El-Yami, 1900 yılında Osmanlılar tarafından kurulan ve uzunluğu 1.300 kilometreyi aşan Şam'dan Medine'ye kadar uzanan Hicazi Demiryolu'nu ifade ediyor.",
+   "Washington'daki Demokrasileri Savunma Vakfı'nın hazırladığı bir rapor da İsrail'in kaygılarını destekliyor ve \"Türkiye'nin Hicaz Demiryolu'nun yeniden canlandırılması projesine verdiği desteğin, İsrail'in bölgesel ticaret hareketinde oynadığı rolü azaltma arzusundan kaynaklandığını\" vurguluyor."
   ]
  },
  {
   "id": "8f30e60dd55a",
   "title": "Saudi-Turkish Rail Corridor Raises Concerns in Israel",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBMemFGNFdRUVp4em45WGhCQ3plNkV3RkxvaDhjVFlUMW0taDVSem1TSHkwN2FBd2JzRXdqZk02T1R1QQ?oc=5",
+  "url": "https://alhurra.com/en/25651",
   "source": "الحرة",
   "lang": "en",
   "date": "2026-07-07T07:00:00.000Z",
@@ -9260,18 +9612,38 @@
   "hat": "koridor",
   "no": 171,
   "kod": [
+   "D1",
    "D7",
-   "G6"
+   "G5",
+   "G6",
+   "G8",
+   "G9",
+   "H7",
+   "H11"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBMemFGNFdRUVp4em45WGhCQ3plNkV3RkxvaDhjVFlUMW0taDVSem1TSHkwN2FBd2JzRXdqZk02T1R1QQ?oc=5",
+  "site": "alhurra.com",
+  "q": [
+   "Saudi officials portray the project as a modern revival and extension of the historic Hejaz Railway, emphasizing its cultural symbolism and its role in rebuilding historical ties across the region.",
+   "A report by the Washington-based Foundation for Defense of Democracies supports elements of the Israeli assessment, arguing that Turkey’s support for reviving the Hejaz Railway is partly driven by its desire to reduce Israel’s role in regional trade."
+  ],
+  "sum": "Plans for a major cross-border railway linking the Gulf to Europe prompts Israeli officials to warn against regional trade alliances that could undermine Israel’s strategic position.",
+  "au": "Mustafa Khatib",
+  "v": "okundu",
+  "sumTr": "Körfez'i Avrupa'ya bağlayacak büyük bir sınır ötesi demiryoluna ilişkin planlar, İsrailli yetkilileri, İsrail'in stratejik konumunu zayıflatabilecek bölgesel ticari ittifaklara karşı uyarmaya sevk ediyor.",
+  "qTr": [
+   "Suudi yetkililer projeyi tarihi Hicaz Demiryolu'nun modern bir şekilde yeniden canlandırılması ve genişletilmesi olarak tasvir ediyor ve projenin kültürel sembolizmini ve bölge genelinde tarihi bağların yeniden inşa edilmesindeki rolünü vurguluyor.",
+   "Washington merkezli Demokrasileri Savunma Vakfı'nın hazırladığı bir rapor, Türkiye'nin Hicaz Demiryolu'nun yeniden canlandırılmasına verdiği desteğin kısmen İsrail'in bölgesel ticaretteki rolünü azaltma arzusundan kaynaklandığını öne sürerek İsrail'in değerlendirmesinin bazı unsurlarını destekliyor."
+  ]
  },
  {
   "id": "45d687ac834d",
   "title": "مشروع سكة حديد الحجاز الجديدة: ربط الخليج بأوروبا وتكلفته",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nbG4zLWxZVGRPM3VDQklZSEVrT045aW1yREpsaFg2ZWpfZXFlRGNDcUgtbXJIUWlNRkNGbG9yM2ZTOGpIS0tQWm9n?oc=5",
+  "url": "https://alquds.com/ar/posts/248494",
   "source": "جريدة القدس",
   "lang": "ar",
   "date": "2026-07-06T07:00:00.000Z",
@@ -9290,13 +9662,15 @@
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nbG4zLWxZVGRPM3VDQklZSEVrT045aW1yREpsaFg2ZWpfZXFlRGNDcUgtbXJIUWlNRkNGbG9yM2ZTOGpIS0tQWm9n?oc=5",
+  "tries": 1
  },
  {
   "id": "6ff0b4de2862",
   "title": "Turkey-Saudi Hejaz Railway Pact: Regional Trade Shift",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpaTlscXZSOFNuczlKYVNFLUpremYxMUEtbGV6WmpSQV91eWlNZXFsWTVuV0pGVjZHY2xQT256Q2UzbV94LUpsOTdOdmdTY1BmVHlNcTZNQ3hNU19vSS1DLTRKc3lEZ3VZb0E2QjdGSmliUQ?oc=5",
+  "url": "https://www.jfeed.com/middleeast/turkey-saudi-hejaz-railway-pact",
   "source": "JFeed",
   "lang": "en",
   "date": "2026-07-05T07:00:00.000Z",
@@ -9312,17 +9686,35 @@
   "no": 1249,
   "tr": "Türkiye-Suudi Hicaz Demiryolu Paktı: Bölgesel Ticaret Değişimi",
   "kod": [
-   "D1"
+   "D1",
+   "D5",
+   "D7",
+   "G5",
+   "G6",
+   "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpaTlscXZSOFNuczlKYVNFLUpremYxMUEtbGV6WmpSQV91eWlNZXFsWTVuV0pGVjZHY2xQT256Q2UzbV94LUpsOTdOdmdTY1BmVHlNcTZNQ3hNU19vSS1DLTRKc3lEZ3VZb0E2QjdGSmliUQ?oc=5",
+  "q": [
+   "A major diplomatic shift in the Middle East has materialized as Turkey and Saudi Arabia finalized a memorandum of understanding to rebuild the historic Hejaz railway.",
+   "Ankara developed the Development Road project alongside Iraq, and is now actively securing the Hejaz line to solidify its position."
+  ],
+  "sum": "Turkey and Saudi Arabia sign strategic infrastructure agreement to revive historic Hejaz Railway, creating new trade corridor that bypasses Israel.",
+  "au": "Eliana Fleming",
+  "v": "okundu",
+  "sumTr": "Türkiye ve Suudi Arabistan, tarihi Hicaz Demiryolunu yeniden canlandırarak İsrail'i bypass edecek yeni bir ticaret koridoru oluşturmak amacıyla stratejik altyapı anlaşması imzaladı.",
+  "qTr": [
+   "Türkiye ve Suudi Arabistan'ın tarihi Hicaz demiryolunun yeniden inşasına yönelik bir mutabakat zaptı imzalamasıyla Orta Doğu'da büyük bir diplomatik değişim gerçekleşti.",
+   "Ankara, Irak'la birlikte Kalkınma Yolu projesini geliştirdi ve şu anda konumunu sağlamlaştırmak için aktif olarak Hicaz hattının güvenliğini sağlıyor."
+  ]
  },
  {
   "id": "3acdb7658662",
   "title": "Yeni Hicaz Demiryolu, Körfezi Avrupa'ya bağlayacak bir strateji olarak geri dönüyor",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KaktSSjFFak5ySEZlekhjT0prZ21VRTZBU3AxQXFtNmwtTlU1Qjd0b2tGWWN0MWtFTmhBbk1yY28zekZxeGM5RXE3QVA?oc=5",
+  "url": "https://www.indyturk.com/node/779402/d%C3%BCnyadan-sesler/yeni-hicaz-demiryolu-k%C3%B6rfezi-avrupaya-ba%C4%9Flayacak-bir-strateji-olarak",
   "source": "Independent Türkçe",
   "lang": "tr",
   "date": "2026-07-03T07:00:00.000Z",
@@ -9336,22 +9728,33 @@
   "hat": "koridor",
   "no": 169,
   "kod": [
+   "B1",
+   "C2",
+   "D7",
    "G4",
    "G8",
    "G9"
   ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber",
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
   "rel": [
    167
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KaktSSjFFak5ySEZlekhjT0prZ21VRTZBU3AxQXFtNmwtTlU1Qjd0b2tGWWN0MWtFTmhBbk1yY28zekZxeGM5RXE3QVA?oc=5",
+  "site": "indyturk.com",
+  "q": [
+   "Hicaz Demiryolu, kıtalararası bir kara lojistik koridoru olarak bir kez daha gündemde / Fotoğraf: AFP",
+   "Tarihsel ve teknik bağlamla ilgili olarak, Osmanlı Padişahı İkinci Abdülhamit döneminde 1 Mayıs 1900'de resmi kararnameyle inşa edilmeye başlanan ve 1 Eylül 1908'de resmi olarak açılan orijinal Hicaz Demiryolu'nun, Şam'ı Medine'ye bağlayan bin 308 kilometre uzunluğunda olduğunu hatırlatmakta fayda var."
+  ],
+  "sum": "Hicaz Demiryolu, kıtalararası bir kara lojistik koridoru olarak bir kez daha gündemde / Fotoğraf: AFP",
+  "v": "okundu"
  },
  {
   "id": "9c587ea13964",
   "title": "السكة الحديدية بين تركيا والسعودية.. متى يُحسم تمويل المشروع؟",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zQjJ2elg3Q2ZiZTRZUHFvYVFSU18xZGU1Um9ld290bXZrZVBXbkVKSVVzdTlFczdCMzRMTmpfWVlSUjRDaF9UMERUSmQ?oc=5",
+  "url": "https://www.turkpress.co/node/110951",
   "source": "ترك برس",
   "lang": "ar",
   "date": "2026-07-01T07:00:00.000Z",
@@ -9366,19 +9769,28 @@
   "tr": "Türkiye ile Suudi Arabistan arasındaki demiryolu.. Projenin finansmanına ne zaman karar verilecek?",
   "no": 168,
   "kod": [
+   "D2",
+   "D7",
    "D8",
+   "G6",
+   "G9",
    "H7"
   ],
   "kat": "İhale ve finansman",
   "stage14": 7,
   "yildiz": 3,
-  "neden": "Projede somut aşama bildiren haber"
+  "neden": "Projede somut aşama bildiren haber",
+  "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zQjJ2elg3Q2ZiZTRZUHFvYVFSU18xZGU1Um9ld290bXZrZVBXbkVKSVVzdTlFczdCMzRMTmpfWVlSUjRDaF9UMERUSmQ?oc=5",
+  "site": "turkpress.co",
+  "sum": "ترك برس كشف وزير النقل والبنية التحتية التركي عبد القادر أورال أوغلو أن الدراسات الفنية الخاصة بمشروع الممر السككي الاستراتيجي بين تركيا والسعودية ستُستكمل بحلول نهاية عام 2026، تمهيداً لحسم التكاليف والاحتياجات الاستثمارية ونموذج التمويل النهائي. وأضاف أن اللجان الفنية تعكف حالياً على إنهاء الدراسات التفصيلية لحسم التكاليف والاحتياجات الاستثمارية ونموذج التمويل الخاص بمشروع",
+  "v": "gecmiyor",
+  "sumTr": "Türk Basın Ulaştırma ve Altyapı Bakanı Abdulkadir Oraloğlu, maliyetlerin, yatırım ihtiyaçlarının ve nihai finansman modelinin belirlenmesine hazırlık amacıyla Türkiye ile Suudi Arabistan arasındaki stratejik demiryolu koridoru projesine ilişkin teknik çalışmaların 2026 yılı sonuna kadar tamamlanacağını açıkladı. Teknik komitelerin şu anda projenin maliyetlerini, yatırım ihtiyaçlarını ve finansman modelini belirlemek için detaylı çalışmaları tamamlamak üzere çalıştığını sözlerine ekledi."
  },
  {
   "id": "8209dfa9072f",
   "title": "\"سكة الحجاز\" الجديدة تعود بثوب استراتيجي لربط الخليج بأوروبا",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQMi1vWWtUdGMyMDlJc3N1QTdOd213TkQ4b3RCdnlNOWFLX0xqUU5VNjNwSG9WbTg4anZ2RjJhRE5WT0h6YlNzcENLLWZ6bm83M3RtUVUxUzBfTFRGTU5JRUI1Z1hLS2NHcTRKdUN6ZDZQU3BTWnZpZ1U0b01CZGFMeHc1VEluQmNabnp6eDVaZUJlZFRpQWRMbHBZQWdNVlRUXzhFcGVTY1VpUVl0UHI2aEo5MzNnQ2prWTFna0w2c2haRmNsTmdCU1NOS1pRT1VzSEFJUzZfWkxBVk9tY2VVQm1HRmVrVGpCOHVrVU5jZzJhajI4Qy1zX1EwdHljMkltMzU1cVNJS3hQcEZ3QmxPMGttZ2YwUGdZbV81bzBDaVZYR1dYeW9mdHZuZTFWTWE3RHNjc3lpUWYxdUxJN1pGMDA2S2k0X19NRkNicUxGc2RpLUUwXzdFLUhrMlJmcEdwRFF4ZGtuSk5VTG9OLXVKWmRkQW9Eb1h1eGMycWtVdnphUkNmUGFTYjhaV3Z6ajJQa1g2OGhqcnBpRzJqTW5iZjF6S1MwUi1oa25zOHlEYjVDNHZ0UWxhWEhITUctd0R1SUdCUnhqQ2g4b1o5QXRMQzdvTkFoVk1GaFp2b194VTR3UEptcXltajhnRW9LNnNCRk8tczdMU19HeEVZcTlqSWwxYmYyREJJOUtoRkwxczBaMThuWFBsb2pQWXNuT0xpaXpCUjkyRTRmM1d0NkowNTlyTnpTQ1BOV1hXSy00WUpYOFRWYjYyS01ZRnlVWjZzWFUteUJXS0lRRVBuRGNIeVBfbk1mVlN1Q1U0emEyQ1lRY3YzcnFsSzJoRWNyYWJlVGs5Q09CYWo4ekxEVmItcFctZlpKQVlJYjduQ2wtZkZjYnVMdW9rOHRNajltUzVTbFNQbXMxTXZOQ2NIQllrWHp2RzI0V1FBc1E?oc=5",
+  "url": "https://www.independentarabia.com/node/652219/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/%D8%B3%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B9%D9%88%D8%AF-%D8%A8%D8%AB%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%A8%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
   "source": "اندبندنت عربية",
   "lang": "ar",
   "date": "2026-06-29T07:00:00.000Z",
@@ -9391,35 +9803,29 @@
   "hat": "koridor",
   "no": 167,
   "kod": [
+   "C2",
+   "D7",
+   "D8",
+   "G1",
    "G8",
    "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
- },
- {
-  "id": "d410cfba24cf",
-  "title": "Legendäre Hedschasbahn: Dieser Zug soll «den Einfluss Israels in der Region verringern»",
-  "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUtydTZyZ1E0UThDT0pHSEtlTUthdjcycWd4NUk4cUFaMGM3OGxVSG5XNjFPeEhudUd4ejdiREpVaEVha0FzRk5sZnJpTXNzOUhJekdaMFRFVzVzUHhIWGVQWWpPWm9FOFZGajBCY3hpTzNCXzZZVGNnQjJ6Z3YwOFhlVjJULVgxcDNRb1dDemFoOG9WUGk5bTRFZjlZUFU?oc=5",
-  "source": "Tages-Anzeiger",
-  "lang": "de",
-  "date": "2026-06-29T07:00:00.000Z",
-  "found": "2026-12-26T09:40:29.799Z",
-  "site": "tagesanzeiger.ch",
-  "topics": [
-   "haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiygVBVV95cUxQMi1vWWtUdGMyMDlJc3N1QTdOd213TkQ4b3RCdnlNOWFLX0xqUU5VNjNwSG9WbTg4anZ2RjJhRE5WT0h6YlNzcENLLWZ6bm83M3RtUVUxUzBfTFRGTU5JRUI1Z1hLS2NHcTRKdUN6ZDZQU3BTWnZpZ1U0b01CZGFMeHc1VEluQmNabnp6eDVaZUJlZFRpQWRMbHBZQWdNVlRUXzhFcGVTY1VpUVl0UHI2aEo5MzNnQ2prWTFna0w2c2haRmNsTmdCU1NOS1pRT1VzSEFJUzZfWkxBVk9tY2VVQm1HRmVrVGpCOHVrVU5jZzJhajI4Qy1zX1EwdHljMkltMzU1cVNJS3hQcEZ3QmxPMGttZ2YwUGdZbV81bzBDaVZYR1dYeW9mdHZuZTFWTWE3RHNjc3lpUWYxdUxJN1pGMDA2S2k0X19NRkNicUxGc2RpLUUwXzdFLUhrMlJmcEdwRFF4ZGtuSk5VTG9OLXVKWmRkQW9Eb1h1eGMycWtVdnphUkNmUGFTYjhaV3Z6ajJQa1g2OGhqcnBpRzJqTW5iZjF6S1MwUi1oa25zOHlEYjVDNHZ0UWxhWEhITUctd0R1SUdCUnhqQ2g4b1o5QXRMQzdvTkFoVk1GaFp2b194VTR3UEptcXltajhnRW9LNnNCRk8tczdMU19HeEVZcTlqSWwxYmYyREJJOUtoRkwxczBaMThuWFBsb2pQWXNuT0xpaXpCUjkyRTRmM1d0NkowNTlyTnpTQ1BOV1hXSy00WUpYOFRWYjYyS01ZRnlVWjZzWFUteUJXS0lRRVBuRGNIeVBfbk1mVlN1Q1U0emEyQ1lRY3YzcnFsSzJoRWNyYWJlVGs5Q09CYWo4ekxEVmItcFctZlpKQVlJYjduQ2wtZkZjYnVMdW9rOHRNajltUzVTbFNQbXMxTXZOQ2NIQllrWHp2RzI0V1FBc1E?oc=5",
+  "site": "independentarabia.com",
+  "q": [
+   "تعود سكة حديد الحجاز إلى الواجهة مجدداً كممر لوجيستي بري عابر للقارات (أ ف ب)",
+   "في ظل التحولات الجيوسياسية واضطرابات الملاحة في البحر الأحمر، تعود سكة حديد الحجاز إلى الواجهة كمشروع لوجيستي عابر للقارات، يهدف لربط الخليج بأوروبا عبر شبكة حديثة."
   ],
-  "countries": [
-   "IL"
-  ],
-  "no": 1248,
-  "tr": "Efsanevi Hicaz Demiryolu: Bu trenin amacı “İsrail’in bölgedeki nüfuzunu azaltmak”",
-  "kod": [],
-  "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "sum": "في ظل التحولات الجيوسياسية واضطرابات الملاحة في البحر الأحمر، تعود سكة حديد الحجاز إلى الواجهة كمشروع لوجيستي عابر للقارات، يهدف لربط الخليج بأوروبا عبر شبكة حديثة. ويعول المشروع على تقليص زمن الشحن وتعزيز التكامل الاقتصادي، على رغم تحديات التمويل والبنية التحتية والاستقرار الإقليمي.",
+  "v": "okundu",
+  "sumTr": "Kızıldeniz'de yaşanan jeopolitik dönüşümler ve seyir bozuklukları ışığında Hicaz Demiryolu, Körfez'i modern bir ağ üzerinden Avrupa'ya bağlamayı amaçlayan kıtalararası bir lojistik projesi olarak ön plana çıkıyor. Proje, finansman, altyapı ve bölgesel istikrar zorluklarına rağmen nakliye sürelerinin kısaltılmasına ve ekonomik entegrasyonun arttırılmasına dayanıyor.",
+  "qTr": [
+   "Hicaz Demiryolu, kıtalararası kara lojistik koridoru (AFP) olarak yeniden ön plana çıkıyor",
+   "Kızıldeniz'de yaşanan jeopolitik dönüşümler ve seyir bozuklukları ışığında Hicaz Demiryolu, Körfez'i modern bir ağ üzerinden Avrupa'ya bağlamayı amaçlayan kıtalararası bir lojistik projesi olarak ön plana çıkıyor."
+  ]
  },
  {
   "id": "24f2e2bbed7a",
@@ -9444,13 +9850,16 @@
   "kod": [],
   "kat": "Resmî açıklama",
   "yildiz": 4,
-  "neden": "Güncel resmî açıklama"
+  "neden": "Güncel resmî açıklama",
+  "sum": "تعلن رئاسة الوزراء عن توفر شاغر وظيفة مدير عام مؤسسة الخط الحديدي الحجازي الأردني، فعلى من تتوافر فيه متطلبات إشغال هذه الوظيفة التقدم بطلب من خلال الرابط الالكتروني على موقع رئاسة الوزراء (https://empreq.pm.gov.jo) على ان يرفق مع الطلب السيرة الذاتية وصور عن المؤهلات العلمية والشهادات المهنية وشهادات الخبرة والوثائق المعززة للكفايات القيادية والادارية المطلوبة للوظيفة، وسيتم استبعاد أي طلب غير مستوفي للأوراق الثبوتية المطلوبة، ويحصل كل من تقدم…",
+  "v": "okundu",
+  "sumTr": "Başbakan, Ürdün Hicazi Demiryolu Şirketi Genel Müdürü pozisyonu için boş bir pozisyon bulunduğunu duyurdu. Bu pozisyonu doldurmak için gereken şartları taşıyan herkesin, başvuruya CV, akademik yeterlilik kopyaları, mesleki sertifikalar, deneyim sertifikaları ve işin gerektirdiği liderlik ve idari yeterlilikleri destekleyen belgelerin eklenmesi koşuluyla Başbakanlık internet sitesindeki (https://empreq.pm.gov.jo) elektronik bağlantı üzerinden başvuru yapması gerekmektedir. Gerekli kimlik belgelerini sağlamayan başvurular reddedilecek ve başvuran herkese…"
  },
  {
   "id": "d025ae044f3f",
   "title": "إحياء سكة حديد الحجاز يعيد رسم خرائط التجارة بين الخليج وأوروبا",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Mml0UmpFOWRzZGVoREtXSlYtd0pZdURBZWxwajBpX2ZJSEN3b1B1VFVrZ0kyZl8xQkR6N0NsQXdxVjc0S0ZfM0NmZkpmdlBvbXllZm8tOE5TN3NoQnJv?oc=5",
+  "url": "https://www.alayyam.info/news/AO1FFSBT-NXHEBR-4DF1",
   "source": "صحيفة الأيام عدن",
   "lang": "ar",
   "date": "2026-06-28T16:57:54.000Z",
@@ -9471,13 +9880,15 @@
   ],
   "kat": "Güncel gelişme",
   "yildiz": 3,
-  "neden": "Tarih anlatımı veya miras teması içeren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Mml0UmpFOWRzZGVoREtXSlYtd0pZdURBZWxwajBpX2ZJSEN3b1B1VFVrZ0kyZl8xQkR6N0NsQXdxVjc0S0ZfM0NmZkpmdlBvbXllZm8tOE5TN3NoQnJv?oc=5",
+  "tries": 1
  },
  {
   "id": "7524db96b4ec",
   "title": "الحكومة الأردنية تعلن وظيفة قيادية شاغرة.. مدير عام الخط الحديدي الحجازي (تفاصيل وروابط للتقديم) | مدار الساعة",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZm41WTRNLS10Y1JpTTBDVEV0ek5XemcxOUMydFd5TlkxUkg0emo2dUVLTXJwWmVqSXRlWW9wdEJmRFRqSkN0SVdUenFKdVZvc0xYM3J0cmRiamhiOTdMaTdtUXhQVFlUY09fenBkQ2xqZXRSVEg4U0JjRWJ3aVhvSGg1eC1BX0hfNnZDX0NaeFducGZpai04SFdpY3JWZXZFbnBuS0pQT0hkN1pIUG9JZ1BCbGhiZElBcWtJSHBFSzdTdHVRVVkycWVvb2ZucmxFazRycEo4NF80eWxsNC1GQ0wtMklhelp4X3lWOG11MHlyS1F2aXI0c1BBbUlhTFJpdGF2cUhIYkZwZWNi0gGHAkFVX3lxTE9na21kRTlydVlWTEYxaDZPaHpsakVxYjJkdC15enI3bmZVSXk1aWotRldWR2FrNFk4cm1MYWpBOG1YTkhQZGV4TXdiY1pLQ0NySUxHRFZfaXUzN0Q3bmpuaFlMWmdkY185SndRelhhVWE4WlFEY20xbDRING5VREJFTWttVGxnRU5iT3NQelN5VFFEeHdxZTN4TC1RRW9VZFJrQ2l5NmkyNGo3b3pra2ZSUzdVOWcwcngyYmF1SVpKRkdXaGx3cVFSQ1V1Y1hKN0Q3c0RTdjF6bU5LUkxaV2RSaGNhLTFiSmhna0NBbXV5T0dsR0FHNXltMTNMUlNITzVyVU1WZ2RJ?oc=5",
+  "url": "https://alsaa.net/article/644144/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%88%D8%B8%D9%8A%D9%81%D8%A9",
   "source": "مدار الساعة",
   "lang": "ar",
   "date": "2026-06-28T07:00:00.000Z",
@@ -9493,13 +9904,18 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZm41WTRNLS10Y1JpTTBDVEV0ek5XemcxOUMydFd5TlkxUkg0emo2dUVLTXJwWmVqSXRlWW9wdEJmRFRqSkN0SVdUenFKdVZvc0xYM3J0cmRiamhiOTdMaTdtUXhQVFlUY09fenBkQ2xqZXRSVEg4U0JjRWJ3aVhvSGg1eC1BX0hfNnZDX0NaeFducGZpai04SFdpY3JWZXZFbnBuS0pQT0hkN1pIUG9JZ1BCbGhiZElBcWtJSHBFSzdTdHVRVVkycWVvb2ZucmxFazRycEo4NF80eWxsNC1GQ0wtMklhelp4X3lWOG11MHlyS1F2aXI0c1BBbUlhTFJpdGF2cUhIYkZwZWNi0gGHAkFVX3lxTE9na21kRTlydVlWTEYxaDZPaHpsakVxYjJkdC15enI3bmZVSXk1aWotRldWR2FrNFk4cm1MYWpBOG1YTkhQZGV4TXdiY1pLQ0NySUxHRFZfaXUzN0Q3bmpuaFlMWmdkY185SndRelhhVWE4WlFEY20xbDRING5VREJFTWttVGxnRU5iT3NQelN5VFFEeHdxZTN4TC1RRW9VZFJrQ2l5NmkyNGo3b3pra2ZSUzdVOWcwcngyYmF1SVpKRkdXaGx3cVFSQ1V1Y1hKN0Q3c0RTdjF6bU5LUkxaV2RSaGNhLTFiSmhna0NBbXV5T0dsR0FHNXltMTNMUlNITzVyVU1WZ2RJ?oc=5",
+  "site": "alsaa.net",
+  "sum": "مدار الساعة - أعلنت رئاسة الوزراء عن توفر شاغر وظيفة مدير عام مؤسسة الخط الحديدي الحجازي الأردني، فعلى من تتوافر فيه",
+  "v": "okundu",
+  "sumTr": "Günün her saati - Başbakan, Ürdün Hicazi Demiryolu Şirketi Genel Müdürü pozisyonu için boş bir kadronun bulunduğunu duyurdu."
  },
  {
   "id": "fa8146fcdd12",
   "title": "Tripoli, Hedjaz, Haifa: Rail becomes geopolitical",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYU5pVEhrMTN1LTZGcF9mc1h4anNRWUxDOHlWbHBNNVQwUVVHb0kxZHRQUjlpRUtKUHBLcTQtWHEzMzFKNG1sM1FLRWdQZXdsN0pzUXY5VW5XMWlJLWVreEM4a0Y1dko0UjJRVlRjVm9EdnZaVDNtSw?oc=5",
+  "url": "https://en.libnanews.com/tripoli-hedjaz-haifa-rail-becomes-geopolitical/",
   "source": "Libnanews",
   "lang": "en",
   "date": "2026-06-28T07:00:00.000Z",
@@ -9513,17 +9929,31 @@
   "tr": "Trablus, Hicaz, Hayfa: Demiryolu jeopolitik hale geliyor",
   "no": 166,
   "kod": [
+   "G5",
    "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYU5pVEhrMTN1LTZGcF9mc1h4anNRWUxDOHlWbHBNNVQwUVVHb0kxZHRQUjlpRUtKUHBLcTQtWHEzMzFKNG1sM1FLRWdQZXdsN0pzUXY5VW5XMWlJLWVreEM4a0Y1dko0UjJRVlRjVm9EdnZaVDNtSw?oc=5",
+  "site": "en.libnanews.com",
+  "q": [
+   "The project to revive the Hedjaz railway, carried by Turkey with Saudi Arabia, goes far beyond the economic framework.",
+   "The project to revive the Hedjaz railway is not only a matter of rail, ports and freight."
+  ],
+  "sum": "The project to revive the Hedjaz railway, carried by Turkey with Saudi Arabia, goes far beyond the economic framework. By connecting Turkey with the Gulf...",
+  "v": "okundu",
+  "sumTr": "Türkiye'nin Suudi Arabistan'la birlikte yürüttüğü Hicaz demiryolunun yeniden canlandırılması projesi ekonomik çerçevenin çok ötesine geçiyor. Türkiye'yi Körfez'e bağlayarak...",
+  "qTr": [
+   "Türkiye'nin Suudi Arabistan'la birlikte yürüttüğü Hicaz demiryolunun yeniden canlandırılması projesi ekonomik çerçevenin çok ötesine geçiyor.",
+   "Hicaz demiryolunun yeniden canlandırılması projesi sadece demiryolu, liman ve yük meselesi değil."
+  ]
  },
  {
   "id": "19804430b63d",
   "title": "Tripoli, Hedjaz, Haïfa : le rail devient géopolitique",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkajJQOS01UjhTYTJiMGd5dWJqbnk4QXdGUzB2RU9ralRNOHQwTFJJUWJxRDZVMlFzd3d1NkM1SmliUEdha3N0V3F1aHhpYlBpLXl4MHBod3pteUtidXpXZWlCb19wYTBkLUtMcUtYTDhacGJXMnNZZEV2RHc?oc=5",
+  "url": "https://libnanews.com/tripoli-hedjaz-haifa-le-rail-devient-geopolitique/",
   "source": "Libnanews",
   "lang": "fr",
   "date": "2026-06-28T07:00:00.000Z",
@@ -9538,6 +9968,7 @@
   "no": 1245,
   "tr": "Trablus, Hicaz, Hayfa: demiryolu jeopolitik hale geliyor",
   "kod": [
+   "G5",
    "G9"
   ],
   "kat": "Güncel gelişme",
@@ -9545,13 +9976,25 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    166
+  ],
+  "g": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkajJQOS01UjhTYTJiMGd5dWJqbnk4QXdGUzB2RU9ralRNOHQwTFJJUWJxRDZVMlFzd3d1NkM1SmliUEdha3N0V3F1aHhpYlBpLXl4MHBod3pteUtidXpXZWlCb19wYTBkLUtMcUtYTDhacGJXMnNZZEV2RHc?oc=5",
+  "q": [
+   "Le projet de relance du chemin de fer du Hedjaz, porté par la Turquie avec l’Arabie saoudite, dépasse largement le cadre économique.",
+   "Le projet de relance du chemin de fer du Hedjaz n’est pas seulement une affaire de rails, de ports et de fret."
+  ],
+  "sum": "Le projet de relance du chemin de fer du Hedjaz, porté par la Turquie avec l’Arabie saoudite, dépasse largement le cadre économique. En reliant la Turquie...",
+  "v": "okundu",
+  "sumTr": "Türkiye'nin Suudi Arabistan'la birlikte yürüttüğü Hicaz demiryolunun yeniden canlandırılması projesi ekonomik çerçevenin çok ötesine geçiyor. Türkiye'yi bağlayarak...",
+  "qTr": [
+   "Türkiye'nin Suudi Arabistan'la birlikte yürüttüğü Hicaz demiryolunun yeniden canlandırılması projesi ekonomik çerçevenin çok ötesine geçiyor.",
+   "Hicaz Demiryolunu canlandırma projesi sadece demiryolu, liman ve yükten ibaret değil."
   ]
  },
  {
   "id": "84ee3d7b0047",
   "title": "How the Hejaz railway could reshape Middle East geopolitics",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Od2h6WkRnSU56ZjMwUDlmTDF4OFh5LWRUbVAxWnhDcG1lOFFwRUZyNHhhWXhJQXJkOFNockJYUW03cEoxcGJFTVVnV0lTM21TYnM3VUNCZ3U?oc=5",
+  "url": "https://www.trtworld.com/article/6633f6e591db",
   "source": "TRT World",
   "lang": "en",
   "date": "2026-06-26T13:16:59.000Z",
@@ -9564,17 +10007,36 @@
   "no": 1244,
   "tr": "Hicaz demiryolu Orta Doğu jeopolitiğini nasıl yeniden şekillendirebilir?",
   "kod": [
+   "B1",
+   "B7",
+   "E10",
+   "G1",
+   "G5",
+   "G8",
    "G9"
   ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Od2h6WkRnSU56ZjMwUDlmTDF4OFh5LWRUbVAxWnhDcG1lOFFwRUZyNHhhWXhJQXJkOFNockJYUW03cEoxcGJFTVVnV0lTM21TYnM3VUNCZ3U?oc=5",
+  "q": [
+   "When Abdulhamid II, the Ottoman sultan, presented the idea of the Hejaz railway project to his cabinet in the late 1890s, most ministers opposed it, arguing that it was a \"dangerous\" geopolitical undertaking that could provoke the hostility of colonial powers with ambitions in the Middle East.",
+   "More than a century later, on June 9, Türkiye and Saudi Arabia signed a memorandum of understanding to restore the historic Hejaz railway."
+  ],
+  "sum": "The revival of the Ottoman-era railway could strengthen economic, political and cultural connectivity from the Gulf to the eastern Mediterranean, while reflecting a broader shift toward regional integration.",
+  "au": "Murat Sofuoglu",
+  "v": "okundu",
+  "sumTr": "Osmanlı döneminden kalma demiryolunun yeniden canlandırılması, Körfez'den Doğu Akdeniz'e kadar ekonomik, siyasi ve kültürel bağlantıyı güçlendirebilir ve aynı zamanda bölgesel entegrasyona doğru daha geniş bir değişimi yansıtabilir.",
+  "qTr": [
+   "Osmanlı padişahı II. Abdülhamid, 1890'ların sonlarında Hicaz demiryolu projesi fikrini kabinesine sunduğunda, bakanların çoğu, bunun Ortadoğu'da hırslı sömürgeci güçlerin düşmanlığını kışkırtabilecek \"tehlikeli\" bir jeopolitik girişim olduğunu ileri sürerek buna karşı çıktı.",
+   "Bir asırdan fazla bir süre sonra, 9 Haziran'da Türkiye ve Suudi Arabistan, tarihi Hicaz demiryolunun restore edilmesine yönelik bir mutabakat zaptı imzaladı."
+  ]
  },
  {
   "id": "c6171b87686d",
   "title": "Uzmanlara göre, Yeni Hicaz Demir Yolu \"alternatif bölgesel güç ve lojistik koridoru\" fırsatı sunuyor",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZVYyS3JhYk9FMWkxZHJfYWZSZ0xYdlMwUk5UUWNhT3pDcDZ1bjl2X0ppYjNLQmQxM2thS2pnVk5UNXhnQ215elZYWUtiT0VzakkxbFJheWRDcEhFSGxaZE5KVDFsSEpTbGlvU3ZBbzc4Y3FtYlhhT3cyVFR5cTc0eUxDYXVZS0l0dUh4bS1XNXpldmlDeHhBWXVOeXhOMmRWYmV0bzQ2UkRvOS1qaDhYZ25ZMTdUVUJVMklOVldldHU1NWx3TnpybEozXzRIZmR2TUE?oc=5",
+  "url": "https://www.aa.com.tr/tr/dunya/uzmanlara-gore-yeni-hicaz-demir-yolu-alternatif-bolgesel-guc-ve-lojistik-koridoru-firsati-sunuyor/3978546",
   "source": "Anadolu Ajansı",
   "lang": "tr",
   "date": "2026-06-26T07:00:00.000Z",
@@ -9588,19 +10050,30 @@
   "hat": "koridor",
   "no": 164,
   "kod": [
+   "B1",
    "C2",
    "D7",
-   "G4"
+   "G4",
+   "G5"
   ],
   "kat": "Güncel gelişme",
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZVYyS3JhYk9FMWkxZHJfYWZSZ0xYdlMwUk5UUWNhT3pDcDZ1bjl2X0ppYjNLQmQxM2thS2pnVk5UNXhnQ215elZYWUtiT0VzakkxbFJheWRDcEhFSGxaZE5KVDFsSEpTbGlvU3ZBbzc4Y3FtYlhhT3cyVFR5cTc0eUxDYXVZS0l0dUh4bS1XNXpldmlDeHhBWXVOeXhOMmRWYmV0bzQ2UkRvOS1qaDhYZ25ZMTdUVUJVMklOVldldHU1NWx3TnpybEozXzRIZmR2TUE?oc=5",
+  "site": "aa.com.tr",
+  "q": [
+   "Abdülhamid Han, döneminde inşa edilen ve Şam'dan Medine'ye kadar kısmı tamamlanabilen tarihi Hicaz Demir Yolu'nun yeniden inşasını değerlendirdi.",
+   "Abdülhamid'in en büyük projelerinden biri olan Hicaz Demir Yolu'nun inşa edilmesinin üç ana sebebi olduğunu belirtti."
+  ],
+  "sum": "Osmanlı Devleti'nin son döneminde yapılan ve yeniden inşa edileceği açıklanan Yeni Hicaz Demir Yolu projesiyle, uzmanlar alternatif bölgesel güç ve lojistik koridorunun gelişebileceğini belirtiyor. | Anadolu Ajansı",
+  "au": "Çağrı Koşak",
+  "v": "okundu"
  },
  {
   "id": "106758885a60",
   "title": "Jordan, Türkiye Explore Stronger Transport Cooperation, Advance Railway Connectivity Projects",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVlGMVMzTzN5MDlWUkFfOXRMeDlQdVN0aTktR0JEUGl3Q25mLTRXbVlEajNyNHk1aHZBc0VLeW5TV2dsNGJhRkI1QXFEVExPbDkyQlk3eTdwajFPbElHeGo3M1ZPYVVtc3pkWl90blRuUzkxV2xOMVVMNzlaUFFWTGVlMjBnR0ktV3hRcUpsdTJ5eER6elJVSWx3YktXcXJoS2Z5bEY2WU5QWGpiaDVUVXJvckVITWw3ZHRJ?oc=5",
+  "url": "https://petra.gov.jo/en/news/jordan-trkiye-explore-stronger-transport-cooperation-advance-railway-connectivity-projects",
   "source": "وكالة الانباء الاردنية",
   "lang": "en",
   "date": "2026-06-26T07:00:00.000Z",
@@ -9623,13 +10096,15 @@
   "kat": "Resmî açıklama",
   "stage14": 1,
   "yildiz": 4,
-  "neden": "Güncel resmî açıklama"
+  "neden": "Güncel resmî açıklama",
+  "g": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVlGMVMzTzN5MDlWUkFfOXRMeDlQdVN0aTktR0JEUGl3Q25mLTRXbVlEajNyNHk1aHZBc0VLeW5TV2dsNGJhRkI1QXFEVExPbDkyQlk3eTdwajFPbElHeGo3M1ZPYVVtc3pkWl90blRuUzkxV2xOMVVMNzlaUFFWTGVlMjBnR0ktV3hRcUpsdTJ5eER6elJVSWx3YktXcXJoS2Z5bEY2WU5QWGpiaDVUVXJvckVITWw3ZHRJ?oc=5",
+  "tries": 1
  },
  {
   "id": "ccf80cd73bb0",
   "title": "وزيرة النقل الإسرائيلية: مشروع سكة حديد الحجاز يهدد مكانة إسرائيل",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fX05XS2psNlAzUlNkU3JYaDRBaHB6SFhBY0tUUDU4V0ZoR3VMV2RQVXFWd2hFR3p2Y0hyV096TFpOV1YxenRZT3dsRHExUjlCaDN0X0otRFNURzN4NkpB?oc=5",
+  "url": "https://www.almasryalyoum.com/news/details/4302416",
   "source": "المصري اليوم",
   "lang": "ar",
   "date": "2026-06-26T07:00:00.000Z",
@@ -9646,13 +10121,15 @@
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fX05XS2psNlAzUlNkU3JYaDRBaHB6SFhBY0tUUDU4V0ZoR3VMV2RQVXFWd2hFR3p2Y0hyV096TFpOV1YxenRZT3dsRHExUjlCaDN0X0otRFNURzN4NkpB?oc=5",
+  "tries": 1
  },
  {
   "id": "0abcbf588b1c",
   "title": "وزيرة إسرائيلية لـ نتنياهو: مشروع قطار الحجاز يمثل خطرا استراتيجيا على إسرائيل",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTS0yTVpZX3NHYXRHOGJvU2RjbFhsU1dWTlR6X3RYcXVJQ2M2SlVCOGl4M0xTOEJhX1RlaTByODc4Wi16REhqeHI1U1pxS1ViSkU5QU9ZZjV3c0Zoam5TaFh2TVdWMk1NX0Y3TkJrM0VuOG9XQkVuODJZV01GLUc2emZRMnREUDNPMGZGVXpZTkdPLU5yVEkwUzZsb00xOEpmOWUxNlVxNA?oc=5",
+  "url": "https://www.shorouknews.com/news/view.aspx?cdate=26062026&id=0b4d1527-39e5-496c-852c-e95ba6231c51",
   "source": "بوابة الشروق",
   "lang": "ar",
   "date": "2026-06-26T07:00:00.000Z",
@@ -9665,17 +10142,31 @@
   "no": 1243,
   "tr": "İsrailli bir bakan Netanyahu'ya şunları söyledi: Hicaz tren projesi İsrail için stratejik bir tehlike teşkil ediyor",
   "kod": [
+   "D2",
+   "G5",
    "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTS0yTVpZX3NHYXRHOGJvU2RjbFhsU1dWTlR6X3RYcXVJQ2M2SlVCOGl4M0xTOEJhX1RlaTByODc4Wi16REhqeHI1U1pxS1ViSkU5QU9ZZjV3c0Zoam5TaFh2TVdWMk1NX0Y3TkJrM0VuOG9XQkVuODJZV01GLUc2emZRMnREUDNPMGZGVXpZTkdPLU5yVEkwUzZsb00xOEpmOWUxNlVxNA?oc=5",
+  "q": [
+   "حذرت وزيرة النقل الإسرائيلية ميري ريغيف، رئيس الوزراء بنيامين نتنياهو، من تداعيات مشاريع إقليمية، بينها إحياء خط سكة حديد الحجاز بين السعودية وتركيا.",
+   "والمشروع إحياء لخط سكة حديد الحجاز التاريخي، ويربط السعودية بتركيا عبر الأردن وسوريا بطول يتجاوز 3 آلاف كيلومتر."
+  ],
+  "sum": "حذرت وزيرة النقل الإسرائيلية ميري ريغيف، رئيس الوزراء بنيامين نتنياهو، من تداعيات مشاريع إقليمية، بينها إحياء خط سكة حديد الحجاز بين السعودية وتركيا. وقالت إ",
+  "v": "okundu",
+  "sumTr": "İsrail Ulaştırma Bakanı Miri Regev, Başbakan Binyamin Netanyahu'yu Suudi Arabistan ile Türkiye arasındaki Hicaz demiryolu hattının yeniden canlandırılması da dahil olmak üzere bölgesel projelerin yansımaları konusunda uyardı. Dedi ki:",
+  "qTr": [
+   "İsrail Ulaştırma Bakanı Miri Regev, Başbakan Binyamin Netanyahu'yu Suudi Arabistan ile Türkiye arasındaki Hicaz demiryolu hattının yeniden canlandırılması da dahil olmak üzere bölgesel projelerin yansımaları konusunda uyardı.",
+   "Proje, Suudi Arabistan'ı Ürdün ve Suriye üzerinden Türkiye'ye bağlayan, uzunluğu 3.000 km'yi aşan tarihi Hicaz Demiryolunun yeniden canlandırılmasıdır."
+  ]
  },
  {
   "id": "fb9c06593048",
   "title": "Demir ağların jeopolitiği: Modern Hicaz Demir Yolu Projesi",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekE5ampyODZ0dEF3OFFSSTNEa3hyLW1qLU1La2VYZ1p4NEVKRzd5NzgtNkRITUxtUDJ0Uzdia0oxR3BHZDRDdW4ySEtLR0o4Q2RweUVNXzVrYjBCVGlyX2NWY0wxblhHcGJNc3dfWHJ6UGRfRktSekVEQ2pCVzFQUFRvRTBrT0F4ZnFKMHlFZ3R4Q0dlVEx4RnJkUlo1YUIzR0tIalJrNEljcWc?oc=5",
+  "url": "https://www.yenisafak.com/dusunce-gunlugu/demir-aglarin-jeopolitigi-modern-hicaz-demir-yolu-projesi-4835484",
   "source": "Yeni Şafak",
   "lang": "tr",
   "date": "2026-06-25T07:00:00.000Z",
@@ -9689,6 +10180,7 @@
   "hat": "koridor",
   "no": 163,
   "kod": [
+   "C2",
    "G4",
    "G9"
   ],
@@ -9698,13 +10190,21 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    101
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekE5ampyODZ0dEF3OFFSSTNEa3hyLW1qLU1La2VYZ1p4NEVKRzd5NzgtNkRITUxtUDJ0Uzdia0oxR3BHZDRDdW4ySEtLR0o4Q2RweUVNXzVrYjBCVGlyX2NWY0wxblhHcGJNc3dfWHJ6UGRfRktSekVEQ2pCVzFQUFRvRTBrT0F4ZnFKMHlFZ3R4Q0dlVEx4RnJkUlo1YUIzR0tIalJrNEljcWc?oc=5",
+  "site": "yenisafak.com",
+  "q": [
+   "yüzyılın sonlarında Alman İmparatorluğu ile Osmanlı Devleti’nin ortaklaşa kurguladığı Berlin-Bağdat ve Hicaz Demir Yolu projeleri, özünde İngiliz İmparatorluğu’nun Süveyş Kanalı üzerindeki deniz tahakkümünü karadan aşmayı hedefleyen rasyonel bir jeopolitik hamleydi.",
+   "Modern Hicaz Demiryolu hattı ve Umman’a uzanan lojistik vizyonu, Türkiye’nin coğrafyasını rasyonel bir refah kalkanına dönüştürebileceğine dair kıymetli bir perspektif sunmaktadır."
+  ],
+  "sum": "Modern Hicaz Demiryolu Hattı, Türkiye’nin coğrafyasını rasyonel bir refah kalkanına dönüştürebileceğine dair kıymetli bir perspektif sunarken, İsrail’in \"vazgeçilmez transit ülke\" olma argümanını temelden zayıflatmakta ve onu lojistik denklemin çeperine itmektedir.",
+  "v": "okundu"
  },
  {
   "id": "29054f4f0cf2",
   "title": "Turkey’s Hejaz Railway Revival and the Limits of a Hormuz Alternative",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV24ya2x3VU1idFpwVzcyX2h6WElpUDBMaG44ZmtwOGNsMlRZSGpuQm1UbzJmNmZzVmtPUm5BcHB3R0x5RnVzQ0xTcGR5anZvUENoUVB3eE40LWJJcHpjY29DTzJrczhaRTdnNlpSb19UanVYZXFQNmcydS1zRTBzUGYtQTJRVVJzMVhzVEpZb0l2eGh4Sm5xakJnUVZUUmN5d0FIOFBzcnE?oc=5",
+  "url": "https://www.meforum.org/mef-observer/turkeys-hejaz-railway-revival-and-the-limits-of-a-hormuz-alternative",
   "source": "Middle East Forum",
   "lang": "en",
   "date": "2026-06-22T07:00:00.000Z",
@@ -9723,13 +10223,16 @@
   "kat": "Güncel gelişme",
   "hat": "isletme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV24ya2x3VU1idFpwVzcyX2h6WElpUDBMaG44ZmtwOGNsMlRZSGpuQm1UbzJmNmZzVmtPUm5BcHB3R0x5RnVzQ0xTcGR5anZvUENoUVB3eE40LWJJcHpjY29DTzJrczhaRTdnNlpSb19UanVYZXFQNmcydS1zRTBzUGYtQTJRVVJzMVhzVEpZb0l2eGh4Sm5xakJnUVZUUmN5d0FIOFBzcnE?oc=5",
+  "site": "meforum.org",
+  "tries": 1
  },
  {
   "id": "cc9713d2f5da",
   "title": "إحالة أمين عام وزارة التربية والتعليم ومدير الخط الحجازي إلى التقاعد",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPbjU3MTM4dkVVU1NtTVVNUC1GWHNsZDFaeFhlalZCeDBwVkNXM3FPakR6SG4xS2NobU1BNnlTVXhjc2ZZal8zc3VSWTU0SWpyaDdXTXpRU3ZGS0ZQTlhCMWlJM29aTXpyRGJHd3M2Vkc1eHNRUENTUEsxTXR0dDNEVHh5LW9mbmdZSFMxLWRLNE90RllrVllzMFpDWUtXY3VoMHBUNWpzM2pGZFQ1VW5YbFJwUldfcWtaVVRPN1d2Y3lsWjRxczdCdkl2MTVFZmRnTkZSejE1b0l4RVpoS2J5RGJwekVPYVl4V3RUT2ttbi0tUmdqSG0yeW9hM1FneDJ4YmxTNURUWjhtSVpPWWE2UWlENjJ4WmNCLXpUcnh6ajNZX1VpdjRlTzRVVzRZTkdmQjU2RXZFMXFBcmJMTkdXa1dncThORU5yMGhrSzhWQ1Y4RW1FY1hyempNeDNfYmZvNkRfcTR2YTVNbXNRNG9BdUdiYnYzSzJBelNBQ3pUOXR0ZGdrcTF1R3RqZWEyVV9JRUZ4VV92RlUyMU9PeUx1aFF2cHQ1LTE3NjR4UDRSYlFQLWtYS3hKb3RsQkJLakU2RTNEZGJMMl8wYVJhUS1mLWZXNmRLLUUxQmFiZzdUQjJmYVFwMlJoMlUwcmdkRHp3TURZU2VmbEd0cmNqUlBNYUZ5UExDSDJLMGRVMGhtZWd2Zjl1WkNIN3kzUDROalA1dk5GN0JFUnhVOXFrdXc?oc=5",
+  "url": "https://almamlakatv.com/ar/news/202630-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF",
   "source": "قناة المملكة",
   "lang": "ar",
   "date": "2026-06-21T07:00:00.000Z",
@@ -9749,13 +10252,16 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPbjU3MTM4dkVVU1NtTVVNUC1GWHNsZDFaeFhlalZCeDBwVkNXM3FPakR6SG4xS2NobU1BNnlTVXhjc2ZZal8zc3VSWTU0SWpyaDdXTXpRU3ZGS0ZQTlhCMWlJM29aTXpyRGJHd3M2Vkc1eHNRUENTUEsxTXR0dDNEVHh5LW9mbmdZSFMxLWRLNE90RllrVllzMFpDWUtXY3VoMHBUNWpzM2pGZFQ1VW5YbFJwUldfcWtaVVRPN1d2Y3lsWjRxczdCdkl2MTVFZmRnTkZSejE1b0l4RVpoS2J5RGJwekVPYVl4V3RUT2ttbi0tUmdqSG0yeW9hM1FneDJ4YmxTNURUWjhtSVpPWWE2UWlENjJ4WmNCLXpUcnh6ajNZX1VpdjRlTzRVVzRZTkdmQjU2RXZFMXFBcmJMTkdXa1dncThORU5yMGhrSzhWQ1Y4RW1FY1hyempNeDNfYmZvNkRfcTR2YTVNbXNRNG9BdUdiYnYzSzJBelNBQ3pUOXR0ZGdrcTF1R3RqZWEyVV9JRUZ4VV92RlUyMU9PeUx1aFF2cHQ1LTE3NjR4UDRSYlFQLWtYS3hKb3RsQkJLakU2RTNEZGJMMl8wYVJhUS1mLWZXNmRLLUUxQmFiZzdUQjJmYVFwMlJoMlUwcmdkRHp3TURZU2VmbEd0cmNqUlBNYUZ5UExDSDJLMGRVMGhtZWd2Zjl1WkNIN3kzUDROalA1dk5GN0JFUnhVOXFrdXc?oc=5",
+  "site": "almamlakatv.com",
+  "tries": 1
  },
  {
   "id": "f60831d95894",
   "title": "Sultan Abdülhamid’in büyük projesi Hicaz Demiryolu diriltilirken… - Mustafa Armağan",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHNUVVNkVHlmT1pzLUlpcGNOSjZQY2dlX0pldEZaOUFSU3pLMW0yT3l0S1c5SFp5dFpDaU9HVGdDTWdfb3JMbUtZUjlRMFpyZ0IySU1jZFllU2VzYTBmdHBaWDNUZDdXaHg1UkYwN1RldjdwREsyM3F3QklzUFhKZE9fdS13d2g3ZEVSU3RIRVhvVFZ2TzVRNnY1ak5yYXVrOHNXcTg2WnNOdFBXZE9rVnllZHJ6dw?oc=5",
+  "url": "https://www.ensonhaber.com/yazarlar/mustafa-armagan/sultan-abdulhamidin-buyuk-projesi-hicaz-demiryolu-diriltilirken",
   "source": "Ensonhaber",
   "lang": "tr",
   "date": "2026-06-19T07:00:00.000Z",
@@ -9775,13 +10281,15 @@
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 3,
-  "neden": "Tarih anlatımı veya miras teması içeren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHNUVVNkVHlmT1pzLUlpcGNOSjZQY2dlX0pldEZaOUFSU3pLMW0yT3l0S1c5SFp5dFpDaU9HVGdDTWdfb3JMbUtZUjlRMFpyZ0IySU1jZFllU2VzYTBmdHBaWDNUZDdXaHg1UkYwN1RldjdwREsyM3F3QklzUFhKZE9fdS13d2g3ZEVSU3RIRVhvVFZ2TzVRNnY1ak5yYXVrOHNXcTg2WnNOdFBXZE9rVnllZHJ6dw?oc=5",
+  "tries": 1
  },
  {
   "id": "c9bec6ee1e94",
   "title": "ممرات التجارة بعد هرمز تتجاوز إسرائيل... سكة الحجاز بثوب جديد",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNWUpsWEV6NXVPYzAtMUJOMkpfdkRQUXdFRkpPczhubTNHaVZRYXY5SzJWTENraW9aWV9GdDBCTUZFZHdLbU40VkFraTRud1VIN01iRVZJVm1XUmU3a0Zfd2VmS2xlUDdGTW42cFZabjUwQ1Q5dk5POFZrSU9sVmpFLTd1MGgtZnlSYlVyVEtmWHM0eUgtVldMMnRZYmtnSng0RVU3MWdCSEtuU2NiemxBS2hCUjhGc2VlaGhBNURhMEpXZWN3ZERVcDBXa2ZxeTd0cFk5Wk1vaUxaZG5GQWJUd2hremdPdkhscWlwWTVkV0Y5X0xmQ3Q5RWRqaGxESFhhQTA1OGpUMUsyb0haMERDZVVvOElWOVY2Z0tKelEyOUJHNDItVk1JelI1SUNqTk14VDJPZnJjUmduR2RpS181SVZWbXYyX3RmcWN0VHdORlFxbDBETDBJU2dFeWRYbjZzN0o3Wm9CTGFLNVBxN09nVTRXTWJDb1NfSjJFMGJQQS1hUW4tUndoWTFuWkNHdUs2YzEwNS1PVFR6alF6Nk1uNXV3YWQ1ZXdGVlVFT0xWei1JcWxaMUlELVFoZUFhZ3Nrb1RjRkNOQ2drUGZNUEI5Tl9XUkZUSS1US3owY2dR0gHjA0FVX3lxTFBzQVYzOW5LeHc1MFNqbktnSDVLSmFuNXEzWFExMUVkRmp5NDN5WGlUbzFUT0s2bFMtd3lFaV8wWHVJT3VwallNcGhORk5TTVp4LWgyN2pfWGlDU011M29uMVlUOGhtSlltZWRISUFaeFVWcENPVjJHTk05SC1Pb0FmTTViRDJiUHZLUWJfcHdDQ2RDaDhyOWc2NE1RR0kwc3hvUHRwTFhLekdaa3Nkc2FwTUpvMHlRY2F6cmFjblpDeExyTVk1all6a05lLXpRczdpazBuMkdHem03MFJWcE5EeGIwQW5lSE1NdVMxT0haTTNIMTZpbTlIRWdnZlpReXlLNEZJaTRBMExLbXppUUI1QmhfcU1yejZrdVdxclFfRVpQZ0dDYWQ3c3JiOVJqeWw0dUpQZ3ZTZXdpSFRvZjdJWmJwRS1FOFQxMlJMSU91U0VTSmdYaGRfZGpMLUF6YWE0eHZxX09pczNtaGN2NGthUE9UMHlyVXRpN3JUOFNDQTFXNFB3SFRycWpnZmIxYnY5Si1WX3lJd3F0YzUtUzltU1hPRlJUUmJNbWJiN2dSS1FUSFZfNEx2YV85UjExY1lYWjlEYkxpdHdjbEZ6Vnk0WVN1b2d3U2J5dXF4ZUJoREJsWQ?oc=5",
+  "url": "https://www.alaraby.co.uk/economy/%D9%85%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B3%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D8%A8%D8%AB%D9%88%D8%A8-%D8%AC%D8%AF%D9%8A%D8%AF",
   "source": "العربي الجديد",
   "lang": "ar",
   "date": "2026-06-18T07:00:00.000Z",
@@ -9794,13 +10302,31 @@
   "hat": "koridor",
   "no": 160,
   "kod": [
+   "A1",
+   "C2",
    "D1",
+   "D5",
    "D7",
-   "G6"
+   "D8",
+   "G2",
+   "G6",
+   "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNWUpsWEV6NXVPYzAtMUJOMkpfdkRQUXdFRkpPczhubTNHaVZRYXY5SzJWTENraW9aWV9GdDBCTUZFZHdLbU40VkFraTRud1VIN01iRVZJVm1XUmU3a0Zfd2VmS2xlUDdGTW42cFZabjUwQ1Q5dk5POFZrSU9sVmpFLTd1MGgtZnlSYlVyVEtmWHM0eUgtVldMMnRZYmtnSng0RVU3MWdCSEtuU2NiemxBS2hCUjhGc2VlaGhBNURhMEpXZWN3ZERVcDBXa2ZxeTd0cFk5Wk1vaUxaZG5GQWJUd2hremdPdkhscWlwWTVkV0Y5X0xmQ3Q5RWRqaGxESFhhQTA1OGpUMUsyb0haMERDZVVvOElWOVY2Z0tKelEyOUJHNDItVk1JelI1SUNqTk14VDJPZnJjUmduR2RpS181SVZWbXYyX3RmcWN0VHdORlFxbDBETDBJU2dFeWRYbjZzN0o3Wm9CTGFLNVBxN09nVTRXTWJDb1NfSjJFMGJQQS1hUW4tUndoWTFuWkNHdUs2YzEwNS1PVFR6alF6Nk1uNXV3YWQ1ZXdGVlVFT0xWei1JcWxaMUlELVFoZUFhZ3Nrb1RjRkNOQ2drUGZNUEI5Tl9XUkZUSS1US3owY2dR0gHjA0FVX3lxTFBzQVYzOW5LeHc1MFNqbktnSDVLSmFuNXEzWFExMUVkRmp5NDN5WGlUbzFUT0s2bFMtd3lFaV8wWHVJT3VwallNcGhORk5TTVp4LWgyN2pfWGlDU011M29uMVlUOGhtSlltZWRISUFaeFVWcENPVjJHTk05SC1Pb0FmTTViRDJiUHZLUWJfcHdDQ2RDaDhyOWc2NE1RR0kwc3hvUHRwTFhLekdaa3Nkc2FwTUpvMHlRY2F6cmFjblpDeExyTVk1all6a05lLXpRczdpazBuMkdHem03MFJWcE5EeGIwQW5lSE1NdVMxT0haTTNIMTZpbTlIRWdnZlpReXlLNEZJaTRBMExLbXppUUI1QmhfcU1yejZrdVdxclFfRVpQZ0dDYWQ3c3JiOVJqeWw0dUpQZ3ZTZXdpSFRvZjdJWmJwRS1FOFQxMlJMSU91U0VTSmdYaGRfZGpMLUF6YWE0eHZxX09pczNtaGN2NGthUE9UMHlyVXRpN3JUOFNDQTFXNFB3SFRycWpnZmIxYnY5Si1WX3lJd3F0YzUtUzltU1hPRlJUUmJNbWJiN2dSS1FUSFZfNEx2YV85UjExY1lYWjlEYkxpdHdjbEZ6Vnk0WVN1b2d3U2J5dXF4ZUJoREJsWQ?oc=5",
+  "site": "alaraby.co.uk",
+  "q": [
+   "- توقيع مذكرة تفاهم بين السعودية وتركيا لتعزيز التعاون في السكك الحديدية والخدمات اللوجستية يهدف إلى تحديث سكة حديد الحجاز وتطوير ممرات برية لنقل الحجاج والبضائع، مما يعزز الاستقرار التجاري ويخفض تكاليف الشحن."
+  ],
+  "sum": "- توقيع مذكرة تفاهم بين السعودية وتركيا لتعزيز التعاون في السكك الحديدية والخدمات اللوجستية يهدف إلى تحديث سكة حديد الحجاز وتطوير ممرات برية لنقل الحجاج والبضائع، مما يعزز الاستقرار التجاري ويخفض تكاليف الشحن. - الممر السككي المقترح يوفر بديلاً استراتيجياً للمشاريع المنافسة، ويستثمر في التقارب الاقتصادي بين أنقرة والرياض، مع التكامل مع مشاريع كبرى مثل طريق التنمية العراقي. - يواجه المشروع تحديات تقنية وسياسية، مثل تفاوت المقاسات القياسية…",
+  "au": "كريم رمضان ــ مسقط,",
+  "v": "okundu",
+  "sumTr": "- Hicaz Demiryolunun modernizasyonu ve hacıların ve malların taşınması için ticari istikrarı artıran ve nakliye maliyetlerini azaltan kara koridorları geliştirmeyi amaçlayan demiryolları ve lojistik hizmetlerinde işbirliğini geliştirmek amacıyla Suudi Arabistan ile Türkiye arasında bir mutabakat zaptı imzalanması. Önerilen demiryolu koridoru, rakip projelere stratejik bir alternatif sağlıyor ve Ankara ile Riyad arasındaki ekonomik yakınlaşmaya yatırım yaparken, Irak Kalkınma Yolu gibi büyük projelerle de entegre oluyor. Proje, değişen standart boyutlar gibi teknik ve politik zorluklarla karşı karşıya...",
+  "qTr": [
+   "- Hicaz Demiryolunun modernizasyonu ve hacıların ve malların taşınması için ticari istikrarı artıran ve nakliye maliyetlerini azaltan kara koridorları geliştirmeyi amaçlayan demiryolları ve lojistik hizmetlerinde işbirliğini geliştirmek amacıyla Suudi Arabistan ile Türkiye arasında bir mutabakat zaptı imzalanması."
+  ]
  },
  {
   "id": "cf9e6ea82721",
@@ -9840,13 +10366,25 @@
   "neden": "Güncel resmî açıklama",
   "rel": [
    155
+  ],
+  "q": [
+   "أكد وزير النقل والبنية التحتية التركي عبد القادر أورال أوغلو اليوم الأربعاء أن بلاده تبذل جهوداً جادة لإحياء خط سكة حديد الحجاز الحديث.",
+   "ويعد خط سكة حديد الحجاز من أبرز المشاريع التاريخية في المنطقة وأُنشئ بين عامي 1900 و1908 وامتد بطول نحو 1322 كيلومتراً بين دمشق والمدينة المنورة قبل أن يصل لاحقاً مع الإضافات إلى نحو 1900 كيلومتر."
+  ],
+  "sum": "أكد وزير النقل والبنية التحتية التركي عبد القادر أورال أوغلو اليوم الأربعاء أن بلاده تبذل جهوداً جادة لإحياء خط سكة حديد الحجاز الحديث.",
+  "au": "Samer Ajeeb",
+  "v": "okundu",
+  "sumTr": "Türkiye Ulaştırma ve Altyapı Bakanı Abdulkadir Oraloğlu Çarşamba günü ülkesinin modern Hicaz Demiryolunu yeniden canlandırmak için ciddi çaba sarf ettiğini doğruladı.",
+  "qTr": [
+   "Türkiye Ulaştırma ve Altyapı Bakanı Abdulkadir Oraloğlu Çarşamba günü ülkesinin modern Hicaz Demiryolunu yeniden canlandırmak için ciddi çaba sarf ettiğini doğruladı.",
+   "Hicaz Demiryolu bölgenin en önemli tarihi projelerinden biridir. 1900-1908 yılları arasında kurulmuş olup Şam ile Medine arasında yaklaşık 1.322 kilometre kadar uzanıyor, daha sonra ilavelerle yaklaşık 1.900 kilometreye ulaşıyor."
   ]
  },
  {
   "id": "95617e7cb0cb",
   "title": "Hicaz Demiryolu projesi Hürmüz Boğazı'nı bypass edebilecek mi?",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlVlUkRtT3hZWDVnT1RzRzMxQ1lGZGRseWZVUmRiWnBnZG5PdUdFal9KUGlMd1d5aGRfazRGWkF6VFczOWotNVZvTGc0RWxjWnBpLVFweUhnSUM0UkE1MEZLVVRwMnBqMVlLaWJfSlowelZ6VEFRcEJmV0ZWbmIwUHhPbEN6c1R3TFVJNEFkcG9fVndsNnkycE40SE3SAawBQVVfeXFMUDV5cEpYaU5aMFlmSnc3UUprWmVnR0hINWZnZzU2WGhab0FBdU8xUzRKNGNDZkJQbzVIZWNfQ0labzdFX19kdDJSRGtvQWVXMlJLX0NreUUyYzJ0UHpRcE5Ha2cyZ2ItdFAyU1RZbVFnc1ZKZENzUXprNS1ZNmMydXNWZUJWZ1pGMVRxUEVUY3hBS1lWR0JzSVpZS1Zwb2VYbUlSZS1Kdl85VlExMA?oc=5",
+  "url": "https://www.mepanews.com/hicaz-demiryolu-projesi-hurmuz-bogazini-bypass-edebilecek-mi-78202h.htm",
   "source": "Mepa News",
   "lang": "tr",
   "date": "2026-06-17T07:00:00.000Z",
@@ -9858,17 +10396,27 @@
    "haber"
   ],
   "no": 157,
-  "kod": [],
+  "kod": [
+   "E10"
+  ],
   "kat": "Güncel gelişme",
   "stage14": 1,
-  "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "g": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlVlUkRtT3hZWDVnT1RzRzMxQ1lGZGRseWZVUmRiWnBnZG5PdUdFal9KUGlMd1d5aGRfazRGWkF6VFczOWotNVZvTGc0RWxjWnBpLVFweUhnSUM0UkE1MEZLVVRwMnBqMVlLaWJfSlowelZ6VEFRcEJmV0ZWbmIwUHhPbEN6c1R3TFVJNEFkcG9fVndsNnkycE40SE3SAawBQVVfeXFMUDV5cEpYaU5aMFlmSnc3UUprWmVnR0hINWZnZzU2WGhab0FBdU8xUzRKNGNDZkJQbzVIZWNfQ0labzdFX19kdDJSRGtvQWVXMlJLX0NreUUyYzJ0UHpRcE5Ha2cyZ2ItdFAyU1RZbVFnc1ZKZENzUXprNS1ZNmMydXNWZUJWZ1pGMVRxUEVUY3hBS1lWR0JzSVpZS1Zwb2VYbUlSZS1Kdl85VlExMA?oc=5",
+  "site": "mepanews.com",
+  "q": [
+   "Türkiye Suriye'de tarihi Hicaz Demiryolu'nu restore edecek",
+   "Demiryolu ağı, tarihsel açıdan güçlü bir boyut da ekleyerek tarihi Hicaz Demiryolu'nun bazı bölümlerini canlandıracak."
+  ],
+  "sum": "\"Türkiye-Suudi Arabistan Demiryolu projesi bölgenin artık erteleyemeyeceği uzun vadeli enerji güvenliğinde değişen ilişkileri gösteriyor.\"",
+  "v": "okundu"
  },
  {
   "id": "9d30a18c3dae",
   "title": "المشروع التركي - العربي للسكك الحديدية.. هل يشكل بديلا لتجاوز أزمة هرمز؟",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40ZjlkRnZ2Yy1uT1d5Uzlud0h5Qk5PMkxuMGx5WUFYUnZab1lIaV9lcFd2NjF2V3dPZmZtUWVfVl9MRGd2NE10VmhacTg?oc=5",
+  "url": "https://www.turkpress.co/node/110749",
   "source": "ترك برس",
   "lang": "ar",
   "date": "2026-06-17T07:00:00.000Z",
@@ -9881,17 +10429,34 @@
   ],
   "tr": "Türk-Arap demiryolu projesi Hürmüz krizini aşmanın alternatifi mi?",
   "no": 158,
-  "kod": [],
+  "kod": [
+   "D6",
+   "D7",
+   "G8"
+  ],
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40ZjlkRnZ2Yy1uT1d5Uzlud0h5Qk5PMkxuMGx5WUFYUnZab1lIaV9lcFd2NjF2V3dPZmZtUWVfVl9MRGd2NE10VmhacTg?oc=5",
+  "site": "turkpress.co",
+  "q": [
+   "سابقا كانت هناك سكة حديد الحجاز التاريخية، فهل يرتبط هذا المشروع بها؟",
+   "للأسف تضررت سكة حديد الحجاز التاريخية بشكل كبير، وخلال زيارتنا إلى الأردن الأشهر الماضية رأينا الأجزاء السليمة والقاطرات هناك، وهدفنا هو أن نحيي هذه السكة الحديدية بين دمشق وعمّان، ونريد أيضا استخدام هذا المكان سياحيا."
+  ],
+  "sum": "ترك برس يشهد مشروع السكة الحديدية الرابط بين تركيا والخليج مرورا بسوريا والأردن، زخما متزايدا بوصفه أحد أبرز المبادرات الإقليمية الهادفة إلى ربط الخليج بأوروبا عبر ممرات برية بديلة، في وقت تتصاعد فيه التحديات المرتبطة بمضيق هرمز. ويطرح المشروع، الذي يشمل خطوط نقل للسكك الحديدية والطاقة والاتصالات، تساؤلات حول قدرته على تقليل الاعتماد على الممرات البحرية الحساسة وتخفيف حدة",
+  "v": "okundu",
+  "sumTr": "Türk Basını Suriye ve Ürdün üzerinden Türkiye ile Körfez'i birbirine bağlayan demiryolu projesi, Hürmüz Boğazı ile ilgili sorunların arttığı bir dönemde, Körfez'i alternatif kara koridorları aracılığıyla Avrupa'ya bağlamayı amaçlayan en önemli bölgesel girişimlerden biri olması nedeniyle giderek artan bir ivme kazanıyor. Demiryolu, enerji ve telekomünikasyon hatlarını kapsayan proje, hassas deniz yollarına bağımlılığı azaltma ve krizin ciddiyetini hafifletme kabiliyeti hakkında soru işaretleri uyandırıyor...",
+  "qTr": [
+   "Daha önce tarihi Hicaz Demiryolu vardı. Bu proje bununla alakalı mı?",
+   "Maalesef tarihi Hicaz Demiryolu büyük hasar gördü ve geçtiğimiz aylarda Ürdün'e yaptığımız ziyarette oradaki sağlam parçaları ve lokomotifleri gördük. Amacımız Şam-Amman arasındaki bu demiryolunu canlandırmak ve burayı turizme de kazandırmak istiyoruz."
+  ]
  },
  {
   "id": "76971803a3e8",
   "title": "Turkey and Saudi Arabia’s $100 million initiative to revive Hejaz Railway",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWxUTGxjWHQySWtzbWM4aDMxd3dRdlF2QVZjUVBxMjlvcTNXMExjVWhLaXlVSE5FRFBTZ1ktYTluUlRmUHhFQm9fUlBxYXlHTHZvMjFDVG1CelVRLU12VmxEQU80RkgwLW96dVA5eHNaMEItampXeDg2YS1xWVFKOHZ6aU5zNzMxWnRGZkd2MUhuS2RhbHBMQkpXRHdraFFMdWdMckIxNlhVcmxoWUNVckdB?oc=5",
+  "url": "https://www.logisticsmiddleeast.com/news/turkey-and-saudi-arabias-100-million-initiative-to-revive-hejaz-railway",
   "source": "Logistics Middle East",
   "lang": "en",
   "date": "2026-06-17T07:00:00.000Z",
@@ -9915,13 +10480,16 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    107
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWxUTGxjWHQySWtzbWM4aDMxd3dRdlF2QVZjUVBxMjlvcTNXMExjVWhLaXlVSE5FRFBTZ1ktYTluUlRmUHhFQm9fUlBxYXlHTHZvMjFDVG1CelVRLU12VmxEQU80RkgwLW96dVA5eHNaMEItampXeDg2YS1xWVFKOHZ6aU5zNzMxWnRGZkd2MUhuS2RhbHBMQkpXRHdraFFMdWdMckIxNlhVcmxoWUNVckdB?oc=5",
+  "site": "logisticsmiddleeast.com",
+  "v": "gecmiyor"
  },
  {
   "id": "e1d330f66a1d",
   "title": "تركيا: نبذل جهودا لإحياء سكة حديد الحجاز وأعمال مطلوبة في سوريا والأردن | تلفزيون سوريا",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQN3RYOTdfU2liYkZQXzBkWWpycl81alVBSERld2J5V2NxTmliUFYtZGNBVnRvMHdSeXRwMWc1U1RVQ0p0NVF2dEQzYVFkcG51WVJnLWRGV2F1SXo5SkR2ZXZ4LWxXTVFOUnJUc1RBdW96TDhHOUVSbTJDMVlYY2NXU3N1a0I1bDhHZlYzbUt6WHdGX2FObnRLaFU5ZU52NE9TUGVuTDlId2s0Smd1aTFvRW96dXZuejRTVkpkbmhxVXZHWHhjZ2xPTEl2VFNXRnAycC1CZjJ4WTh4OE82UFo0dlZoSHp1emVYallheFRSUkptZHlpRzhhWHdKSUlpT0FQLWZSd29mMlRyYzVGb2lEVVNvMWM0X2dwVERvTDdGVnJWT01KVTI2ZVRPUE1kNEVtU1dBSG1xaVhqQWhNUjdyQURlSWRyRlVuV29YZU5XWEFSZi1OeFpOSC0wWDdxa1h4bHdZZDJJeDR2UFoxbkl0QVRrOUw2d3owOXZNZkxCellJX0Z5V2pRMVFVZ2RNdjdFbzNyM2JHd1hmOHhpS21sOGFsR05PdW5DZHptQ0VONFVPaFdWT1YtWkhIN2M2akRNWXRlVGJEWGctZEhXT21HSzlSTXpjMmlFSXh4dXlqSlVRaTVoU2JLakRLUWk3SXpKTWs5ZFB0V2VMcW1oMGVhT2ZhWXFYcksyM0l4UmFBZzlxOGpmWWlDWUhrSmhLbnfSAaQEQVVfeXFMT0xQNGZLQjM4dkNrc2Z5UzI5QkgwVERSLUpkSUFpOG9zOEhKQ3RtS2laQ1RpY2tXU2lWVzN2UC1XXzVRTU85Y2RkeG8wWTNhN1F2U3RWelFYRXgzQkN4VEtmdEsyVnB3M3ItOXQ4VHc5LUZsY1A1VVFSMkh1ZmlLMGhxZUVfNHNyQnRYOE5OYkpoOW82RUpHMmJFb29DYmJ2NHlwUVd0cF9NQkszTE95aFVuQ3piRS1sWjl0V2c0WVdQdGFCb0o5UW1VSlVzaGhwdktCb0hLOXd2Z1o1MkF5T054SUw4b2hZamV3bTR6Nm9vcWs5bEJoeVAyemNTZFVFRWt3R29XaXFUOF9EVnRQem9hV1ZaOWpNTk41d3ZFdVRSV29PTUF1Vnc5UFlDUGlYX0R3aXA3N0ZyU09yUWQtWWRKdjFfbWxlZnRFX0h5dXFJY2VLaWFhY1doSzlmWk9UTGJqNVhpVTBTaTA5Z0FhNEgyelNLSERSYTljZEw0NFdkMEFHY2huYjVYQnlzM0VzVjd2ZVNNWk0za3FnQUt6YmN4OHFNZEFINGhBZFhGSC1SMWs0XzV0SzUxbTJBMjJ4aDJJVE5ac29RMGxwdDEzUmVRZGJ4Y2ZRSHNVUnZpOFNsSG1yZ1JNaDZHRGlWWUpMMkI4RVN3TUc5VjVvWS1UWkhvOEUta0tCTXFTQ2ZoaW5mWVA3d2Z3dFNSN3hOMy10bFFDdVM?oc=5",
+  "url": "https://www.syria.tv/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%86%D8%A8%D8%B0%D9%84-%D8%AC%D9%87%D9%88%D8%AF%D8%A7-%D9%84%D8%A5%D8%AD%D9%8A%D8%A7%D8%A1-%D8%B3%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D9%88%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86",
   "source": "تلفزيون سوريا",
   "lang": "ar",
   "date": "2026-06-17T07:00:00.000Z",
@@ -9938,6 +10506,8 @@
   "no": 1238,
   "tr": "Türkiye: Hicaz Demiryolu'nun yeniden canlandırılması için çaba harcıyoruz, Suriye ve Ürdün'de de çalışma yapılması gerekiyor Suriye TV",
   "kod": [
+   "D2",
+   "G4",
    "G5"
   ],
   "kat": "Güncel gelişme",
@@ -9947,13 +10517,25 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    179
+  ],
+  "g": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQN3RYOTdfU2liYkZQXzBkWWpycl81alVBSERld2J5V2NxTmliUFYtZGNBVnRvMHdSeXRwMWc1U1RVQ0p0NVF2dEQzYVFkcG51WVJnLWRGV2F1SXo5SkR2ZXZ4LWxXTVFOUnJUc1RBdW96TDhHOUVSbTJDMVlYY2NXU3N1a0I1bDhHZlYzbUt6WHdGX2FObnRLaFU5ZU52NE9TUGVuTDlId2s0Smd1aTFvRW96dXZuejRTVkpkbmhxVXZHWHhjZ2xPTEl2VFNXRnAycC1CZjJ4WTh4OE82UFo0dlZoSHp1emVYallheFRSUkptZHlpRzhhWHdKSUlpT0FQLWZSd29mMlRyYzVGb2lEVVNvMWM0X2dwVERvTDdGVnJWT01KVTI2ZVRPUE1kNEVtU1dBSG1xaVhqQWhNUjdyQURlSWRyRlVuV29YZU5XWEFSZi1OeFpOSC0wWDdxa1h4bHdZZDJJeDR2UFoxbkl0QVRrOUw2d3owOXZNZkxCellJX0Z5V2pRMVFVZ2RNdjdFbzNyM2JHd1hmOHhpS21sOGFsR05PdW5DZHptQ0VONFVPaFdWT1YtWkhIN2M2akRNWXRlVGJEWGctZEhXT21HSzlSTXpjMmlFSXh4dXlqSlVRaTVoU2JLakRLUWk3SXpKTWs5ZFB0V2VMcW1oMGVhT2ZhWXFYcksyM0l4UmFBZzlxOGpmWWlDWUhrSmhLbnfSAaQEQVVfeXFMT0xQNGZLQjM4dkNrc2Z5UzI5QkgwVERSLUpkSUFpOG9zOEhKQ3RtS2laQ1RpY2tXU2lWVzN2UC1XXzVRTU85Y2RkeG8wWTNhN1F2U3RWelFYRXgzQkN4VEtmdEsyVnB3M3ItOXQ4VHc5LUZsY1A1VVFSMkh1ZmlLMGhxZUVfNHNyQnRYOE5OYkpoOW82RUpHMmJFb29DYmJ2NHlwUVd0cF9NQkszTE95aFVuQ3piRS1sWjl0V2c0WVdQdGFCb0o5UW1VSlVzaGhwdktCb0hLOXd2Z1o1MkF5T054SUw4b2hZamV3bTR6Nm9vcWs5bEJoeVAyemNTZFVFRWt3R29XaXFUOF9EVnRQem9hV1ZaOWpNTk41d3ZFdVRSV29PTUF1Vnc5UFlDUGlYX0R3aXA3N0ZyU09yUWQtWWRKdjFfbWxlZnRFX0h5dXFJY2VLaWFhY1doSzlmWk9UTGJqNVhpVTBTaTA5Z0FhNEgyelNLSERSYTljZEw0NFdkMEFHY2huYjVYQnlzM0VzVjd2ZVNNWk0za3FnQUt6YmN4OHFNZEFINGhBZFhGSC1SMWs0XzV0SzUxbTJBMjJ4aDJJVE5ac29RMGxwdDEzUmVRZGJ4Y2ZRSHNVUnZpOFNsSG1yZ1JNaDZHRGlWWUpMMkI4RVN3TUc5VjVvWS1UWkhvOEUta0tCTXFTQ2ZoaW5mWVA3d2Z3dFNSN3hOMy10bFFDdVM?oc=5",
+  "q": [
+   "أعلن وزير النقل والبنية التحتية التركي عبد القادر أورال أوغلو أن بلاده تبذل جهوداً لإحياء مشروع سكة حديد الحجاز بصيغة حديثة، مشيراً إلى وجود أعمال يتعين تنفيذها في كل من سوريا والأردن لاستكمال هذا المسار.",
+   "وقال الوزير التركي إنه أجرى زيارة إلى المملكة العربية السعودية الأسبوع الماضي، موضحاً أن بلاده تعمل على إحياء خط سكة حديد الحجاز الحديث."
+  ],
+  "sum": "أعلن وزير النقل والبنية التحتية التركي عبد القادر أورال أوغلو أن بلاده تبذل جهوداً لإحياء مشروع سكة حديد الحجاز بصيغة حديثة، مشيراً إلى وجود أعمال يتعين تنفيذها",
+  "v": "okundu",
+  "sumTr": "Ulaştırma ve Altyapı Bakanı Abdulkadir Oraloğlu, ülkesinin Hicaz Demiryolu projesinin modern bir şekilde yeniden canlandırılması için çaba sarf ettiğini açıklayarak, hayata geçirilmesi gereken çalışmalar olduğunu belirtti.",
+  "qTr": [
+   "Ulaştırma ve Altyapı Bakanı Abdülkadir Oraloğlu, ülkesinin Hicaz Demiryolu projesini modern bir şekilde hayata geçirmek için çaba harcadığını açıklayarak, bu güzergahın tamamlanması için hem Suriye'de hem de Ürdün'de yapılacak çalışmaların bulunduğunu kaydetti.",
+   "Türk bakan, geçen hafta Suudi Arabistan Krallığı'nı ziyaret ettiğini belirterek, ülkesinin modern Hicaz Demiryolu'nu yeniden canlandırmak için çalıştığını anlattı."
   ]
  },
  {
   "id": "27d105f37a43",
   "title": "New Hejaz Railway could offer alternative to Hormuz",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tOUdrY09IX25PLVpZemJnZVhrMUlpRGVyODZnV2lVU2NFaFo1SVBMNi1rNTBqYVQ3bm5ac3BjeDZ3QWxOdnZfeG9LVjY2QkNqYkQyVVhGVGM?oc=5",
+  "url": "https://www.trtworld.com/article/5be5b579a95b",
   "source": "TRT World",
   "lang": "en",
   "date": "2026-06-16T13:08:14.000Z",
@@ -9965,6 +10547,8 @@
   "tr": "Yeni Hicaz Demiryolu Hürmüz'e alternatif sunabilir",
   "no": 156,
   "kod": [
+   "D2",
+   "G2",
    "G4"
   ],
   "kat": "Güncel gelişme",
@@ -9974,13 +10558,26 @@
   "rel": [
    152,
    104
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tOUdrY09IX25PLVpZemJnZVhrMUlpRGVyODZnV2lVU2NFaFo1SVBMNi1rNTBqYVQ3bm5ac3BjeDZ3QWxOdnZfeG9LVjY2QkNqYkQyVVhGVGM?oc=5",
+  "site": "trtworld.com",
+  "q": [
+   "New Hejaz Railway could offer alternative to Hormuz",
+   "Türkiye and Saudi Arabia signed a new transport and railway co-operation agreement on June 9, advancing plans to modernise the historic Hejaz Railway and potentially extend it to Oman."
+  ],
+  "sum": "Türkiye and Saudi Arabia signed a new transport and railway co-operation agreement on June 9, advancing plans to modernise the historic Hejaz Railway and potentially extend it to Oman.",
+  "v": "okundu",
+  "sumTr": "Türkiye ve Suudi Arabistan, 9 Haziran'da yeni bir ulaştırma ve demiryolu işbirliği anlaşması imzalayarak, tarihi Hicaz Demiryolu'nun modernize edilmesi ve potansiyel olarak Umman'a kadar genişletilmesi planlarını ilerletti.",
+  "qTr": [
+   "Yeni Hicaz Demiryolu Hürmüz'e alternatif sunabilir",
+   "Türkiye ve Suudi Arabistan, 9 Haziran'da yeni bir ulaştırma ve demiryolu işbirliği anlaşması imzalayarak, tarihi Hicaz Demiryolu'nun modernize edilmesi ve potansiyel olarak Umman'a kadar genişletilmesi planlarını ilerletti."
   ]
  },
  {
   "id": "391fac1636fe",
   "title": "Hicaz demiryolu hattı ne zaman açılacak? Yeni Hicaz demiryolu güzergahı neresi? Fizibilite yıl sonunda bitiyor",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmdhZWNHU19mOE5OcllqVGhVMTdOR3l2Q1o0MXBVdkxyWWVUUExoMkZEYU5La0stU2trZjFlanhWUlN4am5Wdk5RV0FOUzl4TmhzbTNCWGxfd1RjUHk0emR4OXZ4MHJYOFFTYlRNUEhTY1ZUckJ4OEZBNWs1YnFsT1hHZ29jYzZ0andBMWNYRGhDXzRNcE5SMzVmUkYzYk1kT2Y1UUhiLWFoMDE1bFpTNWJvX0x3dHM?oc=5",
+  "url": "https://www.karar.com/guncel-haberler/hicaz-demiryolu-hatti-ne-zaman-acilacak-yeni-hicaz-demiryolu-guzergahi-2054280",
   "source": "KARAR",
   "lang": "tr",
   "date": "2026-06-16T07:00:00.000Z",
@@ -9994,18 +10591,31 @@
   "hat": "koridor",
   "no": 154,
   "kod": [
+   "C2",
+   "D1",
+   "D2",
+   "D7",
+   "D8",
    "G4"
   ],
   "kat": "Fizibilite çalışması",
   "stage14": 5,
   "yildiz": 3,
-  "neden": "Projede somut aşama bildiren haber"
+  "neden": "Projede somut aşama bildiren haber",
+  "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmdhZWNHU19mOE5OcllqVGhVMTdOR3l2Q1o0MXBVdkxyWWVUUExoMkZEYU5La0stU2trZjFlanhWUlN4am5Wdk5RV0FOUzl4TmhzbTNCWGxfd1RjUHk0emR4OXZ4MHJYOFFTYlRNUEhTY1ZUckJ4OEZBNWs1YnFsT1hHZ29jYzZ0andBMWNYRGhDXzRNcE5SMzVmUkYzYk1kT2Y1UUhiLWFoMDE1bFpTNWJvX0x3dHM?oc=5",
+  "site": "karar.com",
+  "q": [
+   "Uluslararası taşımacılık ve ticaret ağlarında köklü değişim başlatması beklenen Hicaz demiryolu hattının altyapı yatırımı için takvim netleşti.",
+   "Türkiye ile Suriye, Ürdün ve Suudi Arabistan topraklarını kesintisiz raylarla birbirine entegre edecek 'Modern Hicaz Demiryolu' hattına dönük fizibilite adımları, 2026 yılı bitmeden bütünüyle tamamlanacak."
+  ],
+  "sum": "Hicaz Demiryolu projesi bünyesindeki tren hattı çalışmaları hızlandı. Ulaştırma ve Altyapı Bakanlığı kararıyla Bakan Abdulkadir Uraloğlu ve Suudi Bakan Salih el-Casir yönetimindeki ortak fizibilite 2026 yılı sonunda tamamlanıyor. Böylece Türkiye Suudi Arabistan demiryolu bağı güçlenecek ve bölgede devasa bir uluslararası lojistik koridoru kurulacaktır.",
+  "v": "okundu"
  },
  {
   "id": "c4c05fbad2b5",
   "title": "Momentum building for Hedjaz railway revival",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX21DZVJXWWtDM3d3bnpNRUhPNDQxRERmUjc4LUxvMEVrMFRpejduWlBhejZ6SHFmN24yWEI0V0dxb1RKUUtWMWpCM0hVa2FtU0ozcmYwZVQwOVNjelZuSHpOZURZOF9wSDN3VDNDMklGbWNtMkxsWGhlLXhueFgtRENQV09KX2JraWRxNlhQZXBXQktRbmxGTg?oc=5",
+  "url": "https://www.railjournal.com/regions/middle-east/momentum-building-for-hedjaz-railway-revival/",
   "source": "International Railway Journal",
   "lang": "en",
   "date": "2026-06-16T07:00:00.000Z",
@@ -10022,13 +10632,16 @@
   "kat": "Güncel gelişme",
   "hat": "isletme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX21DZVJXWWtDM3d3bnpNRUhPNDQxRERmUjc4LUxvMEVrMFRpejduWlBhejZ6SHFmN24yWEI0V0dxb1RKUUtWMWpCM0hVa2FtU0ozcmYwZVQwOVNjelZuSHpOZURZOF9wSDN3VDNDMklGbWNtMkxsWGhlLXhueFgtRENQV09KX2JraWRxNlhQZXBXQktRbmxGTg?oc=5",
+  "site": "railjournal.com",
+  "tries": 1
  },
  {
   "id": "b2309795676a",
   "title": "سكة حديد الحجاز الحديثة 2",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNW5rVlBucFJhOEFKbHZnUWZBRXBXVU9yaVk0R0hZa2dZUktrbmc0aXpvS3JydDFOcTQzSUNSSkFaQlYtM2QyTnlhVUJOS196U3VfaFJ5dzJheC1xdVVkQ1FyaXg3YjZPcVdVTkhjYkkxQXQ0SmtXczVyRTl5TmZsWm8yS0pZbGo0azliSnN3REdhbWZBbkhyV2h6N1M?oc=5",
+  "url": "https://www.aa.com.tr/ar/info/%D8%A5%D9%86%D9%81%D9%88%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83/52425",
   "source": "Anadolu Ajansı",
   "lang": "ar",
   "date": "2026-06-16T07:00:00.000Z",
@@ -10052,13 +10665,15 @@
   "rel": [
    1201,
    152
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNW5rVlBucFJhOEFKbHZnUWZBRXBXVU9yaVk0R0hZa2dZUktrbmc0aXpvS3JydDFOcTQzSUNSSkFaQlYtM2QyTnlhVUJOS196U3VfaFJ5dzJheC1xdVVkQ1FyaXg3YjZPcVdVTkhjYkkxQXQ0SmtXczVyRTl5TmZsWm8yS0pZbGo0azliSnN3REdhbWZBbkhyV2h6N1M?oc=5",
+  "v": "gecmiyor"
  },
  {
   "id": "e1fe5163a268",
   "title": "حول إحياء \"خط سكة حديد الحجاز التاريخي\"!",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOMnJXMDFmaERzUm9HZG1BcXZNM1NVZWNaUlBmVEozeWNmOEJLbHJLeHp4RHQ3WTFvSmlwSHhXYXh4M1hPelphVnJFUnhzMGlJZExzQ3NhU0V2N1k0bWtPNVp0ekFfUl81ZXc3SHJkSFNqR0lRS1N6ZEhqRUZuSDc4MkQwaWZXVzdkc1p0YWtGSDh4UGFfaUVxQS1CZUVYRjFsUU5mV21vMEk4Z2dZdnp2bW9TbXJXd2NzUGlqS3JoTEc4RDE0U19RbGpjdnRyVDZnZy1YYWFMZE01cW5FN05xcmFfQzlrUjZNT1ctNlVRVklmdDJBZ3ZSNlMxMHR6RDFEeUk2RWFfYWFaRUluaEZvTWh5N1dZUDZhejBOZ0ZGUXQ3M1Fhc3V4R3hIWnJ3aEdzeXZyTkE2MkJHMkJuX0NlZjg1MTQwQQ?oc=5",
+  "url": "https://journalistesfaxien.tn/%D8%AD%D9%88%D9%84-%D8%A5%D8%AD%D9%8A%D8%A7%D8%A1-%D8%AE%D8%B7-%D8%B3%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A/",
   "source": "موقع الصحفيين التونسيين بصفاقس",
   "lang": "ar",
   "date": "2026-06-16T07:00:00.000Z",
@@ -10072,20 +10687,33 @@
   "no": 1235,
   "tr": "“Tarihi Hicaz Demiryolu”nun yeniden canlandırılmasına dair!",
   "kod": [
-   "G5"
+   "C2",
+   "G2",
+   "G5",
+   "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    1223
+  ],
+  "g": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOMnJXMDFmaERzUm9HZG1BcXZNM1NVZWNaUlBmVEozeWNmOEJLbHJLeHp4RHQ3WTFvSmlwSHhXYXh4M1hPelphVnJFUnhzMGlJZExzQ3NhU0V2N1k0bWtPNVp0ekFfUl81ZXc3SHJkSFNqR0lRS1N6ZEhqRUZuSDc4MkQwaWZXVzdkc1p0YWtGSDh4UGFfaUVxQS1CZUVYRjFsUU5mV21vMEk4Z2dZdnp2bW9TbXJXd2NzUGlqS3JoTEc4RDE0U19RbGpjdnRyVDZnZy1YYWFMZE01cW5FN05xcmFfQzlrUjZNT1ctNlVRVklmdDJBZ3ZSNlMxMHR6RDFEeUk2RWFfYWFaRUluaEZvTWh5N1dZUDZhejBOZ0ZGUXQ3M1Fhc3V4R3hIWnJ3aEdzeXZyTkE2MkJHMkJuX0NlZjg1MTQwQQ?oc=5",
+  "q": [
+   "في تقرير تحليلي صادم يعكس حجم التحولات الإستراتيجية في المنطقة، أقرت وسائل إعلام إسرائيلية بنجاح تاريخي أحرزته تركيا، عبر إبرام اتفاقية ضخمة مع المملكة العربية السعودية لإعادة إحياء “خط سكة حديد الحجاز التاريخي” لنقل البضائع، وهو المشروع الذي تجاوز إسرائيل بالكامل."
+  ],
+  "sum": "في تقرير تحليلي صادم يعكس حجم التحولات الإستراتيجية في المنطقة، أقرت وسائل إعلام إسرائيلية بنجاح تاريخي أحرزته تركيا، عبر إبرام اتفاقية ضخمة مع المملكة العربية السعودية لإعادة إحياء “خط سكة حديد الحجاز التاريخي” لنقل البضائع، وهو المشروع الذي تجاوز إسرائيل بالكامل. أبرز ما كشفته صحيفة “يديعوت أحرونوت” الاسرائيلية حول الموضوع : ان توقيع اتفاقيات تعاون لوجستي وبناء سكك حديدية بين أنقرة والرياض، يُؤكد أن السعودية غيرت تفضيلاتها بالكامل واستدارت نحو…",
+  "v": "okundu",
+  "sumTr": "İsrail medyası, bölgedeki stratejik dönüşümlerin boyutunu yansıtan şok edici bir analitik raporda, Türkiye'nin, Suudi Arabistan Krallığı ile, İsrail'i tamamen bypass eden, malların taşınmasına yönelik \"tarihi Hicaz Demiryolu\"nun yeniden canlandırılması için büyük bir anlaşma imzalayarak elde ettiği tarihi başarıyı kabul etti. İsrail gazetesi Yedioth Ahronoth'un konuyla ilgili ortaya çıkardığı en dikkat çekici şey: Ankara ile Riyad arasında lojistik işbirliği anlaşmalarının imzalanması ve demiryollarının inşa edilmesi, Suudi Arabistan'ın tamamen tercihlerini değiştirip...",
+  "qTr": [
+   "İsrail medyası, bölgedeki stratejik dönüşümlerin boyutunu yansıtan şok edici bir analitik raporda, Türkiye'nin, Suudi Arabistan Krallığı ile, İsrail'i tamamen bypass eden, malların taşınmasına yönelik \"tarihi Hicaz Demiryolu\"nun yeniden canlandırılması için büyük bir anlaşma imzalayarak elde ettiği tarihi başarıyı kabul etti."
   ]
  },
  {
   "id": "2745227e0a85",
   "title": "Could 100-year old Saudi-Turkish Hejaz Railway bypass Hormuz?",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVXYyRkY1eUhiemJmSU5hbkdWSEhFeFMyOGtxX19faXM4NnRTZlpRR29PTjRzRExpeXpCdXFvekl4X25HYVc3NlZLODhTWVFZVVVFamF4YnNKc2M2MjJuUDEyckhBV3lwSDNNUlVkZUR0Vl85c3p4MjViWUdjSTNEdFZadGw5VGhDc3pmRm4yMG9XbnRiRXdMUNIBngFBVV95cUxNTVAzX3Z3UlZFUlM0bzNscDlyNU1CVEU2OTk3ZDhiQk1nX1I1RllfMWlYWEJaVXpBdFRJZE43MFpPY1VPUEdHVnkxY1dud052S0M1TkQ5ZHhFUDl3R01RZW5UU3BpWFZJTkVaaGxDVFFEOW55Z0N0UE1nVms3ZlFoRHVVUUVMSFFLajI2QXNtV2ZxTGtQaW1tNjBkeDNJQQ?oc=5",
+  "url": "https://www.newarab.com/analysis/could-100-year-old-saudi-turkish-hejaz-railway-bypass-hormuz",
   "source": "The New Arab",
   "lang": "en",
   "date": "2026-06-16T07:00:00.000Z",
@@ -10100,16 +10728,34 @@
   ],
   "no": 1236,
   "tr": "100 yıllık Suudi-Türk Hicaz Demiryolu Hürmüz'ü bypass edebilir mi?",
-  "kod": [],
+  "kod": [
+   "D7",
+   "G4",
+   "G5",
+   "G6"
+  ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVXYyRkY1eUhiemJmSU5hbkdWSEhFeFMyOGtxX19faXM4NnRTZlpRR29PTjRzRExpeXpCdXFvekl4X25HYVc3NlZLODhTWVFZVVVFamF4YnNKc2M2MjJuUDEyckhBV3lwSDNNUlVkZUR0Vl85c3p4MjViWUdjSTNEdFZadGw5VGhDc3pmRm4yMG9XbnRiRXdMUNIBngFBVV95cUxNTVAzX3Z3UlZFUlM0bzNscDlyNU1CVEU2OTk3ZDhiQk1nX1I1RllfMWlYWEJaVXpBdFRJZE43MFpPY1VPUEdHVnkxY1dud052S0M1TkQ5ZHhFUDl3R01RZW5UU3BpWFZJTkVaaGxDVFFEOW55Z0N0UE1nVms3ZlFoRHVVUUVMSFFLajI2QXNtV2ZxTGtQaW1tNjBkeDNJQQ?oc=5",
+  "q": [
+   "“So the expectations should be shaped to see the new Hijaz railway not as an alternative to existing routes, but as a complementary route that will create new economic opportunities.”",
+   "Adding a powerful historic dimension, the railway network would revive sections of the historic Hejaz Railway."
+  ],
+  "sum": "The rail corridor from Oman to Istanbul will revive sections of the Hejaz Railway, but can it help replace vulnerable waterways like the Strait of Hormuz?",
+  "au": "Sabena Siddiqui",
+  "v": "okundu",
+  "sumTr": "Umman'dan İstanbul'a uzanan demiryolu koridoru, Hicaz Demiryolu'nun bazı bölümlerini canlandıracak, ancak Hürmüz Boğazı gibi hassas su yollarının değiştirilmesine yardımcı olabilir mi?",
+  "qTr": [
+   "\"Dolayısıyla beklentiler, yeni Hicaz demiryolunu mevcut güzergahlara alternatif olarak değil, yeni ekonomik fırsatlar yaratacak tamamlayıcı bir güzergah olarak görmek üzere şekillenmelidir.\"",
+   "Güçlü bir tarihi boyut katan demiryolu ağı, tarihi Hicaz Demiryolunun bazı bölümlerini canlandıracak."
+  ]
  },
  {
   "id": "6ce99a36df00",
   "title": "Sakarya’dan Trenle Mekke ve Medine’ye Gitmek Mümkün Olacak",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3QzWkNXMUFCWlM2Zi1JYW1YcS1MdnpfRGNuT0hpcFR5UTA0MHN2VWVXVkdwX1d4Q29Bd0hMbllVblhVcU5tZ2ExSG5Uc0FyemZqbWw4bG1WOXQ4Um1ZU3FwcF9adW9ZVm1yalpQLVhOYWc3VklNaFh0aDVmVGM1cVRQUFhaRExFNjNqV1JTd051OEhXd1JOb0dFM1c5NjcybmNTYWxSOFLSAa4BQVVfeXFMTlpnVDZCWmozbFM2WGQ2c2tGanFzN2N5MWYzaThtOE1RUU1RVlBYTXBXVUhoYzBYWjRvdWQzbUdES3VMZlhSYWcxekJqUlZxdnBDQ3BkLTRqcm4tLXVFbzVSZW1rTS1TOWotTmc2amkwR2pwejI3YldYRHZ3OFBiQWNKZGp6YWpURVF0eTFWQW5SOUhlSlR0NkxuQm8xc08ycDRibGd5TXJoSWFuWjlB?oc=5",
+  "url": "https://www.aksamhaberleri.com.tr/haber/28174791/sakaryadan-trenle-mekke-ve-medineye-gitmek-mumkun-olacak",
   "source": "Akşam Haberleri",
   "lang": "tr",
   "date": "2026-06-16T07:00:00.000Z",
@@ -10125,13 +10771,15 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,
-  "neden": "Tema kodu bulunamadı, arşiv için saklandı"
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı",
+  "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3QzWkNXMUFCWlM2Zi1JYW1YcS1MdnpfRGNuT0hpcFR5UTA0MHN2VWVXVkdwX1d4Q29Bd0hMbllVblhVcU5tZ2ExSG5Uc0FyemZqbWw4bG1WOXQ4Um1ZU3FwcF9adW9ZVm1yalpQLVhOYWc3VklNaFh0aDVmVGM1cVRQUFhaRExFNjNqV1JTd051OEhXd1JOb0dFM1c5NjcybmNTYWxSOFLSAa4BQVVfeXFMTlpnVDZCWmozbFM2WGQ2c2tGanFzN2N5MWYzaThtOE1RUU1RVlBYTXBXVUhoYzBYWjRvdWQzbUdES3VMZlhSYWcxekJqUlZxdnBDQ3BkLTRqcm4tLXVFbzVSZW1rTS1TOWotTmc2amkwR2pwejI3YldYRHZ3OFBiQWNKZGp6YWpURVF0eTFWQW5SOUhlSlR0NkxuQm8xc08ycDRibGd5TXJoSWFuWjlB?oc=5",
+  "tries": 1
  },
  {
   "id": "b18a246522f4",
   "title": "Türkiye’nin Riyad Büyükelçisi Emrullah İşler Hicaz Demiryolunu Anlattı: Bölgedeki Ticari ve Lojistik Hatları Yeniden Çizen Bir Proje",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORnkzU1A2aTFOMUZJVDRGd0RkaWk0blhjczdPNzJkSTEzS1Rnb2NtU0JVcXF2Q1NyS0RuRkFJSTY5QlMzNkJlVV8xeDN2LUNGbEhZZjRrTEZkQ0dVM3Nmc2RXRU9ZTzJTOVkxVXRqR3lPdGdvUWZIM204QVl2M21sMFpONVNYSGtFeDVSSUM4YnF2eWNDMWRvM3FtU1VvbkVrNzdKZU9DWG9CRnptMXI5dnFqdGJnZ2hwQW94MTNVWUJEbnZCRzJCbDB5SW5iem94SVVWWjRwNnQ3ZjFCTFlKRjRwTW5NMmpGekJMUmRMMGhWQmJfT3ppbWY0RlBRdjBHWFRR?oc=5",
+  "url": "https://www.sde.org.tr/haber/turkiye-nin-riyad-buyukelcisi-emrullah-isler-hicaz-demiryolunu-anlatti-bolgedeki-ticari-ve-lojistik-hatlari-yeniden-cizen-bir-proje-haberi-65348",
   "source": "Stratejik Düşünce Enstitüsü",
   "lang": "tr",
   "date": "2026-06-15T20:26:28.000Z",
@@ -10146,18 +10794,25 @@
   ],
   "no": 1233,
   "kod": [
-   "C2"
+   "C2",
+   "D1",
+   "D7",
+   "G8",
+   "H7"
   ],
   "kat": "Diplomatik gelişme",
   "stage14": 3,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORnkzU1A2aTFOMUZJVDRGd0RkaWk0blhjczdPNzJkSTEzS1Rnb2NtU0JVcXF2Q1NyS0RuRkFJSTY5QlMzNkJlVV8xeDN2LUNGbEhZZjRrTEZkQ0dVM3Nmc2RXRU9ZTzJTOVkxVXRqR3lPdGdvUWZIM204QVl2M21sMFpONVNYSGtFeDVSSUM4YnF2eWNDMWRvM3FtU1VvbkVrNzdKZU9DWG9CRnptMXI5dnFqdGJnZ2hwQW94MTNVWUJEbnZCRzJCbDB5SW5iem94SVVWWjRwNnQ3ZjFCTFlKRjRwTW5NMmpGekJMUmRMMGhWQmJfT3ppbWY0RlBRdjBHWFRR?oc=5",
+  "sum": "Türkiye’nin Suudi Arabistan Büyükelçisi Emrullah İşler, Suudi gazetesi Okaz’a verdiği röportajda Türkiye-Suudi Arabistan demiryolu ve lojistik koridoru projesinin 3 ila 5 yıl içinde tamamlanabileceğini belirterek, projenin Körfez’den Avrupa’ya uzanan yeni ve güvenli bir ticaret hattı oluşturacağını söyledi.",
+  "v": "gecmiyor"
  },
  {
   "id": "bebb09543f08",
   "title": "Hicaz Demiryolu yeniden hayat bulacak: Türkiye ve Suudi Arabistan trenle birbirine bağlanacak",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2dRbWZIREd6Ukg1RDk5dlpsZ2pTUUlEU2NZU0RGRk1YdW9JbVhwdXlDcjgwTDVnTkJDMmxtM1MyRE1PbmEzMEc4cFJkbExfc1N6T1c1bkNZYzV2alR0dF92anUtR25uX2oxeDBCallwR3FuYUZ4SEd5cFpobERZbE9fQUNpRmtoWFB0VE9ycWxKU1JFeDdVeGk0ay1OQmtLZTFYMEpEYzdlWE9qU1FpcUI4ejFfcHh5QjNRb0tOR3lCVG81YVQ1ZFc4c0xQN1BFTDlhYXc2aDFUWnF2WlE?oc=5",
+  "url": "https://www.tourismtoday.net/turizm-haberleri/guncel/hicaz-demiryolu-yeniden-hayat-bulacak-turkiye-ve-suudi-arabistan-trenle-birbirine-baglanacak",
   "source": "Tourism Today",
   "lang": "tr",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10171,6 +10826,9 @@
   ],
   "no": 149,
   "kod": [
+   "D1",
+   "D2",
+   "G2",
    "G5"
   ],
   "kat": "Güncel gelişme",
@@ -10179,13 +10837,21 @@
   "neden": "Dolaylı ilişkili haber",
   "rel": [
    87
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2dRbWZIREd6Ukg1RDk5dlpsZ2pTUUlEU2NZU0RGRk1YdW9JbVhwdXlDcjgwTDVnTkJDMmxtM1MyRE1PbmEzMEc4cFJkbExfc1N6T1c1bkNZYzV2alR0dF92anUtR25uX2oxeDBCallwR3FuYUZ4SEd5cFpobERZbE9fQUNpRmtoWFB0VE9ycWxKU1JFeDdVeGk0ay1OQmtLZTFYMEpEYzdlWE9qU1FpcUI4ejFfcHh5QjNRb0tOR3lCVG81YVQ1ZFc4c0xQN1BFTDlhYXc2aDFUWnF2WlE?oc=5",
+  "site": "tourismtoday.net",
+  "q": [
+   "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Hicaz Demiryolu'na ilişkin, \"Suudi Arabistan'la iş birliği yaparak sadece ticaretimizi değil, tarihi ve kültürel bağlarımızı da geliştireceğiz\" dedi.",
+   "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Suudi Arabistan ile Hicaz Demiryolu'nun yeniden yapılmasına yönelik imzalanan mutabakat zaptına ilişkin detayları yabancı bir televizyon kanalına anlattı."
+  ],
+  "sum": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Hicaz Demiryolu'na ilişkin, \"Suudi Arabistan'la iş birliği yaparak sadece ticaretimizi değil, tarihi ve…",
+  "v": "okundu"
  },
  {
   "id": "9dbb7c13447c",
   "title": "Turkey’s Hejaz Railway Revival Is a Bid To Undermine Israel’s Regional Role",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNWFURG5XeF9LbzQ0dnZBYlBxT29JZE1IZHRlSUt3WThnRm9xZnRlemttTklXdUZxZGwtQnBZOEo4S1FjNWlOcWcybnBzWkJIblFjUFc3X1k1b3lqUzZKY3lJd0hpbDVYaE5vbE1oSHdmY3FLRTQzVzg4SlJjaXZBOE1LZ3VHVTBkYVVLYjM3cTQwS1lodHJHUHlfNVRwNzRyelBHclNB?oc=5",
+  "url": "https://www.fdd.org/analysis/turkeys-hejaz-railway-revival-is-a-bid-to-undermine-israels-regional-role/",
   "source": "The Foundation for Defense of Democracies",
   "lang": "en",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10206,13 +10872,16 @@
   "stage14": 1,
   "hat": "isletme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNWFURG5XeF9LbzQ0dnZBYlBxT29JZE1IZHRlSUt3WThnRm9xZnRlemttTklXdUZxZGwtQnBZOEo4S1FjNWlOcWcybnBzWkJIblFjUFc3X1k1b3lqUzZKY3lJd0hpbDVYaE5vbE1oSHdmY3FLRTQzVzg4SlJjaXZBOE1LZ3VHVTBkYVVLYjM3cTQwS1lodHJHUHlfNVRwNzRyelBHclNB?oc=5",
+  "site": "fdd.org",
+  "tries": 1
  },
  {
   "id": "150ca032e768",
   "title": "Türkiye-Saudi Arabia axis: Hejaz Railway rewiring Eurasian connectivity | Daily Sabah",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZF9md2h4VVpxX3UyUXRGejZta1NRQnF6OEpHajZJRE15ajNYYUVNN001V2c1VUZidFYwTW5VYU5ja0x1MVRWeGs4czdCY0M1bnVxbE1fdFd6M0kwUWhfVFp2MGc5ei13UWdHVkNVblpiUVRMWFBPU19NNzNpbkk3QkpCN3JlX2JDSTFaQWF4cjk0cU1hUHFSS3h4VDUxTG9rVE1hcUpkcDQyY1hpYnFRNdIBtgFBVV95cUxNeWxBQ1E3TEZ1U0szMlJvZVNDa3l1RUljbWY5eUxQdzA3bk9yWDlfMlJwR1lMdUlNbmpRSWRrUlBXRmRROW93NGJ5WnJjb0EtbEFRYTFuaGpSelNOWjhlSWRFZ1ZhWm14SlVQOTdzYTlZV0JMLXFoMFRZdGpESzNobkcxWmg5WXZyTGpjYnBGMVBDZ3UxaXVRNmFIX3czTm5hTkJfT3BlbmZHVk4wWVF1LU9Gak81UQ?oc=5",
+  "url": "https://www.dailysabah.com/opinion/op-ed/turkiye-saudi-arabia-axis-hejaz-railway-rewiring-eurasian-connectivity",
   "source": "Daily Sabah",
   "lang": "en",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10229,13 +10898,16 @@
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZF9md2h4VVpxX3UyUXRGejZta1NRQnF6OEpHajZJRE15ajNYYUVNN001V2c1VUZidFYwTW5VYU5ja0x1MVRWeGs4czdCY0M1bnVxbE1fdFd6M0kwUWhfVFp2MGc5ei13UWdHVkNVblpiUVRMWFBPU19NNzNpbkk3QkpCN3JlX2JDSTFaQWF4cjk0cU1hUHFSS3h4VDUxTG9rVE1hcUpkcDQyY1hpYnFRNdIBtgFBVV95cUxNeWxBQ1E3TEZ1U0szMlJvZVNDa3l1RUljbWY5eUxQdzA3bk9yWDlfMlJwR1lMdUlNbmpRSWRrUlBXRmRROW93NGJ5WnJjb0EtbEFRYTFuaGpSelNOWjhlSWRFZ1ZhWm14SlVQOTdzYTlZV0JMLXFoMFRZdGpESzNobkcxWmg5WXZyTGpjYnBGMVBDZ3UxaXVRNmFIX3czTm5hTkJfT3BlbmZHVk4wWVF1LU9Gak81UQ?oc=5",
+  "site": "dailysabah.com",
+  "tries": 1
  },
  {
   "id": "96b9ca1fe489",
   "title": "New modern Hejaz Railway II",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFbTFOU0RIZ0JBTzVHTVhMSXNRVm04cjJnUFpUMDhQTklBYV9VSWZKSjkzM2lsejM3VVhUMVQzenBTbXhDSUNtdW5IMmkta2s0bHpXLUJR?oc=5",
+  "url": "https://aa.com.tr/en/info/infographic/52393",
   "source": "Anadolu Ajansı",
   "lang": "en",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10248,7 +10920,9 @@
   "hat": "koridor",
   "no": 152,
   "kod": [
-   "G4"
+   "G4",
+   "G5",
+   "G9"
   ],
   "kat": "Güncel gelişme",
   "yildiz": 2,
@@ -10256,13 +10930,24 @@
   "rel": [
    104,
    131
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFbTFOU0RIZ0JBTzVHTVhMSXNRVm04cjJnUFpUMDhQTklBYV9VSWZKSjkzM2lsejM3VVhUMVQzenBTbXhDSUNtdW5IMmkta2s0bHpXLUJR?oc=5",
+  "site": "aa.com.tr",
+  "q": [
+   "Israeli media says Turkish President Recep Tayyip Erdogan turned the regional crisis into a strategic gain by agreeing with Saudi Arabia to revive the historic Hejaz Railway, bypassing Israel."
+  ],
+  "sum": "Israeli media says Turkish President Recep Tayyip Erdogan turned the regional crisis into a strategic gain by agreeing with Saudi Arabia to revive the historic Hejaz Railway, bypassing Israel.",
+  "v": "okundu",
+  "sumTr": "İsrail medyası, Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan'ın Suudi Arabistan'la İsrail'i bypass ederek tarihi Hicaz Demiryolu'nu yeniden canlandırma konusunda anlaşarak bölgesel krizi stratejik bir kazanca dönüştürdüğünü söylüyor.",
+  "qTr": [
+   "İsrail medyası, Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan'ın Suudi Arabistan'la İsrail'i bypass ederek tarihi Hicaz Demiryolu'nu yeniden canlandırma konusunda anlaşarak bölgesel krizi stratejik bir kazanca dönüştürdüğünü söylüyor."
   ]
  },
  {
   "id": "ea0047816666",
   "title": "Turkey and Saudi Arabia sign railway co-operation and Hedjaz corridor connectivity agreements",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDJpbUtmMlVhZFJzSWIydzVKSGZEZ1gyeHg2cmkzOE1LdHhnQkpVU08wU2hhOWxxZXJQWmlITUU2VmJRZWdieW43V0NnR3Z1eFNELV95Yi11Z2NVZk5IN2oxOC1mUGVvenZvVlJYd2ZuSFBZS3dPZnhPMFk3VlFpeGU3c0NPZjVlaERaZG5EVGpOaDFFTWR1ZTNqT0dDWldxZDRWQ3F5NWh1Q1p3VUlrRGVOS0VMZFhad2VtWkNySDdydXFoSWRGb1VhazBxOFc3Z1dmcWhiN3Q?oc=5",
+  "url": "https://www.railwaygazette.com/asia/2026/06/15/turkey-and-saudi-arabia-sign-railway-co-operation-and-hedjaz-corridor-connectivity-agreements/",
   "source": "Railway Gazette International",
   "lang": "en",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10288,13 +10973,16 @@
   "rel": [
    130,
    124
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDJpbUtmMlVhZFJzSWIydzVKSGZEZ1gyeHg2cmkzOE1LdHhnQkpVU08wU2hhOWxxZXJQWmlITUU2VmJRZWdieW43V0NnR3Z1eFNELV95Yi11Z2NVZk5IN2oxOC1mUGVvenZvVlJYd2ZuSFBZS3dPZnhPMFk3VlFpeGU3c0NPZjVlaERaZG5EVGpOaDFFTWR1ZTNqT0dDWldxZDRWQ3F5NWh1Q1p3VUlrRGVOS0VMZFhad2VtWkNySDdydXFoSWRGb1VhazBxOFc3Z1dmcWhiN3Q?oc=5",
+  "site": "railwaygazette.com",
+  "tries": 1
  },
  {
   "id": "2b17c77fe503",
   "title": "Yeni modern Hicaz Demir Yolu 2",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9LaXVmMmlHanFJRTJhZERJZHoyeUp4d3k4MHZrbVJUQ0VJU2tCa1A5R3FXdkRFV1NVcWFKdnc0SFFTUQ?oc=5",
+  "url": "https://www.aa.com.tr/tr/info/infografik/52389",
   "source": "Anadolu Ajansı",
   "lang": "tr",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10317,13 +11005,16 @@
   "rel": [
    101,
    163
-  ]
+  ],
+  "g": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9LaXVmMmlHanFJRTJhZERJZHoyeUp4d3k4MHZrbVJUQ0VJU2tCa1A5R3FXdkRFV1NVcWFKdnc0SFFTUQ?oc=5",
+  "sum": "Güvenilir haberin kaynağı. Anadolu Ajansı, Türkiye, dünya, ekonomi, spor, sağlık ve teknoloji alanlarındaki haberleri, fotoğraf ve videoları okurlara sunuyor.",
+  "v": "gecmiyor"
  },
  {
   "id": "1ce436fe8615",
   "title": "Bakan Uraloglu: Yeni Hicaz Demiryolu insa ediyoruz",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHBSN0FkbGgzRnk0bVZFNWV1N1Y4dVdoRlZRYlE0dWRCcFhqdE5mLWxGTzBKcWI1Vkl5VmFoQWFSVHo4YzAwOUMxRmNxdERCQkg4Wkx3azNrclRILWRla3RiYWRMZlFHR3V5TGtpOW51alFFd3lkTE1LNmlGTTVYWDRPd1FOcXg2T2lTNmlXYy1UUVk2WUZjWC1R?oc=5",
+  "url": "https://karadenizgazete.com.tr/gundem/bakan-uraloglu-yeni-hicaz-demiryolu-insa-ediyoruz/615494",
   "source": "Karadeniz Gazetesi",
   "lang": "tr",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10338,18 +11029,28 @@
   "hat": "koridor",
   "no": 1231,
   "kod": [
+   "D1",
+   "D2",
+   "G2",
    "G4"
   ],
   "kat": "Güncel gelişme",
   "stage14": 2,
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHBSN0FkbGgzRnk0bVZFNWV1N1Y4dVdoRlZRYlE0dWRCcFhqdE5mLWxGTzBKcWI1Vkl5VmFoQWFSVHo4YzAwOUMxRmNxdERCQkg4Wkx3azNrclRILWRla3RiYWRMZlFHR3V5TGtpOW51alFFd3lkTE1LNmlGTTVYWDRPd1FOcXg2T2lTNmlXYy1UUVk2WUZjWC1R?oc=5",
+  "q": [
+   "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Suudi Arabistan ile Hicaz Demiryolu'nun yeniden yapılmasına yönelik imzalanan mutabakat zaptına ilişkin detayları yabancı bir televizyon kanalına anlattı.",
+   "Hicaz Demiryolu'nun sadece Ortadoğu ve Türkiye için değil, küresel ticaret açısından güçlü bir alternatif oluşturduğunu belirten Bakan Uraloğlu, \"Projede Riyad'ı merkez ya da başlangıç noktası alırsak, Avrupa'ya kadar giden; Akdeniz'e, Ege Denizi'ne, Karadeniz'e açılan bir hattan bahsediyoruz."
+  ],
+  "sum": "ulastırma ve altyapı bakanı abdulkadir uraloglu, hicaz demiryoluna iliskin, suudi arabistanla is birligi yaparak sadece ticaretimizi degil, tarihi ve kulturel baglarımızı da gelistirecegiz dedi.",
+  "v": "okundu"
  },
  {
   "id": "0eb8ef081e11",
   "title": "Türkei und Saudi-Arabien planen Bahnstrecke vorbei an Israel",
   "desc": "",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXF3dkdxM1J2QnJTQk9vbFFOYVNSSkIyM0RkZFZoQnZQdUR3UExMZ19scndLaEN6TGxJRTdlU1F2NW1zalM3TlJlRXJQbnVzaTFUVXlLS2NHVC1KWUlGRTZNZi1iMUZJaTd0TUxCNkpadlcwSVFsbFhqTXJjNzBPem9ETGMySUpHLVRGTmpCNGZrZ2c?oc=5",
+  "url": "https://www.israelnetz.com/tuerkei-und-saudi-arabien-planen-bahnstrecke-vorbei-an-israel/",
   "source": "Israelnetz",
   "lang": "de",
   "date": "2026-06-15T07:00:00.000Z",
@@ -10365,7 +11066,9 @@
   ],
   "no": 1232,
   "tr": "Türkiye ve Suudi Arabistan İsrail'i geçecek demiryolu hattı planlıyor",
-  "kod": [],
+  "kod": [
+   "D8"
+  ],
   "kat": "Güncel gelişme",
   "stage14": 1,
   "yildiz": 2,
@@ -10373,6 +11076,18 @@
   "rel": [
    133,
    124
+  ],
+  "g": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXF3dkdxM1J2QnJTQk9vbFFOYVNSSkIyM0RkZFZoQnZQdUR3UExMZ19scndLaEN6TGxJRTdlU1F2NW1zalM3TlJlRXJQbnVzaTFUVXlLS2NHVC1KWUlGRTZNZi1iMUZJaTd0TUxCNkpadlcwSVFsbFhqTXJjNzBPem9ETGMySUpHLVRGTmpCNGZrZ2c?oc=5",
+  "q": [
+   "Es gebe zwar noch offene Fragen bezüglich Streckenverlauf, Zeitplan und Finanzierung, doch das Konzept folge der historischen Hedschasbahn, schrieb die „Railway Gazette“ am Montag.",
+   "Damit folgt sie dem Streckenverlauf der historischen Hedschasbahn."
+  ],
+  "sum": "Eine neue Eisenbahnlinie soll die Türkei und Saudi-Arabien miteinander verbinden und Handelsbeziehungen stärken – vorbei an Israel.",
+  "v": "okundu",
+  "sumTr": "Yeni bir demiryolu hattının Türkiye ile Suudi Arabistan'ı birbirine bağlaması ve İsrail'i geçerek ticari ilişkileri güçlendirmesi amaçlanıyor.",
+  "qTr": [
+   "Pazartesi günü \"Demiryolu Gazetesi\"nin yazdığına göre güzergah, program ve finansmanla ilgili hala açık sorular var, ancak konsept tarihi Hicaz Demiryolu'nu takip ediyor.",
+   "Tarihi Hicaz Demiryolu güzergahını takip ediyor."
   ]
  },
  {
@@ -10402,6 +11117,45 @@
   "kat": "Akademik makale",
   "yildiz": 3,
   "neden": "Tarihsel arka plan için kaynak"
+ },
+ {
+  "id": "d410cfba24cf",
+  "title": "Legendäre Hedschasbahn: Dieser Zug soll «den Einfluss Israels in der Region verringern»",
+  "desc": "",
+  "url": "https://www.tagesanzeiger.ch/hedschasbahn-tuerkei-plant-eisenbahn-nach-saudi-arabien2-849100930507",
+  "source": "Tages-Anzeiger",
+  "lang": "de",
+  "date": "2026-06-14T15:31:26.000Z",
+  "found": "2026-12-26T09:40:29.799Z",
+  "site": "tagesanzeiger.ch",
+  "topics": [
+   "haber"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "no": 1248,
+  "tr": "Efsanevi Hicaz Demiryolu: Bu trenin amacı “İsrail’in bölgedeki nüfuzunu azaltmak”",
+  "kod": [
+   "G5"
+  ],
+  "kat": "Güncel gelişme",
+  "yildiz": 2,
+  "neden": "Dolaylı ilişkili haber",
+  "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUtydTZyZ1E0UThDT0pHSEtlTUthdjcycWd4NUk4cUFaMGM3OGxVSG5XNjFPeEhudUd4ejdiREpVaEVha0FzRk5sZnJpTXNzOUhJekdaMFRFVzVzUHhIWGVQWWpPWm9FOFZGajBCY3hpTzNCXzZZVGNnQjJ6Z3YwOFhlVjJULVgxcDNRb1dDemFoOG9WUGk5bTRFZjlZUFU?oc=5",
+  "tarihDuz": true,
+  "q": [
+   "Hedschasbahn: Türkei plant Eisenbahn nach Saudi-Arabien",
+   "Die Türkei und Saudiarabien wollen die historische Hedschasbahn wiederbeleben."
+  ],
+  "sum": "Die Türkei und Saudiarabien wollen die historische Hedschasbahn wiederbeleben. Die Linie ist vor allem ein politisches Projekt.",
+  "au": "Bernd Dörries",
+  "v": "okundu",
+  "sumTr": "Türkiye ve Suudi Arabistan, tarihi Hicaz Demiryolu'nu yeniden canlandırmak istiyor. Çizgi her şeyden önce siyasi bir projedir.",
+  "qTr": [
+   "Hicaz Demiryolu: Türkiye, Suudi Arabistan'a demiryolu planlıyor",
+   "Türkiye ve Suudi Arabistan, tarihi Hicaz Demiryolu'nu yeniden canlandırmak istiyor."
+  ]
  },
  {
   "id": "84d27cd83e4d",

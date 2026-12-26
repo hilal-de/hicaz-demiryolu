@@ -36,6 +36,7 @@ function h(tag, props, ...kids) {
   return el;
 }
 const ICON = {
+  rapor: 'M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7M9 8h2',
   akis: 'M5 3v18M5 7h0M5 17h0M10 7h10M10 12h7M10 17h10', istasyon: 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',
   kitap: 'M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20', not: 'M4 20l1-4L16.500 4.500l3 3L8 19zM14 7l3 3',
   ayar: 'M4 7h9M19 7h1M4 17h1M11 17h9M16 4.500v5M8 14.500v5', kapat: 'M6 6l12 12M18 6L6 18', arti: 'M12 5v14M5 12h14', dis: 'M8 5h11v11M19 5L6 18', paylas: 'M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1', zil: 'M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 20.500h4',
@@ -215,6 +216,41 @@ function logRow(n) {
   if (x) return h('li', { class: 'log', 'data-c': x.countries[0] || '' }, link(x.url, 'item', body), btn('Ayrıntı', () => itemSheet(x), 'txt'));
   const old = n.kind === 'eski';
   return h('li', { 'data-c': '' }, h('button', { type: 'button', class: 'item', disabled: !old, onclick: () => { Object.assign(S.f, { seg: 'haber', t: 'eski', c: '', fq: '', n: 40 }); render(true); } }, body));
+}
+// ---------- günlük rapor ----------
+// Her kayıt yalnızca bir başlıkta görünür, ilk uyan başlık alınır
+const PARTS = [
+  ['Arşiv belgeleri', (x) => x.topics[0] === 'arsiv'],
+  ['İlk kez tespit edilen eski kaynaklar', isOld],
+  ['Ders kitapları ve müfredat', (x) => x.topics.includes('egitim')],
+  ['İsrail ve Filistin gelişmeleri', (x) => !x.lib && x.countries.some((c) => c === 'IL' || c === 'PS')],
+  ['Yeni akademik yayınlar', (x) => x.lib],
+  ['Resmî açıklamalar', (x) => x.topics.includes('resmi')],
+  ['Kültürel miras ve restorasyon', (x) => x.topics.includes('miras')],
+  ['Yeni gelişmeler', () => true],
+];
+const ORDER = ['Yeni gelişmeler', 'Resmî açıklamalar', 'Yeni akademik yayınlar', 'Ders kitapları ve müfredat', 'Kültürel miras ve restorasyon', 'İsrail ve Filistin gelişmeleri', 'İlk kez tespit edilen eski kaynaklar', 'Arşiv belgeleri'];
+const CLOSED = 'Scopus, Web of Science, JSTOR, ProQuest, YÖK Tez, İSAM, RAMBI, Dar Almandumah, Al Manhal, e-Marefa, İsrail Millî Kütüphanesi, Gallica, Katar Dijital Kütüphanesi';
+const SPAN = { 0: 'Bugün', 1: 'Dün', 7: 'Son 7 gün', 30: 'Son 30 gün' };
+function viewRapor() {
+  const r = S.f.r ?? '0', day = dayKey(Date.now() - (r === '1' ? 864e5 : 0)), ranged = Number(r) > 1;
+  const list = S.feed.filter((x) => (ranged ? x.prec !== 'yok' && Date.now() - Date.parse(x.date) < r * 864e5 : dayKey(x.found) === day));
+  const by = {};
+  for (const x of list) (by[PARTS.find(([, t]) => t(x))[0]] ||= []).push(x);
+  const row = (x) => h('li', { 'data-c': x.countries[0] || '' }, h('button', { type: 'button', class: 'item', onclick: () => itemSheet(x) }, h('span', { class: 'meta' }, h('b', {}, place(x)), STAGE[x.stage] ? ` ${STAGE[x.stage]}` : ''), h('span', { class: 'ttl' }, x.tr || x.title), x.tr && x.tr !== x.title && h('span', { class: 'meta', dir: 'auto', lang: x.lang }, x.title), h('span', { class: 'meta' }, h('bdi', {}, x.source), `, ${x.prec ? dated(x) : fmt(x.date, { day: 'numeric', month: 'long', year: 'numeric' })}`)));
+  const part = (n) => {
+    const all = by[n], ol = h('ol', { class: 'line' }, all.slice(0, 8).map(row)), sec = h('section', {}, h('h2', { class: 'day' }, `${n} (${all.length})`), ol);
+    if (all.length > 8) { let at = 8; const more = btn(`${all.length - 8} kayıt daha`, () => { ol.append(...all.slice(at, at += 50).map(row)); if (at >= all.length) more.remove(); else more.textContent = `${all.length - at} kayıt daha`; }, 'btn quiet wide'); sec.append(more); }
+    return sec;
+  };
+  const land = Object.entries(LAND).map(([c, n]) => [n, list.filter((x) => x.countries.includes(c)).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
+  const down = Object.entries(S.status?.health || {}).filter(([, v]) => !v.ok).map(([k]) => k);
+  return h('div', { class: 'wrap top' }, h('h1', {}, 'Günlük rapor'), h('p', { class: 'lead' }, fmt(Date.now(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })), chips(SPAN, r, (k) => { S.f.r = k; render(true); }, 'Dönem'),
+    h('div', { class: 'bar' }, h('p', { class: 'hint' }, ranged ? `Bu dönemde yayımlanan ${list.length} kayıt` : `${dayName(Date.now() - (r === '1' ? 864e5 : 0))} bulunan ${list.length} kayıt`), list.length > 0 && btn('Excel olarak al', () => exportFeed(list), 'txt')),
+    land.length > 0 && h('p', { class: 'lead' }, land.map(([n, c]) => `${n} ${c}`).join(', ')),
+    list.length ? ORDER.filter((n) => by[n]).map(part) : h('p', { class: 'empty' }, r === '0' ? 'Bugün henüz yeni bulgu yok.' : 'Bu dönemde bulgu yok.'),
+    h('section', {}, h('h2', { class: 'day' }, 'Kaynakların durumu'), h('p', {}, !S.status ? 'Tarama bilgisi henüz yüklenmedi.' : down.length ? `Son taramada yanıt vermeyen: ${down.join(', ')}.` : 'Son taramada sorulan bütün kaynaklar yanıt verdi.'),
+      h('p', { class: 'hint' }, `Taranamayanlar: ${CLOSED}.`)));
 }
 async function viewAkis() {
   const f = S.f, st = standalone || !ios ? await pushState() : 'yok';
@@ -405,12 +441,12 @@ async function settings() {
     h('h3', {}, 'Yedek'), h('p', {}, 'Kitap kayıtların ve notların yalnızca bu telefonda durur. Uygulama silinirse onlar da silinir, ara sıra yedek al.'),
     h('div', { class: 'row' }, btn('Yedek al', async () => { await share(new Blob([JSON.stringify({ app: 'hicaz', v: 1, t: Date.now(), books: S.books, notes: S.notes })], { type: 'application/json' }), `hicaz-yedek-${new Date().toISOString().slice(0, 10)}.json`); }), btn('Geri yükle', () => file.click(), 'btn quiet')), file,
     h('h3', {}, 'Kaynaklar'), S.status ? h('ul', { class: 'plain' }, Object.keys(S.status.health).map((k) => { const t = S.status.seen?.[k]; return h('li', {}, `${k}: ${!t ? 'henüz yanıt vermedi' : Date.now() - Date.parse(t) < 864e5 ? `çalışıyor, son yanıt ${fmt(t, { timeStyle: 'short' })}` : `yanıt vermiyor, son yanıt ${fmt(t, { dateStyle: 'medium' })}`}`); })) : h('p', {}, 'Henüz tarama yapılmadı.'), btn('Hazır Google aramaları', handSheet, 'btn quiet'),
-    h('p', { class: 'hint' }, 'Ana aramalar yaklaşık saatte bir yapılır. Kurum ve konu aramalarının tamamı 5 veya 6 taramada bir döner, makale dizinleri 6 ile 24 saatte bir sorulur. Scopus, Web of Science, JSTOR, ProQuest, YÖK Tez, İSAM, RAMBI, Dar Almandumah, Al Manhal ve e-Marefa taranamıyor. Yabancı başlıklar otomatik çevrilir. Fotoğrafların sahipleri ve lisansları her fotoğrafın altında yazar.'),
+    h('p', { class: 'hint' }, 'Ana aramalar yaklaşık saatte bir yapılır. Kurum ve konu aramalarının tamamı 5 veya 6 taramada bir döner, makale dizinleri 6 ile 24 saatte bir sorulur. Yabancı başlıklar otomatik çevrilir. Fotoğrafların sahipleri ve lisansları her fotoğrafın altında yazar.'),
     h('p', { class: 'hint' }, 'Açılış fotoğrafı: Der\'a\'dan Şam\'a giden buharlı tren, 13 Eylül 2000. MaltaGC (Nigel Tout), CC BY-SA 4.0, kırpılıp kenarları uzatıldı. ', link('https://commons.wikimedia.org/wiki/File:328-A5_26_Deraa_20000913.jpg', 'src', 'Özgün fotoğraf')));
 }
 
 // ---------- çatı ----------
-const VIEWS = { akis: ['Akış', viewAkis], istasyon: ['İstasyonlar', viewIstasyon], kitap: ['Kitaplar', viewKitap], not: ['Notlar', viewNot] };
+const VIEWS = { akis: ['Akış', viewAkis], rapor: ['Günlük rapor', viewRapor], istasyon: ['İstasyonlar', viewIstasyon], kitap: ['Kitaplar', viewKitap], not: ['Notlar', viewNot] };
 let gen = 0;
 async function render(keep) {
   const my = ++gen, y = scrollY;
@@ -424,6 +460,7 @@ async function render(keep) {
 }
 function route(url) {
   const p = new URL(url, location.href).searchParams, x = p.get('h') && S.feed.find((i) => i.id === p.get('h'));
+  if (p.get('tab') === 'rapor') { S.tab = 'rapor'; render(); return true; }
   if (x || p.get('tab')) { S.tab = 'akis'; if (p.get('tab') === 'bildirim') S.f.seg = 'bildirim'; if (p.get('tab') === 'eski') { S.f.seg = 'haber'; S.f.t = 'eski'; S.f.c = ''; } render().then(() => x && itemSheet(x)); return true; }
   return false;
 }

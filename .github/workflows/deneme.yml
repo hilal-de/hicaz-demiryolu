@@ -1,0 +1,16 @@
+name: Okuma denemesi
+on: { push: { branches: [deneme] } }
+permissions: { contents: write }
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+      - run: node bot/run.mjs
+      - run: |
+          git config user.name d; git config user.email d@example.com
+          git checkout -q --orphan sonuc; git reset -q; git add -f app/data store/state.json; git commit -qm sonuc; git push -qf origin sonuc

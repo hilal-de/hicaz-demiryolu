@@ -2,6 +2,12 @@
   "name": "hicaz-demiryolu",
   "private": true,
   "type": "module",
-  "scripts": { "scan": "node bot/run.mjs", "test": "node --test bot/*.test.mjs" },
-  "dependencies": { "web-push": "3.6.7" }
+  "scripts": {
+    "scan": "node bot/run.mjs",
+    "test": "node --test bot/*.test.mjs"
+  },
+  "dependencies": {
+    "web-push": "3.6.7",
+    "playwright-core": "1.56.1"
+  }
 }

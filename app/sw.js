@@ -1,4 +1,4 @@
-const CACHE = 'hicaz-4';
+const CACHE = 'hicaz-5';
 const SHELL = ['./', 'style.css', 'app.js', 'store.js', 'xlsx.js', 'seal.js', 'config.json', 'facts.json', 'stations.json', 'map.json', 'img/acilis.webp', 'yazi.enc', 'font/bc-500.woff2', 'font/bc-600.woff2', 'font/bc-500x.woff2', 'font/bc-600x.woff2'];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL))); });
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== CACHE).map((x) => caches.delete(x)))).then(() => self.clients.claim())));

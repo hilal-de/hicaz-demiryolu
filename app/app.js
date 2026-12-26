@@ -192,11 +192,12 @@ function itemRow(x) {
 function itemSheet(x) {
   openSheet(x.tr || x.title,
     x.tr && x.tr !== x.title && h('p', { class: 'orig', dir: 'auto', lang: x.lang }, x.title),
+    h('div', { class: 'row' }, link(x.url, 'btn', icon('dis'), x.lib ? 'Kaynağı aç' : 'Haberi aç')),
     (x.absTr || x.abs || (!x.lib && x.desc)) && h('p', { dir: 'auto' }, x.absTr || x.abs || x.descTr || x.desc),
     h('dl', {}, [['Yazar', x.lib && x.desc], ['Kaynak', x.source], ['Tür', kind(x)], ['Yayın tarihi', dated(x)], ['Bulunma', fmt(x.found, { dateStyle: 'long' })], ['Ülke', place(x)], ['Konu', x.topics.map((t) => TOPIC[t]).join(', ')],
       ['Hat', HAT[x.hat]], ['Proje aşaması', STAGE[x.stage]], ['Güvenilirlik', trust(x)], ['DOI', x.doi && link(`https://doi.org/${x.doi}`, 'src', x.doi)], ['Kayıt no', no(x)]].filter(([, v]) => v).flatMap(([k, v]) => [h('dt', {}, k), h('dd', {}, v)])),
     (x.stage || x.hat) && h('p', { class: 'hint' }, 'Hat ve proje aşaması yalnızca başlığa bakılarak yazılır, haberden doğrula.'),
-    h('div', { class: 'row' }, link(x.url, 'btn', icon('dis'), x.lib ? 'Kaynağı aç' : 'Haberi aç'), btn('Not ekle', () => noteSheet({ ref: { t: 'haber', id: x.id, title: x.tr || x.title, url: x.url } }), 'btn quiet', 'not'),
+    h('div', { class: 'row' }, btn('Not ekle', () => noteSheet({ ref: { t: 'haber', id: x.id, title: x.tr || x.title, url: x.url } }), 'btn quiet', 'not'),
       btn('Künyeyi kopyala', async () => { try { await navigator.clipboard.writeText(cite(x)); toast('Künye kopyalandı'); } catch { toast('Kopyalanamadı'); } }, 'btn quiet'),
       btn('Paylaş', async () => { try { if (navigator.share) await navigator.share({ title: x.tr || x.title, url: x.url }); else { await navigator.clipboard.writeText(x.url); toast('Link kopyalandı'); } } catch { /* vazgeçildi */ } }, 'btn quiet', 'paylas')),
     x.also?.length && h('section', {}, h('h3', {}, 'Aynı haber başka kaynaklarda'), h('ul', { class: 'plain' }, x.also.map((a) => h('li', {}, link(a.url, 'src', a.source))))),
@@ -206,6 +207,14 @@ function days(list, key, row) {
   const out = []; let cur, ul;
   for (const x of list) { const d = !x.lib || !x.prec ? dayKey(x[key]) : x.prec === 'y' ? x.date.slice(0, 4) : 'Tarihi belirtilmemiş'; if (d !== cur) { cur = d; ul = h('ol', { class: 'line' }); out.push(h('h2', { class: 'day' }, x.lib && x.prec ? d : dayName(x[key])), ul); } ul.append(row(x)); }
   return out;
+}
+// Bildirime dokununca doğrudan haberin sitesi açılır, künye için ayrıca düğme var
+function logRow(n) {
+  const x = S.feed.find((i) => i.id === n.item);
+  const body = [h('span', { class: 'meta' }, fmt(n.t, { timeStyle: 'short' })), h('span', { class: 'ttl' }, n.title), h('span', { class: 'meta' }, n.body)];
+  if (x) return h('li', { class: 'log', 'data-c': x.countries[0] || '' }, link(x.url, 'item', body), btn('Ayrıntı', () => itemSheet(x), 'txt'));
+  const old = n.kind === 'eski';
+  return h('li', { 'data-c': '' }, h('button', { type: 'button', class: 'item', disabled: !old, onclick: () => { Object.assign(S.f, { seg: 'haber', t: 'eski', c: '', fq: '', n: 40 }); render(true); } }, body));
 }
 async function viewAkis() {
   const f = S.f, st = standalone || !ios ? await pushState() : 'yok';
@@ -223,7 +232,7 @@ async function viewAkis() {
   find.addEventListener('input', () => { f.fq = find.value; f.n = 40; draw(); });
   draw();
   const body = f.seg === 'bildirim'
-    ? (S.log.length ? days(S.log.slice(0, f.n), 't', (n) => { const x = S.feed.find((i) => i.id === n.item); return h('li', { 'data-c': x?.countries[0] || '' }, h('button', { type: 'button', class: 'item', disabled: !x, onclick: () => itemSheet(x) }, h('span', { class: 'meta' }, fmt(n.t, { timeStyle: 'short' })), h('span', { class: 'ttl' }, n.title), h('span', { class: 'meta' }, n.body))); }) : h('p', { class: 'empty' }, 'Henüz bildirim yok. Gelen her bildirim burada saklanır.'))
+    ? (S.log.length ? days(S.log.slice(0, f.n), 't', logRow) : h('p', { class: 'empty' }, 'Henüz bildirim yok. Gelen her bildirim burada saklanır.'))
     : [chips({ '': 'Tümü', ...LAND }, f.c, (k) => { f.c = k; f.n = 40; render(true); }, 'Ülke'), chips({ '': 'Tüm konular', ...TOPIC, eski: 'Sonradan bulunan eski kaynaklar' }, f.t, (k) => { f.t = k; f.n = 40; render(true); }, 'Konu'), find,
       results];
   return [head, h('div', { class: 'wrap' }, pushCard(st), factCard(), seg, body, f.seg === 'bildirim' && S.log.length > f.n && btn('Daha eskileri göster', () => { f.n += 60; render(true); }, 'btn quiet wide'))];

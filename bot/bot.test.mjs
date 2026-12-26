@@ -73,3 +73,15 @@ test('elden gelen kayıt kodu eklenir, tekrarı ve bozuk kod eklenmez', async ()
   assert.equal((await collect({ topic: 'x', relays: [] }, subs, jwk, [code, code, 'bozuk'])).length, 1);
   assert.equal(subs.length, 1);
 });
+test('yeni diller ve ülkeler', () => {
+  for (const x of ["הרכבת החיג׳אזית חוזרת", 'רכבת העמק בכפר יהושע', 'Die Hedschasbahn in Jordanien', 'Le chemin de fer du Hedjaz', 'Jezreel Valley Railway', 'السكة الحديدية الحجازية']) assert.ok(relevant(x, '', false), x);
+  assert.ok(!relevant('Chinese Film Nights Begin in Jeddah to Strengthen Saudi-China Cultural Exchange', '', true));
+  assert.deepEqual(countries('רכבת העמק: חיבור לירדן', ''), ['JO', 'IL']);
+  assert.deepEqual(countries('Nablus ve Beyrut hattı', ''), ['PS', 'LB']);
+});
+test('tarihsiz arşiv kaydı en sona gider, aynı DOI bir kez girer', () => {
+  const feed = [], a = { url: 'https://archive.org/a', source: 'IA', lang: 'en', archive: true, trust: true };
+  merge(feed, [{ ...a, title: 'Hejaz Railway album', date: '', prec: 'yok' }, { ...a, url: 'https://x/1', title: 'Die Hedschasbahn', lang: 'de', date: '1906-01-01', prec: 'y' },
+    { ...item({}), title: 'A study of rails', academic: true, trust: true, doi: '10.1/a', url: 'https://doi.org/10.1/a', date: '2020-01-01' }, { ...item({}), title: 'Rails, a study', academic: true, trust: true, doi: '10.1/a', url: 'https://b/2', date: '2020-01-01', abs: 'Özet' }], NOW);
+  assert.equal(feed.length, 3); assert.equal(feed[2].prec, 'yok'); assert.equal(feed[0].abs, 'Özet'); assert.ok(!worthPush(feed[1], NOW));
+});

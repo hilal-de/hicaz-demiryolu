@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { SOURCES, translate } from './sources.mjs';
-import { relevant, countries, topics, idOf, similar } from './classify.mjs';
+import { relevant, countries, topics, idOf, similar, official, stage, hat } from './classify.mjs';
 import { collect, send } from './push.mjs';
 
 const DAY = 864e5;
@@ -9,50 +9,73 @@ export const istanbul = (d = new Date()) => {
   return { day: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) };
 };
 
+// Ülke, konu, proje aşaması ve hat etiketleri. Kurallar değişince eski kayıtlar da bununla yeniden etiketlenir.
+export function tag(x) {
+  const text = x.lib ? x.abs : x.desc, main = x.lib ? (x.topics[0] === 'arsiv' ? 'arsiv' : 'akademik') : null;
+  x.countries = countries(x.title, x.lib ? '' : x.desc, x.lib ? '' : x.site ? `https://${x.site}` : x.url, x.lib ? '' : x.lang);
+  const t = topics(x.title, text).filter((k) => !main || ['egitim', 'miras', 'hafiza'].includes(k));
+  x.topics = main ? [main, ...t] : t;
+  if (!main) { if (official(x.site, x.source)) x.topics.push('resmi'); x.stage = stage(x.title); }
+  x.hat = hat(x.title);
+}
+
 // Ham kayıtları arşive ekler, yeni eklenenleri döndürür
 export function merge(feed, raw, now = Date.now()) {
   const byId = new Map(feed.map((x) => [x.id, x]));
-  const urls = new Set(feed.flatMap((x) => [x.url, ...(x.also || []).map((a) => a.url)]));
+  const urls = new Map(feed.flatMap((x) => [[x.url, x], ...(x.also || []).map((a) => [a.url, x])])), dois = new Map(feed.filter((x) => x.doi).map((x) => [x.doi, x]));
   const added = [];
+  // Aynı yayın başka dizinde daha dolu gelirse eksik alanlar tamamlanır
+  const fill = (x, r) => { for (const k of ['abs', 'doi', 'type']) if (!x[k] && r[k]) x[k] = r[k]; };
   for (const r of raw) {
-    if (!r.title || !/^https?:\/\//.test(r.url || '') || urls.has(r.url)) continue;
-    if (!relevant(r.title, r.desc, r.exact)) continue;
-    let t = Date.parse(r.date); if (!t) continue;
+    if (!r.title || r.title.length > 400 || !/^https?:\/\//.test(r.url || '')) continue;
+    const known = urls.get(r.url) || (r.doi && dois.get(r.doi));
+    if (known) { fill(known, r); continue; }
+    if (!relevant(r.title, `${r.archive || r.academic ? '' : r.desc || ''} ${r.match || ''}`, r.exact, r.trust)) continue;
+    const lib = r.academic || r.archive;
+    let t = Date.parse(r.date); if (!t) { if (!r.archive) continue; t = now; }
     if (t > now) t = now;
-    const id = idOf(r.title);
-    if (byId.has(id)) continue;
-    urls.add(r.url);
-    const twin = [...byId.values()].find((x) => x.lang === r.lang && Math.abs(Date.parse(x.date) - t) < 4 * DAY && similar(x.title, r.title) >= 0.55);
+    const id = idOf(r.title), same = byId.get(id);
+    if (same) { fill(same, r); continue; }
+    urls.set(r.url, null);
+    const twin = [...byId.values()].find((x) => Boolean(x.lib) === Boolean(lib) && x.lang === r.lang && (lib ? Math.abs(Date.parse(x.date) - t) < 400 * DAY && similar(x.title, r.title) >= 0.8 : Math.abs(Date.parse(x.date) - t) < 4 * DAY && similar(x.title, r.title) >= 0.55));
     if (twin) {
+      fill(twin, r);
       twin.also ||= [];
       if (twin.also.length < 8 && twin.source !== r.source && !twin.also.some((a) => a.source === r.source)) twin.also.push({ source: r.source, url: r.url });
       continue;
     }
-    const it = { id, title: r.title, desc: (r.desc || '').slice(0, 260), url: r.url, source: r.source || new URL(r.url).hostname, lang: r.lang, date: new Date(t).toISOString(),
-      found: new Date(now).toISOString(), countries: countries(r.title, r.academic ? '' : r.desc, r.url, r.lang), topics: r.academic ? ['akademik'] : topics(r.title, r.desc) };
-    byId.set(id, it); added.push(it);
+    const it = { id, title: r.title, desc: (r.desc || '').slice(0, 260), url: r.url, source: r.source || new URL(r.url).hostname, lang: r.lang, date: new Date(t).toISOString(), found: new Date(now).toISOString(),
+      site: r.site, lib: lib ? true : undefined, prec: r.prec, type: r.type, doi: r.doi, abs: r.abs || undefined };
+    it.topics = r.academic ? ['akademik'] : r.archive ? ['arsiv'] : [];
+    tag(it);
+    byId.set(id, it); if (r.doi) dois.set(r.doi, it); added.push(it);
   }
   feed.push(...added);
-  feed.sort((a, b) => b.date.localeCompare(a.date));
+  // Tarihi bilinmeyenler en sona
+  const when = (x) => (x.prec === 'yok' ? '' : x.date);
+  feed.sort((a, b) => when(b).localeCompare(when(a)));
   return added;
 }
 
 // Eski bir haber yeni bulunduysa arşive girer ama bildirim olarak gitmez
-export const worthPush = (x, now = Date.now()) => now - Date.parse(x.date) < (x.topics[0] === 'akademik' ? 180 : 5) * DAY;
+export const worthPush = (x, now = Date.now(), days = 30) => x.topics[0] !== 'arsiv' && now - Date.parse(x.date) < (x.topics[0] === 'akademik' ? 180 : days) * DAY;
 
 export function eveningMessage(state, log, ist) {
   if (ist.hour < 21 || state.evening === ist.day) return null;
-  if (log.some((n) => n.day === ist.day && n.kind === 'haber')) return null;
+  if (log.some((n) => n.day === ist.day && (n.kind === 'haber' || n.kind === 'eski'))) return null;
   return state.okDay === ist.day
     ? { kind: 'yok', title: 'Bugün yeni gelişme yok', body: 'Hicaz Demiryolu ile ilgili bugün yeni bir haber çıkmadı.' }
     : { kind: 'hata', title: 'Bugün kaynaklar taranamadı', body: 'Haber kaynaklarına ulaşılamadı. Yarın yeniden denenecek.' };
 }
 
-// Makale arşivleri sık sorulunca reddediyor ve günde birkaç kez değişiyor, 6 saatte bir sormak yeter
-export const due = (name, last, now = Date.now()) => !['OpenAlex', 'Crossref', 'DOAJ'].includes(name) || !last || now - Date.parse(last) > 6 * 36e5;
+// Makale dizinleri 6 saatte bir, kütüphane ve arşivler günde bir sorulur
+const EVERY = { OpenAlex: 6, Crossref: 6, DOAJ: 6, 'TR Dizin': 6, OpenAIRE: 12, HAL: 24, DataCite: 12, 'Open Library': 24, 'Alman Millî Kütüphanesi': 24, Europeana: 24, 'Library of Congress': 24, 'Internet Archive': 24, 'SANA ve Shimur': 2, 'Kurum sayfaları': 2 };
+export const due = (name, last, now = Date.now()) => !last || now - Date.parse(last) > (EVERY[name] || 0) * 36e5;
+// Artınca bir sonraki tarama geçmiş yılları da tarar ve bütün kayıtları yeniden etiketler
+const BACKFILL = 2;
 
-const NAMES = { haber: 'Haber', siyaset: 'Siyaset', turizm: 'Turizm', egitim: 'Eğitim', akademik: 'Akademik', bakanlik: 'Bakanlık', fon: 'Fon ve bütçe' };
-const FLAG = { TR: 'Türkiye', SY: 'Suriye', JO: 'Ürdün', SA: 'Suudi Arabistan' };
+const NAMES = { haber: 'Haber', siyaset: 'Siyaset', turizm: 'Turizm', egitim: 'Eğitim', akademik: 'Akademik', bakanlik: 'Bakanlık', fon: 'Fon ve bütçe', miras: 'Miras ve restorasyon', hafiza: 'Tarih anlatısı', arsiv: 'Arşiv', resmi: 'Resmî' };
+const FLAG = { TR: 'Türkiye', SY: 'Suriye', JO: 'Ürdün', SA: 'Suudi Arabistan', IL: 'İsrail', PS: 'Filistin', LB: 'Lübnan', DE: 'Almanya', GB: 'İngiltere', FR: 'Fransa' };
 
 async function main() {
   const D = 'app/data';
@@ -62,24 +85,38 @@ async function main() {
   const feed = load(`${D}/feed.json`, []), log = load(`${D}/notifications.json`, []), subs = load('store/subs.json', []), state = load('store/state.json', {});
   const cfg = load('app/config.json', {});
   const keys = process.env.APP_KEYS ? { ...JSON.parse(process.env.APP_KEYS), vapidPublic: cfg.vapid } : null;
-  const first = !feed.length, ist = istanbul();
+  const first = (state.backfill || 0) < BACKFILL, ist = istanbul();
 
+  let partial = false;
   const raw = [], health = {}, seen = (state.seen ||= {});
   await Promise.all(Object.entries(SOURCES).map(async ([name, fn]) => {
-    if (!due(name, seen[name])) { health[name] = { ok: true, wait: true }; return; }
-    try { const r = await fn(first); raw.push(...r); health[name] = { ok: true, n: r.length }; seen[name] = new Date().toISOString(); }
+    if (!first && !due(name, seen[name])) { health[name] = { ok: true, wait: true }; return; }
+    try { const r = await fn(first, state); raw.push(...r); if (r.partial) partial = true; health[name] = { ok: true, n: r.length }; seen[name] = new Date().toISOString(); }
     catch (e) { health[name] = { ok: false, error: String(e.message).slice(0, 120) }; }
   }));
   console.log(health);
   if (health['Google Haberler'].ok || health['Bing Haberler'].ok) state.okDay = ist.day;
 
+  if (first) {
+    for (const x of feed) if (x.topics[0] === 'akademik') x.lib = true;
+    // Süzgeç düzelince eskiden yanlış girenler çıkar
+    const keep = feed.filter((x) => x.lib || relevant(x.title, x.desc, true));
+    if (keep.length < feed.length) console.log(`${feed.length - keep.length} ilgisiz kayıt çıkarıldı:`, feed.filter((x) => !keep.includes(x)).map((x) => x.title).join(' | '));
+    feed.splice(0, feed.length, ...keep);
+    feed.forEach(tag);
+  }
   const added = merge(feed, raw);
-  // Çeviri en çok 4 dakika sürer, kalanlar sonraki taramada tamamlanır
-  const until = Date.now() + 240e3;
-  const todo = feed.filter((x) => x.lang !== 'tr' && !x.tr);
+  if (first && !partial && health['Google Haberler'].ok) state.backfill = BACKFILL;
+  // Kayıt numarası bir kez verilir ve değişmez
+  state.no ||= 0;
+  for (const x of [...feed].filter((x) => !x.no).sort((a, b) => (a.found < b.found ? -1 : a.found > b.found ? 1 : a.date.localeCompare(b.date)))) x.no = ++state.no;
+  // Çeviri en çok 4 (geniş taramada 10) dakika sürer, kalanlar sonraki taramada tamamlanır
+  const until = Date.now() + (first ? 600e3 : 240e3);
+  const todo = feed.filter((x) => x.lang !== 'tr' && (!x.tr || (x.abs && !x.absTr)));
   const work = async () => { for (let x; Date.now() < until && (x = todo.shift());) {
-    const t = await translate(x.title, x.lang); if (t) x.tr = t;
-    if (t && x.desc && x.topics[0] !== 'akademik') x.descTr = (await translate(x.desc, x.lang)) || undefined;
+    const had = x.tr, t = had || await translate(x.title, x.lang); if (t) x.tr = t;
+    if (x.abs && !x.absTr) x.absTr = (await translate(x.abs, x.lang)) || undefined;
+    if (!had && t && x.desc && !x.lib) x.descTr = (await translate(x.desc, x.lang)) || undefined;
   } };
   await Promise.all([work(), work(), work(), work()]);
   console.log(`${raw.length} kayıt okundu, ${added.length} yeni, arşivde ${feed.length}`);
@@ -94,8 +131,15 @@ async function main() {
   } else console.log('APP_KEYS tanımlı değil, bildirim gönderilmeyecek.');
 
   const now = new Date().toISOString();
-  const news = first ? [] : added.filter((x) => worthPush(x)).sort((a, b) => a.date.localeCompare(b.date));
-  for (const x of news) log.unshift({ id: x.id, item: x.id, kind: 'haber', day: ist.day, t: now, title: x.tr || x.title, body: [x.countries.map((c) => FLAG[c]).join(', '), NAMES[x.topics[0]], x.source].filter(Boolean).join(' · ') });
+  const news = !feed.length ? [] : added.filter((x) => worthPush(x, Date.now(), first ? 5 : 30)).sort((a, b) => a.date.localeCompare(b.date));
+  for (const x of news) log.unshift({ id: x.id, item: x.id, kind: 'haber', day: ist.day, t: now, title: x.tr || x.title, body: [x.countries.map((c) => FLAG[c]).join(', '), NAMES[x.topics[0]], x.source, Date.now() - Date.parse(x.date) > 3 * DAY && new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long' }).format(new Date(x.date))].filter(Boolean).join(' · ') });
+  // Eskiden yayımlanmış ama ilk kez bulunan kaynaklar tek bildirimde toplanır
+  const old = added.filter((x) => !news.includes(x));
+  if (old.length) {
+    const n = { id: `eski-${now}`, kind: 'eski', day: ist.day, t: now, item: old.length === 1 ? old[0].id : undefined, title: old.length === 1 ? `Eski kaynak bulundu: ${old[0].tr || old[0].title}` : `${old.length} eski kaynak ilk kez bulundu`, body: old.length === 1 ? `${old[0].source}${old[0].prec === 'yok' ? '' : `, ${old[0].date.slice(0, 4)}`}` : old.slice(0, 3).map((x) => x.tr || x.title).join(' · ').slice(0, 220) };
+    log.unshift(n);
+    if (keys && subs.length) await send(subs, { title: n.title, body: n.body, url: n.item ? `./?h=${n.item}` : './?tab=eski', id: n.id }, keys);
+  }
   if (keys && subs.length) {
     const direct = news.length > 4 ? news.slice(-3) : news;
     if (news.length > 4) await send(subs, { title: `${news.length - 3} yeni gelişme daha`, body: 'Hepsi uygulamada kayıtlı, açıp bakabilirsin.', url: './?tab=bildirim', id: `ozet-${now}` }, keys);

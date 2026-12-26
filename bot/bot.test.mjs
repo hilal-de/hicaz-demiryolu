@@ -5,6 +5,8 @@ import { relevant, countries, topics } from './classify.mjs';
 import { parseRss } from './sources.mjs';
 import { merge, worthPush, eveningMessage, istanbul, due } from './run.mjs';
 import { unseal, validSub, collect } from './push.mjs';
+import { quotes, fixDate, author, summary } from './read.mjs';
+import { code } from './code.mjs';
 import { seal } from '../app/seal.js';
 
 const NOW = Date.parse('2026-12-24T12:00:00Z');
@@ -86,4 +88,26 @@ test('tarihsiz arşiv kaydı en sona gider, aynı DOI bir kez girer', () => {
   merge(feed, [{ ...a, title: 'Hejaz Railway album', date: '', prec: 'yok' }, { ...a, url: 'https://x/1', title: 'Die Hedschasbahn', lang: 'de', date: '1906-01-01', prec: 'y' },
     { ...item({}), title: 'A study of rails', academic: true, trust: true, doi: '10.1/a', url: 'https://doi.org/10.1/a', date: '2020-01-01' }, { ...item({}), title: 'Rails, a study', academic: true, trust: true, doi: '10.1/a', url: 'https://b/2', date: '2020-01-01', abs: 'Özet' }], NOW);
   assert.equal(feed.length, 3); assert.equal(feed[2].prec, 'yok'); assert.equal(feed[0].abs, 'Özet'); assert.ok(!worthPush(feed[1], NOW));
+});
+test('sayfadan alıntı ve eski tarih', () => {
+  assert.deepEqual(quotes(['Bugün hava güzel ve bu cümle demiryolundan hiç söz etmiyor. Hicaz Demiryolu 1908 yılında Medine istasyonuna kadar ulaştı.']), ['Hicaz Demiryolu 1908 yılında Medine istasyonuna kadar ulaştı.']);
+  const x = { date: '2026-12-23T00:00:00Z' };
+  assert.ok(fixDate(x, '2020-03-17T10:00:00Z', NOW)); assert.equal(x.date.slice(0, 10), '2020-03-17');
+  assert.ok(!fixDate({ date: '2026-12-23T00:00:00Z' }, '2026-12-22T12:00:00Z', NOW)); assert.ok(!fixDate({ date: '2026-12-23T00:00:00Z' }, 'bozuk', NOW));
+});
+test('kod, aşama ve derece', () => {
+  const x = (title, o) => { const r = { title, lang: 'tr', countries: ['TR'], topics: ['haber'], date: '2026-12-01T00:00:00Z', ...o }; code(r); return r; };
+  assert.equal(x('Hicaz Demiryolu için mutabakat zaptı imzalandı').stage14, 4);
+  assert.notEqual(x('Hicaz Demiryolu inşaatı 2027 yılında başlayacak').stage14, 11);
+  assert.equal(x('Hicaz Demiryolu hattında inşaat başladı').stage14, 11);
+  assert.equal(x('Hicaz Demiryolu yeniden hizmete açılacak').stage14 === 14, false);
+  assert.deepEqual(x('II. Abdülhamid ve hacıların Hicaz Demiryolu').kod.slice(0, 2), ['A1', 'B1']);
+  assert.equal(x('Hicaz Demiryolu ders kitaplarında').yildiz, 5);
+  assert.equal(x('Die Hedschasbahn', { lib: true, type: 'Kitap', date: '1906-01-01', prec: 'y', topics: ['arsiv'] }).yildiz, 5);
+});
+
+test('yazar ve özet temizliği', () => {
+  assert.equal(author('Halis Akyıldız, Muhammed Kılıç'), 'Halis Akyıldız, Muhammed Kılıç');
+  for (const s of ['Yeni Şafak Gazetecilik A.Ş.', 'Daily Sabah with AA', 'Haber Merkezi', 'الهيئة الوطنية للإعلام', 'مكة\nالرياض', 'İHA']) assert.equal(author(s), '');
+  assert.match(summary('Resmî haber ajansı, ülkenin tek güvenilir haber kaynağıdır ve her yerdedir.', ['Bakan, Hicaz Demiryolu yönetim kurulu toplantısına başkanlık etti ve konuştu.']), /^Bakan/);
 });

@@ -96,6 +96,7 @@ const TYPE = { article: 'Makale', 'journal-article': 'Makale', review: 'Makale',
 // Zürih ETH fotoğraf arşivi makale dizinlerinde de görünüyor
 const BILD = /ETH-Bibliothek|Bildarchiv/;
 const photo = (yes) => (yes ? { archive: true } : { academic: true });
+const bib = (v, n, p) => (v || n || p ? { v: v || undefined, n: n || undefined, p: p || undefined } : undefined);
 const typeOf = (t) => TYPE[String(t || '').toLowerCase()] || 'Akademik yayın';
 
 // first: arşiv ilk kez kurulurken geçmiş yıllar da taranır
@@ -114,7 +115,7 @@ export const SOURCES = {
     await google(CORE, ' when:7d', out);
     const at = (st.rot || 0) % MORE.length;
     const part = [...MORE, ...MORE].slice(at, at + PER_RUN);
-    try { await google(part, ' when:30d', out); st.rot = (at + PER_RUN) % MORE.length; } catch { /* sonraki taramada aynı yerden sürer */ }
+    try { await google(part, ' when:30d', out); st.rot = (at + PER_RUN) % MORE.length; st.last = [...CORE, ...part].map(([, q]) => q); } catch { /* sonraki taramada aynı yerden sürer */ }
     return out;
   },
   async 'Bing Haberler'() {
@@ -171,7 +172,7 @@ export const SOURCES = {
         const inv = [];
         for (const [k, at] of Object.entries(w.abstract_inverted_index || {})) for (const i of at) inv[i] = k;
         const title = strip(w.title || '');
-        out.push({ title, url: w.doi || w.primary_location?.landing_page_url || w.id, lang: langOf(w.language, title), trust: true, academic: true, ...loose(w.publication_date), doi: doiOf(w.doi), type: typeOf(w.type), abs: cut(inv.join(' ')),
+        out.push({ title, url: w.doi || w.primary_location?.landing_page_url || w.id, lang: langOf(w.language, title), trust: true, academic: true, ...loose(w.publication_date), doi: doiOf(w.doi), type: typeOf(w.type), abs: cut(inv.join(' ')), bib: bib(w.biblio?.volume, w.biblio?.issue, w.biblio?.first_page && [w.biblio.first_page, w.biblio.last_page].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join('-')), issn: w.primary_location?.source?.issn_l || undefined, pdf: w.best_oa_location?.pdf_url || undefined,
           source: w.primary_location?.source?.display_name || 'Akademik yayın', desc: (w.authorships || []).slice(0, 4).map((a) => a.author?.display_name).filter(Boolean).join(', ') });
       }
       if ((j.results || []).length < 200) break;
@@ -184,7 +185,7 @@ export const SOURCES = {
       const j = await get(`https://api.crossref.org/works?query.bibliographic=${encodeURIComponent(q)}${first ? '' : `&filter=from-index-date:${new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10)}`}&rows=60`, 'json');
       for (const w of j.message?.items || []) {
         const p = (w.published || w.issued)?.['date-parts']?.[0] || [], title = strip(w.title?.[0] || '');
-        out.push({ title, url: w.URL, lang: langOf(w.language, title), exact: false, academic: true, date: ymd(...p), prec: p[2] ? undefined : 'y', doi: doiOf(w.DOI), type: typeOf(w.type), abs: cut(w.abstract),
+        out.push({ title, url: w.URL, lang: langOf(w.language, title), exact: false, academic: true, date: ymd(...p), prec: p[2] ? undefined : 'y', doi: doiOf(w.DOI), type: typeOf(w.type), abs: cut(w.abstract), bib: bib(w.volume, w.issue, w.page), isbn: w.ISBN?.[0], issn: w.ISSN?.[0],
           source: w['container-title']?.[0] || w.publisher || 'Akademik yayın', desc: (w.author || []).slice(0, 4).map((a) => `${a.given || ''} ${a.family || ''}`.trim()).join(', ') });
       }
     }

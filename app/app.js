@@ -1,22 +1,33 @@
 import * as db from './store.js';
 import { xlsx, csv } from './xlsx.js';
 import { seal, dec } from './seal.js';
+import { KOD, GROUP, ASAMA, HAT, chicago } from './kod.js';
 
 const $ = (s) => document.querySelector(s);
 const view = $('#view'), sheet = $('#sheet');
 const COUNTRY = { TR: 'Türkiye', SY: 'Suriye', JO: 'Ürdün', SA: 'Suudi Arabistan' };
 // Haber akışında istasyon ve kitap bölümlerinden daha çok ülke var
 const LAND = { ...COUNTRY, IL: 'İsrail', PS: 'Filistin', LB: 'Lübnan', DE: 'Almanya', GB: 'İngiltere', FR: 'Fransa' };
+// Ders kitabı kaydı açılabilen ülkeler
+const BOOKLAND = { ...COUNTRY, IL: LAND.IL, PS: LAND.PS };
 const TOPIC = { haber: 'Haber', resmi: 'Resmî', akademik: 'Akademik', arsiv: 'Arşiv', egitim: 'Ders kitabı ve eğitim', miras: 'Miras ve restorasyon', hafiza: 'Tarih anlatısı', siyaset: 'Siyaset', bakanlik: 'Bakanlık', fon: 'Fon ve bütçe', turizm: 'Turizm' };
-const STAGE = { plan: 'Plan veya görüşme', anlasma: 'İmzalanan anlaşma', finans: 'Finansman', insaat: 'Başlayan veya biten iş' };
-const HAT = { tarihi: 'Tarihî hat', yeni: 'Yeni koridor' };
 // Yayımlandıktan en az 6 ay sonra bulunanlar
 const isOld = (x) => x.prec === 'yok' || Date.parse(x.found) - Date.parse(x.date) > 180 * 864e5;
 const no = (x) => (x.no ? `HD-${String(x.no).padStart(4, '0')}` : '');
 const dated = (x) => (x.prec === 'yok' ? 'Belirtilmemiş' : x.prec === 'y' ? x.date.slice(0, 4) : fmt(x.date, x.lib ? { dateStyle: 'long' } : { dateStyle: 'long', timeStyle: 'short' }));
 const kind = (x) => x.type || (x.topics.includes('resmi') ? 'Resmî açıklama veya devlet ajansı' : x.lib ? 'Akademik yayın' : 'Basın haberi');
 const trust = (x) => (x.topics.includes('resmi') ? 'Resmî kaynak' : x.topics[0] === 'arsiv' ? 'Kütüphane veya arşiv kaydı' : x.type === 'Ön baskı' ? 'Hakem denetiminden geçmemiş' : x.lib ? 'Akademik dizin kaydı' : 'Basın, başka kaynakla doğrulanmalı');
-const cite = (x) => [x.lib ? x.desc || 'Yazar belirtilmemiş' : x.source, `(${x.prec === 'yok' ? 't.y.' : x.lib ? x.date.slice(0, 4) : fmt(x.date, { dateStyle: 'long' })}).`, `${x.title}.`, x.lib ? `${x.source}.` : '', x.doi ? `https://doi.org/${x.doi}` : x.url].filter(Boolean).join(' ');
+const cite = (x) => chicago(x, x.prec === 'yok' ? 't.y.' : fmt(x.date, { dateStyle: 'long' }));
+const star = (x) => (x.yildiz ? '★'.repeat(x.yildiz) : '');
+const checked = (x) => (x.lib ? (x.abs ? 'Dizin kaydı ve özeti görüldü, tam metin okunmadı' : 'Yalnızca dizin kaydı görüldü') : { okundu: 'Özgün sayfa açıldı, bağımsız doğrulanmadı', gecmiyor: 'Özgün sayfa açıldı, demiryolunun adı alınan metinde bulunamadı', kapali: 'Özgün sayfa açılamadı, yalnızca başlık görüldü. Yayın tarihi arama sonucundan alındı, doğrulanamadı' }[x.v] || 'Özgün sayfa henüz açılmadı. Yayın tarihi arama sonucundan alındı')
+  + (x.also?.length ? `. Aynı haberi ${x.also.length} kaynak daha vermiş, bu bağımsız doğrulama sayılmaz` : '') + (x.tarihDuz ? '. Tarih özgün sayfaya göre düzeltildi' : '');
+const summary = (x) => (x.lang === 'tr' ? x.abs || x.sum || (x.lib ? '' : x.desc) : x.absTr || x.sumTr || (x.lib ? '' : x.descTr)) || '';
+const LANGS = { tr: 'Türkçe', ar: 'Arapça', en: 'İngilizce', he: 'İbranice', de: 'Almanca', fr: 'Fransızca' };
+const kodText = (x) => (x.kod || []).map((k) => KOD[k] || k).join('; ');
+// Aynı temanın öteki ülkelerde kaç kayıtta geçtiği. Sayımdır, yorum değildir.
+function compare(x) {
+  return (x.kod || []).slice(0, 4).map((k) => [KOD[k], ['TR', 'SY', 'JO', 'SA', 'IL', 'PS'].filter((c) => !x.countries.includes(c)).map((c) => [LAND[c], S.feed.filter((y) => y.kod?.includes(k) && y.countries.includes(c)).length]).filter(([, n]) => n)]).filter(([, l]) => l.length).map(([n, l]) => `${n}: ${l.map((i) => i.join(' ')).join(', ')}`).join('. ');
+}
 const MENTION = { evet: 'Adı geçiyor', dolayli: 'Dolaylı', hayir: 'Geçmiyor', '': 'İşaretlenmedi' };
 const TAGS = ['Osmanlı vurgusu', 'Dini boyut', 'Ekonomik amaç', 'İhmal/yoksayma'];
 const standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
@@ -194,10 +205,13 @@ function itemSheet(x) {
   openSheet(x.tr || x.title,
     x.tr && x.tr !== x.title && h('p', { class: 'orig', dir: 'auto', lang: x.lang }, x.title),
     h('div', { class: 'row' }, link(x.url, 'btn', icon('dis'), x.lib ? 'Kaynağı aç' : 'Haberi aç')),
-    (x.absTr || x.abs || (!x.lib && x.desc)) && h('p', { dir: 'auto' }, x.absTr || x.abs || x.descTr || x.desc),
-    h('dl', {}, [['Yazar', x.lib && x.desc], ['Kaynak', x.source], ['Tür', kind(x)], ['Yayın tarihi', dated(x)], ['Bulunma', fmt(x.found, { dateStyle: 'long' })], ['Ülke', place(x)], ['Konu', x.topics.map((t) => TOPIC[t]).join(', ')],
-      ['Hat', HAT[x.hat]], ['Proje aşaması', STAGE[x.stage]], ['Güvenilirlik', trust(x)], ['DOI', x.doi && link(`https://doi.org/${x.doi}`, 'src', x.doi)], ['Kayıt no', no(x)]].filter(([, v]) => v).flatMap(([k, v]) => [h('dt', {}, k), h('dd', {}, v)])),
-    (x.stage || x.hat) && h('p', { class: 'hint' }, 'Hat ve proje aşaması yalnızca başlığa bakılarak yazılır, haberden doğrula.'),
+    summary(x) && h('p', { dir: 'auto' }, summary(x)),
+    x.q?.length && h('section', {}, h('h3', {}, 'Özgün metinden alıntı'), x.q.map((q, i) => [h('blockquote', { dir: 'auto', lang: x.lang }, q), x.qTr?.[i] && x.lang !== 'tr' && h('p', { class: 'hint' }, x.qTr[i])])),
+    h('dl', {}, [['Kayıt no', no(x)], ['Ülke', place(x)], ['Yayın tarihi', dated(x)], ['Tespit tarihi', fmt(x.found, { dateStyle: 'long' })], ['Yazar', x.lib ? x.desc : x.au], ['Yayın dili', LANGS[x.lang]], ['Kategori', x.kat], ['Kaynak türü', kind(x)], ['Yayın yeri', x.source],
+      ['DOI', x.doi && link(`https://doi.org/${x.doi}`, 'src', x.doi)], ['ISBN', x.isbn], ['ISSN', x.issn], ['Tam metin', x.pdf && link(x.pdf, 'src', 'PDF')], ['Sayfa', x.bib?.p], ['Hat', HAT[x.hat]], ['Proje aşaması', x.stage14 && `${x.stage14}/14, ${ASAMA[x.stage14]}`],
+      ['Önem', x.yildiz && `${star(x)} ${x.neden}`], ['Analiz kodları', kodText(x)], ['Karşılaştırma', compare(x)], ['Doğrulama', checked(x)], ['Kaynak niteliği', trust(x)], ['Önceki kayıtlar', x.rel?.length && x.rel.map((n) => { const y = S.feed.find((i) => i.no === n); return y && btn(`${no(y)} ${y.tr || y.title}`, () => itemSheet(y), 'txt left'); })]].filter(([, v]) => v).flatMap(([k, v]) => [h('dt', {}, k), h('dd', {}, v)])),
+    h('h3', {}, 'Künye (Chicago 17)'), h('p', { class: 'hint', dir: 'auto' }, cite(x)),
+    h('p', { class: 'hint' }, 'Kategori, kod, aşama ve önem sözcüklere bakılarak otomatik verilir. Karşılaştırma aynı kodun öteki ülkelerde kaç kayıtta geçtiğini sayar. Tezde kullanmadan önce kaynağı oku.'),
     h('div', { class: 'row' }, btn('Not ekle', () => noteSheet({ ref: { t: 'haber', id: x.id, title: x.tr || x.title, url: x.url } }), 'btn quiet', 'not'),
       btn('Künyeyi kopyala', async () => { try { await navigator.clipboard.writeText(cite(x)); toast('Künye kopyalandı'); } catch { toast('Kopyalanamadı'); } }, 'btn quiet'),
       btn('Paylaş', async () => { try { if (navigator.share) await navigator.share({ title: x.tr || x.title, url: x.url }); else { await navigator.clipboard.writeText(x.url); toast('Link kopyalandı'); } } catch { /* vazgeçildi */ } }, 'btn quiet', 'paylas')),
@@ -215,21 +229,36 @@ function logRow(n) {
   const body = [h('span', { class: 'meta' }, fmt(n.t, { timeStyle: 'short' })), h('span', { class: 'ttl' }, n.title), h('span', { class: 'meta' }, n.body)];
   if (x) return h('li', { class: 'log', 'data-c': x.countries[0] || '' }, link(x.url, 'item', body), btn('Ayrıntı', () => itemSheet(x), 'txt'));
   const old = n.kind === 'eski', rep = n.kind === 'rapor';
-  return h('li', { 'data-c': '' }, h('button', { type: 'button', class: 'item', disabled: !old && !rep, onclick: () => { if (rep) { S.tab = 'rapor'; S.f.r = dayKey(n.t) === dayKey(Date.now()) ? '0' : dayKey(n.t) === dayKey(Date.now() - 864e5) ? '1' : '7'; return render(); } Object.assign(S.f, { seg: 'haber', t: 'eski', c: '', fq: '', n: 40 }); render(true); } }, body));
+  return h('li', { 'data-c': '' }, h('button', { type: 'button', class: 'item', disabled: !old && !rep, onclick: () => { if (rep) { S.tab = 'rapor'; S.f.r = dayKey(n.t) === dayKey(Date.now()) ? '0' : dayKey(n.t) === dayKey(Date.now() - 864e5) ? '1' : '7'; return render(); } Object.assign(S.f, { seg: 'haber', t: 'eski', c: '', k: '', fq: '', n: 40 }); render(true); } }, body));
 }
 // ---------- günlük rapor ----------
 // Her kayıt yalnızca bir başlıkta görünür, ilk uyan başlık alınır
+const book = (x) => ['Ders kitabı', 'Öğretim programı'].includes(x.kat) || x.kod?.includes('F3');
 const PARTS = [
-  ['Arşiv belgeleri', (x) => x.topics[0] === 'arsiv'],
+  ['Ders kitapları ve müfredat', book],
   ['İlk kez tespit edilen eski kaynaklar', isOld],
-  ['Ders kitapları ve müfredat', (x) => x.topics.includes('egitim')],
-  ['İsrail ve Filistin gelişmeleri', (x) => !x.lib && x.countries.some((c) => c === 'IL' || c === 'PS')],
   ['Yeni akademik yayınlar', (x) => x.lib],
-  ['Resmî açıklamalar', (x) => x.topics.includes('resmi')],
-  ['Kültürel miras ve restorasyon', (x) => x.topics.includes('miras')],
+  ['İsrail ve Filistin bulguları', (x) => x.countries.some((c) => c === 'IL' || c === 'PS') && !x.countries.some((c) => COUNTRY[c])],
+  ['Resmî belgeler ve açıklamalar', (x) => x.topics.includes('resmi')],
+  ['Kültürel miras, restorasyon ve müzeler', (x) => ['Restorasyon', 'Kültürel miras', 'UNESCO', 'Müze ve sergi'].includes(x.kat)],
   ['Yeni gelişmeler', () => true],
 ];
-const ORDER = ['Yeni gelişmeler', 'Resmî açıklamalar', 'Yeni akademik yayınlar', 'Ders kitapları ve müfredat', 'Kültürel miras ve restorasyon', 'İsrail ve Filistin gelişmeleri', 'İlk kez tespit edilen eski kaynaklar', 'Arşiv belgeleri'];
+const ORDER = ['Yeni gelişmeler', 'Yeni akademik yayınlar', 'İlk kez tespit edilen eski kaynaklar', 'Resmî belgeler ve açıklamalar', 'Ders kitapları ve müfredat', 'Kültürel miras, restorasyon ve müzeler', 'İsrail ve Filistin bulguları'];
+const has = (...k) => (x) => x.kod?.some((c) => k.includes(c) || k.includes(c[0]));
+const DIMS = [
+  ['Resmî tarih anlatımı', (x) => x.topics.includes('resmi') && has('A', 'B', 'C', 'F')(x)], ['Ders kitapları', book], ['Osmanlı mirası', has('E1', 'H3', 'B2', 'B5')], ['Dinî anlatım', has('A')], ['Ulusal kimlik', has('F1', 'F10', 'B8', 'B10', 'B11', 'E2')], ['Kültürel miras', has('E')],
+  ['Restorasyon', has('E10')], ['Müzecilik', has('E9', 'H8')], ['Güncel projeler', (x) => x.stage14], ['Akademik yayınlar', (x) => x.topics[0] === 'akademik'],
+];
+const SIX = { TR: 'TR', SY: 'SY', JO: 'ÜR', SA: 'SA', IL: 'İS', PS: 'FL' };
+function compareTable(list) {
+  const cell = (c, f) => { const all = S.feed.filter((x) => x.countries.includes(c) && f(x)).length, n = list.filter((x) => x.countries.includes(c) && f(x)).length; return h('td', {}, all || '–', n > 0 && h('small', {}, `+${n}`)); };
+  return h('section', {}, h('h2', { class: 'day' }, 'Ülkeler arası karşılaştırma'), h('table', { class: 'sum cmp' },
+    h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Boyut'), Object.entries(SIX).map(([c, n]) => h('th', { scope: 'col', 'aria-label': LAND[c] }, n)))),
+    h('tbody', {}, DIMS.map(([n, f]) => h('tr', {}, h('th', { scope: 'row' }, n), Object.keys(SIX).map((c) => cell(c, f)))),
+      S.books.length > 0 && h('tr', {}, h('th', { scope: 'row' }, 'Senin ders kitabı kayıtların'), Object.keys(SIX).map((c) => { const l = S.books.filter((b) => b.country === c); return h('td', {}, l.length ? `${l.filter((b) => b.mention === 'evet' || b.mention === 'dolayli').length}/${l.length}` : '–'); })))),
+    h('p', { class: 'hint' }, 'ÜR Ürdün, İS İsrail, FL Filistin. Büyük sayı bütün arşivdeki, artı işaretli sayı bu dönemdeki kayıtlardır. Son satır demiryolunun geçtiği kitapları ve toplamı gösterir. Bunlar kayıt sayılarıdır, az kayıtlı ülke için genelleme yapma.'));
+}
+const FUTURE = /(başlayacak|açılacak|tamamlanacak|imzalanacak|kurulacak|yapılacak|bağlanacak|planlanıyor|planlıyor|bekleniyor|hedefleniyor|hedefliyor|20(2[6-9]|3\d) (yılı |yılının )?sonu)/i;
 const CLOSED = 'Scopus, Web of Science, JSTOR, ProQuest, YÖK Tez, İSAM, RAMBI, Dar Almandumah, Al Manhal, e-Marefa, İsrail Millî Kütüphanesi, Gallica, Katar Dijital Kütüphanesi';
 const SPAN = { 0: 'Bugün', 1: 'Dün', 7: 'Son 7 gün', 30: 'Son 30 gün' };
 function viewRapor() {
@@ -237,26 +266,37 @@ function viewRapor() {
   const list = S.feed.filter((x) => (ranged ? x.prec !== 'yok' && Date.now() - Date.parse(x.date) < r * 864e5 : dayKey(x.found) === day));
   const by = {};
   for (const x of list) (by[PARTS.find(([, t]) => t(x))[0]] ||= []).push(x);
-  const row = (x) => h('li', { 'data-c': x.countries[0] || '' }, h('button', { type: 'button', class: 'item', onclick: () => itemSheet(x) }, h('span', { class: 'meta' }, h('b', {}, place(x)), STAGE[x.stage] ? ` ${STAGE[x.stage]}` : ''), h('span', { class: 'ttl' }, x.tr || x.title), x.tr && x.tr !== x.title && h('span', { class: 'meta', dir: 'auto', lang: x.lang }, x.title), h('span', { class: 'meta' }, h('bdi', {}, x.source), `, ${x.prec ? dated(x) : fmt(x.date, { day: 'numeric', month: 'long', year: 'numeric' })}`)));
+  const row = (x) => h('li', { 'data-c': x.countries[0] || '' }, h('button', { type: 'button', class: 'item', onclick: () => itemSheet(x) }, h('span', { class: 'meta' }, h('b', {}, place(x)), ` ${x.kat || ''} `, x.yildiz && h('span', { class: 'stars', role: 'img', 'aria-label': `Önem ${x.yildiz} / 5` }, star(x))), h('span', { class: 'ttl' }, x.tr || x.title), x.tr && x.tr !== x.title && h('span', { class: 'meta', dir: 'auto', lang: x.lang }, x.title), x.stage14 && h('span', { class: 'meta' }, `Aşama ${x.stage14}/14: ${ASAMA[x.stage14]}`), h('span', { class: 'meta' }, h('bdi', {}, x.source), `, ${x.prec ? dated(x) : fmt(x.date, { day: 'numeric', month: 'long', year: 'numeric' })}`)));
   const part = (n) => {
-    const all = by[n], ol = h('ol', { class: 'line' }, all.slice(0, 8).map(row)), sec = h('section', {}, h('h2', { class: 'day' }, `${n} (${all.length})`), ol);
+    const all = by[n].sort((a, b) => (b.yildiz || 0) - (a.yildiz || 0)), ol = h('ol', { class: 'line' }, all.slice(0, 8).map(row)), sec = h('section', {}, h('h2', { class: 'day' }, `${n} (${all.length})`), ol);
     if (all.length > 8) { let at = 8; const more = btn(`${all.length - 8} kayıt daha`, () => { ol.append(...all.slice(at, at += 50).map(row)); if (at >= all.length) more.remove(); else more.textContent = `${all.length - at} kayıt daha`; }, 'btn quiet wide'); sec.append(more); }
     return sec;
   };
   const land = Object.entries(LAND).map(([c, n]) => [n, list.filter((x) => x.countries.includes(c)).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
+  const kods = Object.entries(list.flatMap((x) => x.kod || []).reduce((a, k) => ({ ...a, [k]: (a[k] || 0) + 1 }), {})).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const top = list.filter((x) => x.yildiz >= 4).sort((a, b) => b.yildiz - a.yildiz || b.date.localeCompare(a.date)).slice(0, 5);
+  const next = S.feed.filter((x) => !x.lib && Date.now() - Date.parse(x.date) < 30 * 864e5 && FUTURE.test(`${x.tr || x.title} ${x.lang === 'tr' ? x.sum || '' : x.sumTr || ''}`)).slice(0, 8);
+  const news = list.filter((x) => !x.lib), seen = (v) => news.filter((x) => v.includes(x.v)).length;
   const down = Object.entries(S.status?.health || {}).filter(([, v]) => !v.ok).map(([k]) => k);
   return h('div', { class: 'wrap top' }, h('h1', {}, 'Günlük rapor'), h('p', { class: 'lead' }, fmt(Date.now(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })), chips(SPAN, r, (k) => { S.f.r = k; render(true); }, 'Dönem'),
     h('div', { class: 'bar' }, h('p', { class: 'hint' }, ranged ? `Bu dönemde yayımlanan ${list.length} kayıt` : `${dayName(Date.now() - (r === '1' ? 864e5 : 0))} bulunan ${list.length} kayıt`), list.length > 0 && btn('Excel olarak al', () => exportFeed(list), 'txt')),
-    land.length > 0 && h('p', { class: 'lead' }, land.map(([n, c]) => `${n} ${c}`).join(', ')),
+    list.length > 0 && h('section', { class: 'card' }, h('h2', {}, 'Kısa özet'), h('p', {}, `${ORDER.filter((n) => by[n]).map((n) => `${n}: ${by[n].length}`).join('. ')}.`), land.length > 0 && h('p', {}, `Ülkeler: ${land.map((l) => l.join(' ')).join(', ')}.`), kods.length > 0 && h('p', {}, `En sık temalar: ${kods.map(([k, n]) => `${KOD[k]} ${n}`).join(', ')}.`), top.length > 0 && h('p', {}, 'Öne çıkanlar:'), top.length > 0 && h('ul', { class: 'plain' }, top.slice(0, 3).map((x) => h('li', {}, x.tr || x.title)))),
     list.length ? ORDER.filter((n) => by[n]).map(part) : h('p', { class: 'empty' }, r === '0' ? 'Bugün henüz yeni bulgu yok.' : 'Bu dönemde bulgu yok.'),
-    h('section', {}, h('h2', { class: 'day' }, 'Kaynakların durumu'), h('p', {}, !S.status ? 'Tarama bilgisi henüz yüklenmedi.' : down.length ? `Son taramada yanıt vermeyen: ${down.join(', ')}.` : 'Son taramada sorulan bütün kaynaklar yanıt verdi.'),
-      h('p', { class: 'hint' }, `Taranamayanlar: ${CLOSED}.`)));
+    compareTable(list),
+    top.length > 0 && h('section', {}, h('h2', { class: 'day' }, 'Araştırma açısından en önemli kaynaklar'), h('ol', { class: 'line' }, top.map((x) => h('li', { 'data-c': x.countries[0] || '' }, h('button', { type: 'button', class: 'item', onclick: () => itemSheet(x) }, h('span', { class: 'ttl' }, x.tr || x.title), h('span', { class: 'meta' }, `${star(x)} ${x.neden}`)))))),
+    next.length > 0 && h('section', {}, h('h2', { class: 'day' }, 'Takip edilmesi gereken gelişmeler'), h('p', { class: 'hint' }, 'Son 30 günün haberlerinde ileri tarih veya plan bildirenler.'), h('ul', { class: 'books' }, next.map((x) => h('li', {}, h('button', { type: 'button', class: 'item', onclick: () => itemSheet(x) }, h('span', { class: 'ttl' }, x.tr || x.title), h('span', { class: 'meta' }, h('bdi', {}, x.source), `, ${fmt(x.date, { day: 'numeric', month: 'long' })}`)))))),
+    h('section', {}, h('h2', { class: 'day' }, 'Taranan kaynaklar ve sorgular'), h('p', {}, !S.status ? 'Tarama bilgisi henüz yüklenmedi.' : `${Object.keys(S.status.health).join(', ')}.`), S.status && h('p', {}, down.length ? `Son taramada yanıt vermeyen: ${down.join(', ')}.` : 'Son taramada sorulan bütün kaynaklar yanıt verdi.'),
+      S.status?.queries?.length > 0 && h('details', {}, h('summary', {}, `Son taramanın ${S.status.queries.length} arama sorgusu`), h('ul', { class: 'plain' }, S.status.queries.map((q) => h('li', { dir: 'auto' }, q))))),
+    h('section', {}, h('h2', { class: 'day' }, 'Erişim ve doğrulama sınırlılıkları'), news.length > 0 && h('p', {}, `Bu dönemdeki ${news.length} haberden ${seen(['okundu', 'gecmiyor'])} tanesinin özgün sayfası açıldı, ${seen(['kapali'])} tanesi açılamadı, ${news.length - seen(['okundu', 'gecmiyor', 'kapali'])} tanesi sırada. Akademik yayınların tam metni okunmadı, dizin kaydı ve özeti alındı.`),
+      h('p', {}, `Taranamayan veri tabanları: ${CLOSED}.`), h('p', { class: 'hint' }, 'Kategori, kod, aşama ve yıldızlar sözcüklere bakılarak otomatik verilir. Yıldız güvenilirliği değil, araştırma konusuyla ilgiyi gösterir.')));
 }
 async function viewAkis() {
   const f = S.f, st = standalone || !ios ? await pushState() : 'yok';
-  const list = S.feed.filter((x) => (!f.c || x.countries.includes(f.c)) && (!f.t || (f.t === 'eski' ? isOld(x) : x.topics.includes(f.t))));
+  const list = S.feed.filter((x) => (!f.c || x.countries.includes(f.c)) && (!f.k || x.kod?.includes(f.k)) && (!f.t || (f.t === 'eski' ? isOld(x) : x.topics.includes(f.t))));
   const head = h('header', { class: 'hero' }, h('div', { class: 'bar' }, h('h1', {}, 'Hicaz Demiryolu'), h('button', { type: 'button', class: 'round', 'aria-label': 'Ayarlar', onclick: settings }, icon('ayar'))), loco(), h('p', { class: 'scan' }, S.status ? `Son tarama ${dayName(S.status.t).toLocaleLowerCase('tr')} ${fmt(S.status.t, { timeStyle: 'short' })}` : 'Haberler internet bağlantısıyla yüklenir'));
   const seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Görünüm' }, [['haber', 'Gelişmeler'], ['bildirim', 'Bildirimler']].map(([k, v]) => h('button', { type: 'button', 'aria-pressed': String(f.seg === k), onclick: () => { f.seg = k; render(true); } }, v)));
+  const theme = h('select', { 'aria-label': 'Analiz kodu' }, h('option', { value: '' }, 'Bütün analiz kodları'), Object.entries(GROUP).map(([g, n]) => h('optgroup', { label: n }, Object.entries(KOD).filter(([k]) => k[0] === g).map(([k, t]) => h('option', { value: k }, `${t} (${S.feed.filter((x) => x.kod?.includes(k)).length})`)))));
+  theme.value = f.k || ''; theme.addEventListener('change', () => { f.k = theme.value; f.n = 40; render(true); });
   const find = h('input', { type: 'search', placeholder: 'Başlık, yazar veya özette ara', 'aria-label': 'Kayıtlarda ara', value: f.fq || '' });
   const results = h('div', {}), low = (s) => (s || '').toLocaleLowerCase('tr');
   const draw = () => {
@@ -269,16 +309,21 @@ async function viewAkis() {
   draw();
   const body = f.seg === 'bildirim'
     ? (S.log.length ? days(S.log.slice(0, f.n), 't', logRow) : h('p', { class: 'empty' }, 'Henüz bildirim yok. Gelen her bildirim burada saklanır.'))
-    : [chips({ '': 'Tümü', ...LAND }, f.c, (k) => { f.c = k; f.n = 40; render(true); }, 'Ülke'), chips({ '': 'Tüm konular', ...TOPIC, eski: 'Sonradan bulunan eski kaynaklar' }, f.t, (k) => { f.t = k; f.n = 40; render(true); }, 'Konu'), find,
+    : [chips({ '': 'Tümü', ...LAND }, f.c, (k) => { f.c = k; f.n = 40; render(true); }, 'Ülke'), chips({ '': 'Tüm konular', ...TOPIC, eski: 'Sonradan bulunan eski kaynaklar' }, f.t, (k) => { f.t = k; f.n = 40; render(true); }, 'Konu'), theme, find,
       results];
   return [head, h('div', { class: 'wrap' }, pushCard(st), factCard(), seg, body, f.seg === 'bildirim' && S.log.length > f.n && btn('Daha eskileri göster', () => { f.n += 60; render(true); }, 'btn quiet wide'))];
 }
 
-// Akıştaki kayıtların tam künyeli listesi. Olay tarihi, önem ve karşılaştırma sütunları elle doldurulmak üzere boştur.
+// Akıştaki kayıtların tam künyeli listesi. Olay tarihi ve araştırmacı sütunları elle doldurulmak üzere boştur.
 function exportFeed(list) {
-  const rows = [['Kayıt no', 'Özgün başlık', 'Türkçe başlık', 'Ülke', 'Yayın tarihi', 'Olay tarihi', 'Yazar veya kurum', 'Kaynak', 'Kaynak türü', 'Bağlantı', 'DOI', 'Türkçe özet', 'Konu', 'Hat (otomatik)', 'Proje aşaması (otomatik)', 'Güvenilirlik', 'Künye', 'Bulunma tarihi', 'Araştırma açısından önemi', 'Ülkeler arası karşılaştırmaya katkısı', 'Sayfa ve alıntı'],
-    ...list.map((x) => [no(x), x.title, x.tr || (x.lang === 'tr' ? x.title : ''), place(x), x.prec === 'yok' ? '' : x.prec === 'y' ? x.date.slice(0, 4) : dayKey(x.date), '', x.lib ? x.desc : x.source, x.source, kind(x), x.url, x.doi || '', x.absTr || (x.lang === 'tr' ? x.abs : '') || (x.lib ? '' : x.descTr || (x.lang === 'tr' ? x.desc : '')) || '', x.topics.map((t) => TOPIC[t]).join('; '), HAT[x.hat] || '', STAGE[x.stage] || '', trust(x), cite(x), dayKey(x.found), '', '', ''])];
-  share(xlsx(rows, [10, 50, 50, 20, 13, 13, 28, 26, 22, 40, 26, 70, 26, 14, 20, 24, 60, 13, 34, 34, 34]), `hicaz-arsiv-${new Date().toISOString().slice(0, 10)}.xlsx`);
+  const col = [
+    ['Kayıt no', 10, no], ['Özgün başlık', 50, (x) => x.title], ['Türkçe başlık', 50, (x) => x.tr || (x.lang === 'tr' ? x.title : '')], ['Ülke', 20, place], ['Yayın tarihi', 13, (x) => (x.prec === 'yok' ? '' : x.prec === 'y' ? x.date.slice(0, 4) : dayKey(x.date))], ['Olay tarihi', 13, () => ''], ['Tespit tarihi', 13, (x) => dayKey(x.found)],
+    ['Yazar', 28, (x) => (x.lib ? x.desc : x.au)], ['Yayın dili', 11, (x) => LANGS[x.lang]], ['Kategori', 22, (x) => x.kat], ['Kaynak türü', 22, kind], ['Yayın yeri / kurum', 28, (x) => x.source], ['Bağlantı', 40, (x) => x.url], ['DOI', 26, (x) => x.doi], ['ISBN / ISSN', 18, (x) => [x.isbn, x.issn].filter(Boolean).join('; ')], ['Tam metin / PDF', 30, (x) => x.pdf], ['Sayfa', 10, (x) => x.bib?.p],
+    ['İçerik özeti', 70, summary], ['Özgün metinden alıntı', 60, (x) => x.q?.join('\n')], ['Alıntının çevirisi (otomatik)', 60, (x) => (x.lang === 'tr' ? '' : x.qTr?.join('\n'))], ['Önem derecesi', 12, star], ['Derecenin gerekçesi', 40, (x) => x.neden], ['Analiz kodları', 44, kodText], ['Hat (otomatik)', 24, (x) => HAT[x.hat]], ['Proje aşaması (otomatik)', 26, (x) => (x.stage14 ? `${x.stage14}. ${ASAMA[x.stage14]}` : '')],
+    ['Aynı kodun öteki ülkelerdeki kayıt sayısı', 50, compare], ['Doğrulama durumu', 44, checked], ['Kaynak niteliği', 24, trust], ['Önceki kayıtlarla ilişkisi', 20, (x) => (x.rel || []).map((n) => no({ no: n })).join('; ')], ['Chicago 17 künyesi', 60, cite], ['Araştırma açısından önemi (araştırmacı)', 40, () => ''], ['Karşılaştırmaya katkısı (araştırmacı)', 40, () => ''],
+  ];
+  const rows = [col.map((c) => c[0]), ...list.map((x) => col.map((c) => c[2](x) ?? ''))];
+  share(xlsx(rows, col.map((c) => c[1])), `hicaz-arsiv-${new Date().toISOString().slice(0, 10)}.xlsx`);
 }
 // Uygulamanın kendisinin tarayamadığı siteler için hazır Google aramaları
 const HAND = [
@@ -346,7 +391,7 @@ function stationSheet(s) {
 
 // ---------- ders kitapları ----------
 const bookName = (b) => [`${b.grade}. sınıf`, b.course, b.term].filter(Boolean).join(', ');
-const cmpBook = (a, b) => Object.keys(COUNTRY).indexOf(a.country) - Object.keys(COUNTRY).indexOf(b.country) || a.grade - b.grade || a.course.localeCompare(b.course, 'tr') || (a.term || '').localeCompare(b.term || '');
+const cmpBook = (a, b) => Object.keys(BOOKLAND).indexOf(a.country) - Object.keys(BOOKLAND).indexOf(b.country) || a.grade - b.grade || a.course.localeCompare(b.course, 'tr') || (a.term || '').localeCompare(b.term || '');
 const allTags = () => [...new Set([...TAGS, ...S.books.flatMap((b) => b.tags)])];
 function viewKitap() {
   const f = S.f;
@@ -357,20 +402,23 @@ function viewKitap() {
   }
   const list = S.books.filter((b) => (!f.bc || b.country === f.bc) && (f.bm === '*' || b.mention === f.bm) && (!f.q || lower(Object.values(b).flat().join(' ')).includes(lower(f.q)))).sort(cmpBook);
   const rows = h('div', {});
-  const drawRows = (l) => rows.replaceChildren(h('p', { class: 'hint' }, `${l.length} kayıt`), h('ul', { class: 'books' }, l.map((b) => h('li', {}, h('button', { type: 'button', class: 'item', onclick: () => bookSheet(b) }, h('span', { class: 'ttl' }, bookName(b)), h('span', { class: 'meta' }, [COUNTRY[b.country], b.era, b.year].filter(Boolean).join(', ')), h('span', { class: 'marks' }, h('span', { class: 'mark', 'data-m': b.mention || 'yok' }, MENTION[b.mention]), b.pages && h('span', {}, `s. ${b.pages}`), b.tags.map((t) => h('span', { class: 'tag' }, t))))))));
+  const drawRows = (l) => rows.replaceChildren(h('p', { class: 'hint' }, `${l.length} kayıt`), h('ul', { class: 'books' }, l.map((b) => h('li', {}, h('button', { type: 'button', class: 'item', onclick: () => bookSheet(b) }, h('span', { class: 'ttl' }, bookName(b)), h('span', { class: 'meta' }, [BOOKLAND[b.country], b.era, b.year].filter(Boolean).join(', ')), h('span', { class: 'marks' }, h('span', { class: 'mark', 'data-m': b.mention || 'yok' }, MENTION[b.mention]), b.pages && h('span', {}, `s. ${b.pages}`), b.tags.map((t) => h('span', { class: 'tag' }, t))))))));
   drawRows(list);
   const q = h('input', { type: 'search', placeholder: 'Ders, alıntı veya notlarda ara', 'aria-label': 'Ara', value: f.q });
   q.addEventListener('input', () => { f.q = q.value; drawRows(S.books.filter((b) => (!f.bc || b.country === f.bc) && (f.bm === '*' || b.mention === f.bm) && lower(Object.values(b).flat().join(' ')).includes(lower(f.q))).sort(cmpBook)); });
-  const sum = h('table', { class: 'sum' }, h('thead', {}, h('tr', {}, ['Ülke', 'Kitap', 'Geçiyor', 'Dolaylı', 'Geçmiyor', 'Boş'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', {}, Object.entries(COUNTRY).map(([c, n]) => { const b = S.books.filter((x) => x.country === c), k = (m) => b.filter((x) => x.mention === m).length; return h('tr', {}, h('th', { scope: 'row' }, n), [b.length, k('evet'), k('dolayli'), k('hayir'), k('')].map((v) => h('td', {}, String(v)))); })));
+  const sum = h('table', { class: 'sum' }, h('thead', {}, h('tr', {}, ['Ülke', 'Kitap', 'Geçiyor', 'Dolaylı', 'Geçmiyor', 'Boş'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', {}, Object.entries(BOOKLAND).filter(([c]) => COUNTRY[c] || S.books.some((b) => b.country === c)).map(([c, n]) => { const b = S.books.filter((x) => x.country === c), k = (m) => b.filter((x) => x.mention === m).length; return h('tr', {}, h('th', { scope: 'row' }, n), [b.length, k('evet'), k('dolayli'), k('hayir'), k('')].map((v) => h('td', {}, String(v)))); })));
   return h('div', { class: 'wrap top' }, h('div', { class: 'bar' }, h('h1', {}, 'Ders kitapları'), h('button', { type: 'button', class: 'round', 'aria-label': 'Kitap ekle', onclick: () => bookSheet() }, icon('arti'))), sum,
     h('div', { class: 'row' }, btn('Excel indir', () => exportBooks('xlsx'), 'btn', 'paylas'), btn('CSV indir', () => exportBooks('csv'), 'btn quiet')), q,
-    chips({ '': 'Tüm ülkeler', ...COUNTRY }, f.bc, (k) => { f.bc = k; render(true); }, 'Ülke'), chips({ '*': 'Tümü', evet: 'Adı geçiyor', dolayli: 'Dolaylı', hayir: 'Geçmiyor', '': 'İşaretlenmedi' }, f.bm, (k) => { f.bm = k; render(true); }, 'Hicaz Demiryolu'), rows);
+    chips({ '': 'Tüm ülkeler', ...BOOKLAND }, f.bc, (k) => { f.bc = k; render(true); }, 'Ülke'), chips({ '*': 'Tümü', evet: 'Adı geçiyor', dolayli: 'Dolaylı', hayir: 'Geçmiyor', '': 'İşaretlenmedi' }, f.bm, (k) => { f.bm = k; render(true); }, 'Hicaz Demiryolu'), rows);
 }
+// Ders kitabı talimatındaki ek alanlar. Özgün anlatım ile araştırmacının yorumu ayrı alanlardadır.
+const EXTRA = [['ozgun', 'Kitabın özgün adı'], ['kademe', 'Eğitim kademesi'], ['yayinevi', 'Yayınevi'], ['onay', 'Onaylayan resmî kurum'], ['unite', 'Ünite adı'], ['konu', 'Konu başlığı'], ['ceviri', 'Alıntının Türkçe çevirisi', 4], ['harita', 'Kullanılan haritalar', 2], ['foto', 'Kullanılan fotoğraflar', 2], ['gorsel', 'Görsel açıklamaları', 2], ['soru', 'Öğrenciye yöneltilen sorular', 3], ['kazanim', 'Öğrenme kazanımları', 3],
+  ['amac', 'İnşa amaçları nasıl açıklanıyor', 3], ['abdulhamid', 'II. Abdülhamid nasıl temsil ediliyor', 3], ['osmanli', 'Osmanlı Devleti nasıl temsil ediliyor', 3], ['isyan', 'Arap İsyanı nasıl temsil ediliyor', 3], ['miras', 'Kültürel miras vurgusu', 3], ['karsi', 'Diğer ülkelerin kitaplarıyla benzerlik ve farklar', 4]];
 function bookSheet(b) {
   const isNew = !b; b = structuredClone(b || { id: 'y-' + db.uid(), country: S.f.bc || 'TR', grade: 1, course: '', year: '', term: '', era: '', status: 'İncelendi', mention: '', pages: '', quote: '', note: '', source: '', tags: [] });
   const F = {}, field = (k, label, el) => { F[k] = el; el.id = 'f-' + k; return h('div', { class: 'field' }, h('label', { for: el.id }, label), el); };
   const inp = (k, a = {}) => h('input', { type: 'text', value: b[k] ?? '', ...a }), area = (k, r) => h('textarea', { rows: r, value: b[k] || '' });
-  const sel = (k, o) => { const s = h('select', {}, Object.entries(o).map(([v, t]) => h('option', { value: v }, t))); s.value = b[k]; return s; };
+  const sel = (k, o) => { const s = h('select', {}, Object.entries(o).map(([v, t]) => h('option', { value: v }, t))); s.value = b[k] ?? ''; return s; };
   const tagBox = h('div', { class: 'chips wrapit', role: 'group', 'aria-label': 'Etiketler' });
   const drawTags = () => tagBox.replaceChildren(...[...new Set([...allTags(), ...b.tags])].map((t) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(b.tags.includes(t)), onclick: () => { b.tags = b.tags.includes(t) ? b.tags.filter((x) => x !== t) : [...b.tags, t]; drawTags(); } }, t)));
   drawTags();
@@ -379,27 +427,28 @@ function bookSheet(b) {
   const links = (b.source.match(/https?:\/\/[^\s)]+/g) || []).filter((u, i, a) => a.indexOf(u) === i);
   openSheet(isNew ? 'Yeni kitap' : bookName(b),
     links.length > 0 && h('div', { class: 'row' }, links.map((u, i) => link(u, 'btn quiet', icon('dis'), links.length > 1 ? `Kaynak ${i + 1}` : 'Kaynağı aç'))),
-    h('div', { class: 'two' }, field('country', 'Ülke', sel('country', COUNTRY)), field('grade', 'Sınıf', sel('grade', Object.fromEntries(Array.from({ length: 12 }, (_, i) => [i + 1, `${i + 1}. sınıf`]))))),
+    h('div', { class: 'two' }, field('country', 'Ülke', sel('country', BOOKLAND)), field('grade', 'Sınıf', sel('grade', Object.fromEntries(Array.from({ length: 12 }, (_, i) => [i + 1, `${i + 1}. sınıf`]))))),
     field('course', 'Ders / kitap türü', inp('course')),
     h('div', { class: 'two' }, field('year', 'Baskı yılı', inp('year')), field('term', 'Dönem / cilt', inp('term'))),
     h('div', { class: 'two' }, field('era', 'Yönetim dönemi (Suriye)', sel('era', { '': 'Yok', 'Esed dönemi': 'Esed dönemi', 'Şara dönemi': 'Şara dönemi' })), field('status', 'İnceleme durumu', sel('status', { İncelendi: 'İncelendi', İncelenmedi: 'İncelenmedi' }))),
     h('div', { class: 'two' }, field('mention', 'Hicaz Demiryolu', sel('mention', MENTION)), field('pages', 'Sayfa', inp('pages'))),
     field('quote', 'Metin alıntısı / ilgili ifade', area('quote', 7)), field('note', 'Kişisel değerlendirme', area('note', 5)),
+    h('details', {}, h('summary', {}, 'Ayrıntılı inceleme'), field('tam', 'Kitabın tamamı kontrol edildi mi', sel('tam', { '': 'Belirtilmedi', Evet: 'Evet', Hayır: 'Hayır' })), EXTRA.map(([k, n, r]) => field(k, n, r ? area(k, r) : inp(k)))),
     h('h3', {}, 'Etiketler'), tagBox, h('div', { class: 'row nowrap' }, nt, btn('Ekle', addTag, 'btn quiet')),
     field('source', 'Kaynak linki', inp('source')),
     h('div', { class: 'row end' }, btn('Kaydet', async () => {
       addTag(); for (const k in F) b[k] = F[k].value.trim(); b.grade = Number(b.grade);
       if (!b.course) { toast('Ders adını yaz'); F.course.focus(); return; }
-      await db.put('books', b); await db.set('seeded', true); S.books = await db.all('books'); sheet.close(); render(true); toast('Kaydedildi');
+      await db.put('books', b); await db.set('seeded', true); S.books = await db.all('books'); sheet.close(); render(true); toast(b.mention === 'hayir' && b.tam !== 'Evet' ? 'Kaydedildi. "Geçmiyor" sonucu için kitabın tamamını kontrol et.' : 'Kaydedildi');
     }), !isNew && btn('Sil', () => ask('Bu kayıt silinsin mi?', 'Kaydı sil', async () => { await db.del('books', b.id); S.books = await db.all('books'); render(true); }), 'btn quiet danger')));
 }
 export function bookRows(books) {
   const tags = [...new Set(books.flatMap((b) => b.tags))].sort((a, b) => a.localeCompare(b, 'tr')), seen = {};
-  return [['Belge Grubu', 'Belge Adı', 'Ülke', 'Sınıf', 'Ders / Kitap Türü', 'Dönem / Cilt', 'Yönetim Dönemi', 'Baskı Yılı', 'İnceleme Durumu', 'Hicaz Demiryolu', 'Sayfa', 'Metin Alıntısı', 'Değerlendirme Notu', 'Etiketler', 'Kaynak', ...tags.map((t) => `Etiket: ${t}`)],
+  return [['Belge Grubu', 'Belge Adı', 'Ülke', 'Sınıf', 'Ders / Kitap Türü', 'Dönem / Cilt', 'Yönetim Dönemi', 'Baskı Yılı', 'İnceleme Durumu', 'Hicaz Demiryolu', 'Sayfa', 'Metin Alıntısı', 'Değerlendirme Notu', 'Etiketler', 'Kaynak', 'Tamamı kontrol edildi', ...EXTRA.map((e) => e[1]), ...tags.map((t) => `Etiket: ${t}`)],
     ...[...books].sort(cmpBook).map((b) => {
-      let name = [COUNTRY[b.country], `${b.grade}. sınıf`, b.course, b.term, b.era, b.year].filter(Boolean).join(' - ');
+      let name = [BOOKLAND[b.country], `${b.grade}. sınıf`, b.course, b.term, b.era, b.year].filter(Boolean).join(' - ');
       seen[name] = (seen[name] || 0) + 1; if (seen[name] > 1) name += ` (${seen[name]})`;
-      return [COUNTRY[b.country], name, COUNTRY[b.country], b.grade, b.course, b.term, b.era, b.year, b.status, MENTION[b.mention], b.pages, b.quote, b.note, b.tags.join('; '), b.source, ...tags.map((t) => (b.tags.includes(t) ? 'Evet' : 'Hayır'))];
+      return [BOOKLAND[b.country], name, BOOKLAND[b.country], b.grade, b.course, b.term, b.era, b.year, b.status, MENTION[b.mention], b.pages, b.quote, b.note, b.tags.join('; '), b.source, b.tam || '', ...EXTRA.map((e) => b[e[0]] || ''), ...tags.map((t) => (b.tags.includes(t) ? 'Evet' : 'Hayır'))];
     })];
 }
 function exportBooks(kind) {
@@ -430,7 +479,7 @@ async function settings() {
     try {
       const d = JSON.parse(await file.files[0].text()); if (d.app !== 'hicaz' || !Array.isArray(d.books) || !Array.isArray(d.notes)) throw 0;
       const str = (v) => (typeof v === 'string' ? v : v == null ? '' : String(v));
-      const books = d.books.filter((b) => b && b.id && COUNTRY[b.country]).map((b) => ({ ...Object.fromEntries(['id', 'country', 'course', 'year', 'term', 'era', 'status', 'mention', 'pages', 'quote', 'note', 'source'].map((k) => [k, str(b[k])])), grade: Number(b.grade) || 1, tags: (b.tags || []).map(str) }));
+      const books = d.books.filter((b) => b && b.id && BOOKLAND[b.country]).map((b) => ({ ...Object.fromEntries(['id', 'country', 'course', 'year', 'term', 'era', 'status', 'mention', 'pages', 'quote', 'note', 'source', 'tam', ...EXTRA.map((e) => e[0])].map((k) => [k, str(b[k])])), grade: Number(b.grade) || 1, tags: (b.tags || []).map(str) }));
       const notes = d.notes.filter((n) => n && n.id).map((n) => ({ id: str(n.id), title: str(n.title), text: str(n.text), t: Number(n.t) || Date.now(), ref: n.ref ? { t: str(n.ref.t), id: str(n.ref.id), title: str(n.ref.title), url: str(n.ref.url) } : null }));
       await db.putAll('books', books); await db.putAll('notes', notes); await db.set('seeded', true);
       S.books = await db.all('books'); S.notes = await db.all('notes'); sheet.close(); render(); toast(`${books.length} kitap ve ${notes.length} not geri yüklendi`);
@@ -461,7 +510,7 @@ async function render(keep) {
 function route(url) {
   const p = new URL(url, location.href).searchParams, x = p.get('h') && S.feed.find((i) => i.id === p.get('h'));
   if (p.get('tab') === 'rapor') { S.tab = 'rapor'; S.f.r = '0'; render(); return true; }
-  if (x || p.get('tab')) { S.tab = 'akis'; if (p.get('tab') === 'bildirim') S.f.seg = 'bildirim'; if (p.get('tab') === 'eski') { S.f.seg = 'haber'; S.f.t = 'eski'; S.f.c = ''; } render().then(() => x && itemSheet(x)); return true; }
+  if (x || p.get('tab')) { S.tab = 'akis'; if (p.get('tab') === 'bildirim') S.f.seg = 'bildirim'; if (p.get('tab') === 'eski') { S.f.seg = 'haber'; S.f.t = 'eski'; S.f.c = ''; S.f.k = ''; } render().then(() => x && itemSheet(x)); return true; }
   return false;
 }
 

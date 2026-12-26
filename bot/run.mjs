@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { SOURCES, translate } from './sources.mjs';
-import { relevant, countries, topics, idOf, similar, official, stage, hat } from './classify.mjs';
+import { relevant, countries, topics, idOf, similar, official } from './classify.mjs';
+import { code, related } from './code.mjs';
+import { readPages } from './read.mjs';
 import { collect, send } from './push.mjs';
 
 const DAY = 864e5;
@@ -15,17 +17,18 @@ export function tag(x) {
   x.countries = countries(x.title, x.lib ? '' : x.desc, x.lib ? '' : x.site ? `https://${x.site}` : x.url, x.lib ? '' : x.lang);
   const t = topics(x.title, text).filter((k) => !main || ['egitim', 'miras', 'hafiza'].includes(k));
   x.topics = main ? [main, ...t] : t;
-  if (!main) { if (official(x.site, x.source)) x.topics.push('resmi'); x.stage = stage(x.title); }
-  x.hat = hat(x.title);
+  if (!main && official(x.site, x.source)) x.topics.push('resmi');
 }
 
+// Tarihi bilinmeyenler en sona
+const when = (x) => (x.prec === 'yok' ? '' : x.date);
 // Ham kayıtları arşive ekler, yeni eklenenleri döndürür
 export function merge(feed, raw, now = Date.now()) {
   const byId = new Map(feed.map((x) => [x.id, x]));
-  const urls = new Map(feed.flatMap((x) => [[x.url, x], ...(x.also || []).map((a) => [a.url, x])])), dois = new Map(feed.filter((x) => x.doi).map((x) => [x.doi, x]));
+  const urls = new Map(feed.flatMap((x) => [[x.url, x], [x.g, x], ...(x.also || []).map((a) => [a.url, x])])), dois = new Map(feed.filter((x) => x.doi).map((x) => [x.doi, x]));
   const added = [];
   // Aynı yayın başka dizinde daha dolu gelirse eksik alanlar tamamlanır
-  const fill = (x, r) => { for (const k of ['abs', 'doi', 'type']) if (!x[k] && r[k]) x[k] = r[k]; };
+  const fill = (x, r) => { for (const k of ['abs', 'doi', 'type', 'bib', 'isbn', 'issn', 'pdf']) if (!x[k] && r[k]) x[k] = r[k]; };
   for (const r of raw) {
     if (!r.title || r.title.length > 400 || !/^https?:\/\//.test(r.url || '')) continue;
     const known = urls.get(r.url) || (r.doi && dois.get(r.doi));
@@ -45,14 +48,12 @@ export function merge(feed, raw, now = Date.now()) {
       continue;
     }
     const it = { id, title: r.title, desc: (r.desc || '').slice(0, 260), url: r.url, source: r.source || new URL(r.url).hostname, lang: r.lang, date: new Date(t).toISOString(), found: new Date(now).toISOString(),
-      site: r.site, lib: lib ? true : undefined, prec: r.prec, type: r.type, doi: r.doi, abs: r.abs || undefined };
+      site: r.site, lib: lib ? true : undefined, prec: r.prec, type: r.type, doi: r.doi, abs: r.abs || undefined, bib: r.bib, isbn: r.isbn, issn: r.issn, pdf: r.pdf };
     it.topics = r.academic ? ['akademik'] : r.archive ? ['arsiv'] : [];
     tag(it);
     byId.set(id, it); if (r.doi) dois.set(r.doi, it); added.push(it);
   }
   feed.push(...added);
-  // Tarihi bilinmeyenler en sona
-  const when = (x) => (x.prec === 'yok' ? '' : x.date);
   feed.sort((a, b) => when(b).localeCompare(when(a)));
   return added;
 }
@@ -110,15 +111,23 @@ async function main() {
   // Kayıt numarası bir kez verilir ve değişmez
   state.no ||= 0;
   for (const x of [...feed].filter((x) => !x.no).sort((a, b) => (a.found < b.found ? -1 : a.found > b.found ? 1 : a.date.localeCompare(b.date)))) x.no = ++state.no;
+  // Haberlerin özgün sayfası: önce yeniler, kalan zamanda eskiler. Bildirimden önce okunur ki yeni tarihle gelen eski haber yeni sanılmasın.
+  const pages = feed.filter((x) => !x.lib && !x.v).sort((a, b) => added.includes(b) - added.includes(a) || b.date.localeCompare(a.date)).slice(0, 90);
+  try { console.log(`${pages.length} sayfa denendi, ${await readPages(pages, 150e3)} tanesi okundu`); } catch (e) { console.log('Sayfalar okunamadı:', e.message); }
   // Çeviri en çok 4 (geniş taramada 10) dakika sürer, kalanlar sonraki taramada tamamlanır
   const until = Date.now() + (first ? 600e3 : 240e3);
-  const todo = feed.filter((x) => x.lang !== 'tr' && (!x.tr || (x.abs && !x.absTr)));
+  const todo = feed.filter((x) => x.lang !== 'tr' && (!x.tr || (x.abs && !x.absTr) || (x.sum && !x.sumTr) || (x.q && !x.qTr)));
   const work = async () => { for (let x; Date.now() < until && (x = todo.shift());) {
     const had = x.tr, t = had || await translate(x.title, x.lang); if (t) x.tr = t;
     if (x.abs && !x.absTr) x.absTr = (await translate(x.abs, x.lang)) || undefined;
+    if (x.sum && !x.sumTr) x.sumTr = (await translate(x.sum, x.lang)) || undefined;
+    if (x.q && !x.qTr) { const l = await Promise.all(x.q.map((q) => translate(q, x.lang))); if (l.every(Boolean)) x.qTr = l; }
     if (!had && t && x.desc && !x.lib) x.descTr = (await translate(x.desc, x.lang)) || undefined;
   } };
   await Promise.all([work(), work(), work(), work()]);
+  for (const x of feed) { code(x); if (x.rel === undefined && (added.includes(x) || state.rel !== 1)) x.rel = related(x, feed); }
+  state.rel = 1;
+  feed.sort((a, b) => when(b).localeCompare(when(a)));
   console.log(`${raw.length} kayıt okundu, ${added.length} yeni, arşivde ${feed.length}`);
 
   if (keys) {
@@ -153,7 +162,7 @@ async function main() {
   if (ist.hour >= 21) state.evening = ist.day;
 
   save(`${D}/feed.json`, feed); save(`${D}/notifications.json`, log); save('store/subs.json', subs); save('store/state.json', state);
-  save(`${D}/status.json`, { t: now, health, seen, subs: subs.map((s) => s.h) });
+  save(`${D}/status.json`, { t: now, health, seen, subs: subs.map((s) => s.h), queries: state.last });
 }
 
 if (process.argv[1]?.endsWith('run.mjs')) await main();

@@ -2,8 +2,8 @@
  "okDay": "2026-12-26",
  "seen": {
   "DOAJ": "2026-12-26T09:37:50.916Z",
-  "Bing Haberler": "2026-12-26T11:30:27.361Z",
-  "Google Haberler": "2026-12-26T11:30:51.347Z",
+  "Bing Haberler": "2026-12-26T11:44:11.505Z",
+  "Google Haberler": "2026-12-26T11:44:32.473Z",
   "OpenAlex": "2026-12-26T09:37:54.433Z",
   "Crossref": "2026-12-26T09:38:49.991Z",
   "HAL": "2026-12-26T09:37:50.992Z",
@@ -13,13 +13,13 @@
   "Internet Archive": "2026-12-26T09:37:51.573Z",
   "Alman Millî Kütüphanesi": "2026-12-26T09:37:51.680Z",
   "Open Library": "2026-12-26T09:37:51.749Z",
-  "Kurum sayfaları": "2026-12-26T09:37:54.108Z",
+  "Kurum sayfaları": "2026-12-26T11:44:13.685Z",
   "OpenAIRE": "2026-12-26T09:37:56.943Z",
-  "SANA ve Shimur": "2026-12-26T09:38:03.561Z",
+  "SANA ve Shimur": "2026-12-26T11:44:25.384Z",
   "Library of Congress": "2026-12-26T09:39:38.542Z"
  },
  "evening": "2026-12-25",
  "backfill": 2,
  "no": 1406,
- "rot": 13
+ "rot": 38
 }

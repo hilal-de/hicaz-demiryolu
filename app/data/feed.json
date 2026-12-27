@@ -46749,6 +46749,112 @@
   "neden": "Demiryolunun kendi döneminden özgün belge"
  },
  {
+  "id": "417748ee5f99",
+  "title": "Kastell Mudauara (türk. Müdevereh) an der alten Pilgerstrasse Erste Station in Arabien, 562 k, von Damaskus, 734 m ü. M. Beginn der Sandebene von Nord-Arabien.",
+  "desc": "moritz, b. (bernhard)",
+  "url": "https://www.loc.gov/item/96513592/",
+  "source": "Library of Congress",
+  "lang": "en",
+  "date": "1916-01-01T00:00:00.000Z",
+  "found": "2026-12-27T10:14:39.066Z",
+  "site": "loc.gov",
+  "lib": true,
+  "prec": "y",
+  "type": "Fotoğraf veya görsel",
+  "topics": [
+   "arsiv"
+  ],
+  "countries": [
+   "TR",
+   "SY"
+  ],
+  "no": 1412,
+  "tr": "Mudauara (Türkçe: Müdevereh) Kalesi, eski hac yolu üzerinde, Arabistan'da ilk durak, Şam'a 562 km, deniz seviyesinden 734 m yükseklikte. M. Kuzey Arabistan'ın kum ovasının başlangıcı.",
+  "kod": [
+   "A1"
+  ],
+  "kat": "Tarihî fotoğraf",
+  "yildiz": 5,
+  "neden": "Demiryolunun kendi döneminden özgün belge"
+ },
+ {
+  "id": "fc130f397bf0",
+  "title": "Bilder aus Palästina. Nord-Arabien und dem Sinai 100 Bilder nach Photographien mit erläuternden Text /",
+  "desc": "moritz, b. (bernhard), rehse archiv für zeitgeschichte und publizistik, minami manshū tetsudō kabushiki kaisha. tōa keizai chōsakyoku",
+  "url": "https://www.loc.gov/item/2005686298/",
+  "source": "Library of Congress",
+  "lang": "en",
+  "date": "1916-01-01T00:00:00.000Z",
+  "found": "2026-12-27T10:14:39.066Z",
+  "site": "loc.gov",
+  "lib": true,
+  "prec": "y",
+  "type": "Fotoğraf veya görsel",
+  "topics": [
+   "arsiv"
+  ],
+  "countries": [
+   "PS"
+  ],
+  "no": 1413,
+  "tr": "Filistin'den fotoğraflar. Açıklayıcı metin içeren fotoğraflara dayalı Kuzey Arabistan ve Sina 100 görseli /",
+  "kod": [],
+  "kat": "Tarihî fotoğraf",
+  "yildiz": 5,
+  "neden": "Demiryolunun kendi döneminden özgün belge"
+ },
+ {
+  "id": "d5a77748841d",
+  "title": "Ruinenstadt el Chrêbe bei el ʻAlā. Steinmörser, nach dem Volksglauben Milchtopf des Lokalheiligen Scheich Ṣâleḥ. Reste altägyptischer Statuen ; el ʻAlā. Endstation der Ḥiǧâzbahn für Europäer, 980 km von Damaskus, 684 m ü. M. Beduinische (Schammar) Gendarmerie ; Tal von el ʻAlā. 1 km südlich der Station",
+  "desc": "moritz, b. (bernhard)",
+  "url": "https://www.loc.gov/item/2012648180/",
+  "source": "Library of Congress",
+  "lang": "en",
+  "date": "1915-01-01T00:00:00.000Z",
+  "found": "2026-12-27T10:14:39.066Z",
+  "site": "loc.gov",
+  "lib": true,
+  "prec": "y",
+  "type": "Fotoğraf veya görsel",
+  "topics": [
+   "arsiv"
+  ],
+  "countries": [
+   "SY"
+  ],
+  "no": 1411,
+  "tr": "El ʻAlā yakınlarındaki el Chrêbe şehri harap oldu. Taş havan, yaygın inanışa göre yerel aziz Şeyh Ṣâleḥ'nin süt kabı. Eski Mısır heykellerinin kalıntıları; el 'Ala. Avrupalılar için Ḥiǧâz Demiryolu'nun son noktası, Şam'a 980 km, deniz seviyesinden 684 m yüksekte. M. Bedevi (Şammar) Jandarma Komutanı; El 'Alā Vadisi. İstasyonun 1 km güneyinde",
+  "kod": [],
+  "kat": "Tarihî fotoğraf",
+  "hat": "tarihi",
+  "yildiz": 5,
+  "neden": "Demiryolunun kendi döneminden özgün belge"
+ },
+ {
+  "id": "1489acb7b692",
+  "title": "El Achḍar ; Ruinenstadt el Ḥiğr (oder Madâin Ṣâleḥ)",
+  "desc": "moritz, b. (bernhard)",
+  "url": "https://www.loc.gov/item/2012648179/",
+  "source": "Library of Congress",
+  "lang": "en",
+  "date": "1914-01-01T00:00:00.000Z",
+  "found": "2026-12-27T10:14:39.066Z",
+  "site": "loc.gov",
+  "lib": true,
+  "prec": "y",
+  "type": "Fotoğraf veya görsel",
+  "topics": [
+   "arsiv"
+  ],
+  "countries": [],
+  "no": 1410,
+  "tr": "El Achḍar; Ruinenstadt el Ḥiğr (veya Madâin Ṣâleḥ)",
+  "kod": [],
+  "kat": "Tarihî fotoğraf",
+  "yildiz": 5,
+  "neden": "Demiryolunun kendi döneminden özgün belge"
+ },
+ {
   "id": "c3b2a065a4d6",
   "title": "A Visit to the Rock-Tombs of Medain-I-Salih, and the Southern Section of the Hejaz Railway",
   "desc": "Frank G. Clemow",
@@ -47078,6 +47184,30 @@
   "tr": "Cook'un Filistin ve Suriye El Kitabı",
   "kod": [],
   "kat": "Akademik kitap",
+  "yildiz": 5,
+  "neden": "Demiryolunun kendi döneminden özgün belge"
+ },
+ {
+  "id": "814f702e1c5c",
+  "title": "Bau der Ḥiğâzbahn Beschotterung des Bahnkörpers. 1906.",
+  "desc": "moritz, b. (bernhard)",
+  "url": "https://www.loc.gov/item/96513597/",
+  "source": "Library of Congress",
+  "lang": "en",
+  "date": "1906-01-01T00:00:00.000Z",
+  "found": "2026-12-27T10:14:39.066Z",
+  "site": "loc.gov",
+  "lib": true,
+  "prec": "y",
+  "type": "Fotoğraf veya görsel",
+  "topics": [
+   "arsiv"
+  ],
+  "countries": [],
+  "no": 1409,
+  "tr": "Hiğâz Demiryolu inşaatı. Ray gövdesinin asfaltlanması. 1906.",
+  "kod": [],
+  "kat": "Tarihî fotoğraf",
   "yildiz": 5,
   "neden": "Demiryolunun kendi döneminden özgün belge"
  },

@@ -2607,7 +2607,7 @@
   ],
   "no": 1408,
   "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLXlWV1pzekt1WFpZYU4yUzYwVEhhVWNFZTZTMDZrTjZBdzFUaDJJNnZCSldCRzNvN1VzSVFMdWx2clRDRVV1dmtNWERFUTFHSTFnTkJzZWdUY04yWjBCdmtYa1JsUldRM1AzdHJrMEpiS3BpeC14Q3pndTZueFBia2dZRlQyZnRseGVUdFJWWkRyb0NTR2hKRW56Rmo0dGlIRjhnVlF0NDZBSHBaZVlWRjhWU3JnZldneWI3cWtrYWRXOGVldWNKLWE2VHpWZ28zcnQzdUFTaFlrZkpkLUE?oc=5",
-  "tries": 1,
+  "tries": 2,
   "kod": [
    "G4"
   ],
@@ -2619,7 +2619,8 @@
   "rel": [
    272,
    1343
-  ]
+  ],
+  "v": "kapali"
  },
  {
   "id": "e666797707f2",

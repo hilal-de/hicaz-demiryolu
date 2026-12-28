@@ -40,7 +40,7 @@
    "SA"
   ],
   "no": 1420,
-  "tries": 1,
+  "tries": 2,
   "tr": "Medine'de Umre gezinizi zenginleştirecek 5 müze ve galeri",
   "descTr": "Mescid-i Nebevî yakınındaki Medine müzelerine, Mescid-i Haram'ın mimarisinden Hicaz Demiryolu'na ve Peygamber'in biyografisine kadar namazlar arasında faydalı bir ziyaret için bir rehber.",
   "kod": [
@@ -50,7 +50,8 @@
   ],
   "kat": "Müze ve sergi",
   "yildiz": 3,
-  "neden": "Tarih anlatımı veya miras teması içeren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "v": "kapali"
  },
  {
   "id": "4b379f5a2015",

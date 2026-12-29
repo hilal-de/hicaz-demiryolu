@@ -2174,6 +2174,41 @@
   "neden": "Dolaylı ilişkili haber"
  },
  {
+  "id": "961afc2fd37c",
+  "title": "אירועי רכבת העמק כפר יהושע",
+  "desc": "",
+  "url": "https://www.shimur.org/events_cat/rakeverhaemekevents/",
+  "source": "המועצה לשימור אתרי מורשת בישראל",
+  "lang": "he",
+  "date": "2026-12-10T04:59:43.000Z",
+  "found": "2026-12-29T07:16:43.809Z",
+  "site": "shimur.org",
+  "topics": [
+   "haber"
+  ],
+  "countries": [
+   "IL"
+  ],
+  "no": 1422,
+  "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wM0dwcGRNYzVsZUlMbFN3U1hIeXZhS08wdVVSQy1HNTVFcDRyU3lvYU5kVUF5bHM4R3Z4dmRVZWZFd2Q4TEhtSEl5VHFDMWNxZHhKRUxJNFhGUlZ6UFlwSnFuQ0k?oc=5",
+  "q": [
+   "פתיחת התערוכה: \"אבן, נייר ומספריים\" באתר רכבת העמק כפר יהושע"
+  ],
+  "sum": "פתיחת התערוכה: \"אבן, נייר ומספריים\" באתר רכבת העמק כפר יהושע",
+  "v": "okundu",
+  "tr": "Valley tren etkinlikleri Kfar Yehoshua",
+  "sumTr": "Serginin açılışı: Emek Demiryolu Kfar Yehoshua sahasında \"Taş, Kağıt ve Makas\"",
+  "qTr": [
+   "Serginin açılışı: Emek Demiryolu Kfar Yehoshua sahasında \"Taş, Kağıt ve Makas\""
+  ],
+  "kod": [
+   "H1"
+  ],
+  "kat": "Güncel gelişme",
+  "yildiz": 2,
+  "neden": "Dolaylı ilişkili haber"
+ },
+ {
   "id": "44acb35875aa",
   "title": "Modern Hicaz Demiryolu: Kızıldeniz ile Avrupa arasında yeni koridor",
   "desc": "",

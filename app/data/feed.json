@@ -15,13 +15,14 @@
    "SA"
   ],
   "no": 1424,
-  "tries": 1,
+  "tries": 2,
   "tr": "Kışın Tebük'te Yapılacak Şeyler: Kale, Disah Vadisi ve Kar",
   "descTr": "Bir Tebük kış gezisi planlayın: ücretsiz kale ve Hicaz Tren istasyonu, Wadi Disah, Haql sahili, Jabal al-Lawz'da kar, aktarmasız uçuşlar ve oteller.",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,
-  "neden": "Tema kodu bulunamadı, arşiv için saklandı"
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı",
+  "v": "kapali"
  },
  {
   "id": "73bc05209314",

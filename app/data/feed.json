@@ -238,13 +238,50 @@
    "JO"
   ],
   "no": 1443,
-  "tries": 1,
+  "tries": 2,
   "tr": "Demiryolu Şirketi, Ma'an hattıyla ilgilenmek için seçenekler üzerinde çalışıyor",
   "descTr": "Sarahah News - Hicazi Demiryolu Şirketi Genel Müdür Vekili Muhammad Al-Qaryouti Çarşamba günü yaptığı açıklamada, şirketin Ma'an'dan uzanan demiryolu hattıyla ilgilenmek için çeşitli seçenekler üzerinde çalıştığını söyledi...",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,
-  "neden": "Tema kodu bulunamadı, arşiv için saklandı"
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı",
+  "v": "kapali"
+ },
+ {
+  "id": "56c40a1b3e8d",
+  "title": "مليون دينار كلفة فك الخط الحديدي الحجازي بين معان وبطن الغول",
+  "desc": "تدرس مؤسسة الخط الحديدي الحجازي خيارات التعامل مع الخط الحديدي الممتد من معان إلى منطقة بطن الغول، في ظل عدم وجود جدوى اقتصادية من الإبقاء ...",
+  "url": "https://www.gerasanews.com/article/615569",
+  "source": "وكالة جراسا الاخبارية",
+  "lang": "ar",
+  "date": "2026-12-29T22:57:00.000Z",
+  "found": "2026-12-30T18:46:37.640Z",
+  "topics": [
+   "fon"
+  ],
+  "countries": [
+   "JO"
+  ],
+  "no": 1446,
+  "q": [
+   "تدرس مؤسسة الخط الحديدي الحجازي خيارات التعامل مع الخط الحديدي الممتد من معان إلى منطقة بطن الغول، في ظل عدم وجود جدوى اقتصادية من الإبقاء عليه، وارتفاع كلفة فكّه ونقله، وفق ما قاله مدير عام المؤسسة بالوكالة محمد القريوتي، الأربعاء.",
+   "وبيّن أن كلفة فك ونقل مقطع بطول 60 كيلومتراً من معان إلى بطن الغول تقدر بنحو مليون دينار، دون احتساب تكاليف الحماية والتخزين، لافتاً إلى أن المؤسسة سبق أن فكّت نحو 2700 متر من الخط بكلفة 50 ألف دينار بسبب تعارضه مع مشروع خط نقل الفوسفات، وأن الحديد المستخدم لا يصلح كقطع بديلة للخط الحديدي الحجازي لاختلاف مواصفاته."
+  ],
+  "sum": "تدرس مؤسسة الخط الحديدي الحجازي خيارات التعامل مع الخط الحديدي الممتد من معان إلى منطقة بطن الغول، في ظل عدم وجود جدوى اقتصادية من الإبقاء عليه،...",
+  "v": "okundu",
+  "tr": "Ma'an ile Batn al-Ghoul arasındaki Hicazi demiryolu hattının sökülmesinin maliyeti bir milyon dinardır",
+  "sumTr": "Hicazi Demiryolu Şirketi, Ma'an'dan Batn al-Ghoul bölgesine kadar uzanan demiryolunun bakımının ekonomik fizibilite eksikliği nedeniyle yapılmasına yönelik seçenekleri araştırıyor...",
+  "qTr": [
+   "Şirketin Genel Müdürü Muhammed el-Karyuti'nin çarşamba günü yaptığı açıklamaya göre, Hicazi Demiryolu Şirketi, Ma'an'dan Batn al-Ghoul bölgesine kadar uzanan demiryolunun bakımının ekonomik fizibilite eksikliği ve söküm ve taşımanın yüksek maliyeti nedeniyle, onunla ilgilenmek için seçenekler üzerinde çalışıyor.",
+   "Ma'an'dan Batn el-Ghul'a kadar olan 60 kilometrelik kısmın sökülüp taşınmasının maliyetinin, koruma ve depolama maliyetleri dikkate alınmaksızın yaklaşık 1 milyon dinar olarak tahmin edildiğini belirterek, şirketin daha önce fosfat taşıma hattı projesiyle çakışması nedeniyle yaklaşık 2 bin 700 metrelik hattı 50 bin dinar maliyetle söktüğünü, kullanılan demirin Hicaz demiryolunun yedek parçası olarak uygun olmadığını belirtti. farklı özellikleri nedeniyle hat."
+  ],
+  "descTr": "Hicazi Demiryolu Şirketi, ekonomik fizibilite eksikliği nedeniyle Ma'an'dan Batn el-Ghoul bölgesine kadar uzanan demiryoluyla ilgilenmek için seçenekler üzerinde çalışıyor...",
+  "kod": [
+   "E12"
+  ],
+  "kat": "Güncel gelişme",
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber"
  },
  {
   "id": "158188f5c0a1",
@@ -593,7 +630,13 @@
   ],
   "kat": "Güncel gelişme",
   "yildiz": 3,
-  "neden": "Tarih anlatımı veya miras teması içeren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "also": [
+   {
+    "source": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+    "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNTWhIdm51REpaVGZUUEd6VmxCQTQtajh1RGJRaHpkVjB3Y3dPNUw1MTIyVktqMDVNbVdnWkgtWWxNajdIemUxakVqYlNCZWF1V2xZRHcxSHZzd0pwakU3NnFYME5FeWlzejZwcU00aU83Z1FWYUNuTnotMXlSeGxTbVVOWjZUZXZnTzJBUU9qakNVdGFjR1g1ZVEtdnd3aUlmUVlrYzZPQ05uSGY4dktER3lxbTBQNm1DbnNLRVQzVGdSeV9MUWtscFI2aGdZQU1heFpOeE52WmZhbEFMZWY2YmlBY1g5RWtIY3JkYkFrOVBTLWpRdzhYTDloNjMzZ2cycTFNLTd3VlVmcThXV19qYUhaaXBIakdpOTdyd2xHcGpYY0kzRVVNMV9pNGItdU9ucElVYlVGRjIwLUJkTWZEUjd5X0YtdWxkLXJSVXVaQlI2MHl2MFpEdWNwX3c0Uko0U3lRMXZFdFBaajBRQUxnNG9sN29VS0lzdkdoNVBOdjBwTlByZUw1c1RNQVJEYnlmdURQQWlEM2RRX1ZCbVZwTlNhN1J5WUpEYnBUQWNHRnVIVE9mdU5aYXhsX2JPRWphNEMxcWN1UF9BT1VESmFlb1ZTaWx3dWJyTmlHYlRDQ3RvanRpeDZXdmxB?oc=5"
+   }
+  ]
  },
  {
   "id": "2f8db8b5a232",
@@ -4949,6 +4992,50 @@
   "v": "okundu"
  },
  {
+  "id": "28c5f636fc99",
+  "title": "وزير النقل في دمشق لبحث تنفيذ السكك الحديدية بين الأردن وسوريا والسعودية وتركيا",
+  "desc": "",
+  "url": "https://husna.fm/%D9%85%D8%AD%D9%84%D9%8A/%D8%A8%D8%AD%D8%AB-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A7%D9%84%D8%B3%D9%83%D9%83-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9",
+  "source": "إذاعة حسنى",
+  "lang": "ar",
+  "date": "2026-12-02T08:00:25.000Z",
+  "found": "2026-12-30T18:46:37.640Z",
+  "site": "husna.fm",
+  "topics": [
+   "bakanlik"
+  ],
+  "countries": [
+   "TR",
+   "SY",
+   "JO",
+   "SA"
+  ],
+  "no": 1445,
+  "g": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOVZWc2lyOWFpNjV5dWdzRTQ5SVlZWXBMbTNfQlVPN0trbnhVZlJoYzcxYXhna3YxV0ZpQ2F6UUU0T0kycnNfN1RrX3RMYk94ZnVTN0xtcG0wT3NtSkpweU5OX2ZRZzJtdWxVcEZ1aUxTU28xaFJBZzdrLUtJNW1ZTTBrNVFQMEFzX2xBTkNMdldwdDYtMENsR292MTFCWW5LNDd3YjhNa1UzNFVkOVpOMTJlOWlaLWhETGppXzQ0YlQ1ZVN2UTJQYmk5X1dOT1RucWtJNmVNYmNGb0tGMXBPRklzRlNyY3ZWdWpWQVBwMmstTUFzaW4zckxCREtDREQx?oc=5",
+  "q": [
+   "تفاهمات بين الأردن وسوريا لتحديث سكة حديد الحجاز"
+  ],
+  "sum": "تتجه مباحثات وزراء النقل في الأردن وسوريا والسعودية وتركيا نحو وضع آليات لتعزيز الترابط بين الدول الأربع في قطاع النقل، من خلال تطوير السكك الحديدية وشبكات الطرق وتهيئة مسارات أكثر كفاءة لنقل البضائع وتسهيل حركة التجارة والعبور.",
+  "au": "Husna FM",
+  "v": "okundu",
+  "tr": "Ulaştırma Bakanı Ürdün, Suriye, Suudi Arabistan ve Türkiye arasındaki demiryolu inşaatını görüşmek üzere Şam'da",
+  "sumTr": "Ürdün, Suriye, Suudi Arabistan ve Türkiye'deki Ulaştırma Bakanlarının görüşmeleri, demiryolları ve karayolu ağlarının geliştirilmesi, malların taşınması için daha verimli yollar oluşturulması ve ticaret ve transit hareketlerinin kolaylaştırılması yoluyla ulaştırma sektöründe dört ülke arasındaki ara bağlantıyı güçlendirecek mekanizmaların geliştirilmesine yöneliktir.",
+  "qTr": [
+   "Hicaz Demiryolunun modernizasyonu için Ürdün ve Suriye arasında mutabakat sağlandı"
+  ],
+  "kod": [
+   "D1",
+   "D2"
+  ],
+  "kat": "İnşaat ve altyapı",
+  "stage14": 3,
+  "yildiz": 2,
+  "neden": "Dolaylı ilişkili haber",
+  "rel": [
+   1321
+  ]
+ },
+ {
   "id": "8fbb54a5c8a6",
   "title": "Türkiye'den Şam'a trenle gidilecek! Bakan Uraloğlu tarih verdi",
   "desc": "",
@@ -5763,6 +5850,53 @@
   "hat": "koridor",
   "yildiz": 3,
   "neden": "Tarih anlatımı veya miras teması içeren haber"
+ },
+ {
+  "id": "7e21206b919d",
+  "title": "الأردن وسورية وتركيا تتفق على خريطة طريق للربط السككي",
+  "desc": "",
+  "url": "https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%AA%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%B7%D8%B1%D9%8A%D9%82-%D9%84%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%B3%D9%83%D9%83%D9%8A",
+  "source": "العربي الجديد",
+  "lang": "ar",
+  "date": "2026-12-02T08:00:00.000Z",
+  "found": "2026-12-30T18:46:37.640Z",
+  "site": "alaraby.co.uk",
+  "topics": [
+   "haber"
+  ],
+  "countries": [
+   "TR",
+   "SY",
+   "JO"
+  ],
+  "no": 1444,
+  "g": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZnF6NUtlZnNfSk5pc0I1NmRUTHNBNGtwYUdqTzU1UmE0U3JHRVpIVlJ3WnltZndVYWlZdE9hMXdvTDd6SXFVWXdEeHVwSmwtS2huODZia0RIUUxMazB6c2syNzhkbEhpM29HNEtRYjg4TmJCUlNEbnJLcmFhZzgwOEh3U3BfaWpPMmxxXzROeW5YZWt6SWU1V1hRUGNySlkxM3Z2aVdLeDJWc3ptU3VKRGxBdThJaWpvejJuVlJzU0JHMDVtV0xHTktMcGFfMHhtSi1sSlhwcXhzWHYzMERTMXpBOWJVZEF3T2dpV1dQaEp2Mk10TjBydllhX2NhR2dpaml5VFVJT0hFYm1DZFNHWmdsQUFldXl1ZWZoc2FPZHc3TUVGMDBnRTBZTXNyUzN1YjVnYnZWdXRkZEVhZzZMOXpwZ1laNnRhNEU0akdoQXRzLVFEWldlSnZpUUUybFB1bDR5MzVJSjVsVXdVSWtoN21wY3dRTFNlaHp2aDQ2eEwtZVZJVUVVM0pISTVBZzZybUV0SUE3Z2J3S1Fwa2FTRWd1ZlVYZ0g2UlNlRUpVektEaHdRc3NpSDhXSmfSAcIDQVVfeXFMT1pzM0ZPTGdfVU9vbWlyMHZQNTAzdXNtc2JBNkFISGlSeGxsOUswYWdIQXVISXJaRUhySXBNdlB4UVlyZlBWdlI5ZGo4b2hCWExKbEloY19ZbThiR2gtbXJQTFdoelVKclR5ODQ4T2FRYm5PRW16bk9QRExZT1J3dnhTMHNrTG4wQzVCb0VmX0JyM09XTXZQRnJMLTJnaC1rRDQtbUk1T19JVjBaQi1ncEhrY3FrbkQzenZPd2hSRlA5ZGRuY1BEbTFrNkZyMXZvT0RsbnlSVVhjVHBJMHFkTDN0RnZsTFhTcnlMTmhMRnVvU01DX2FSazMtU2xDeTJaQjhnVFNmZC1pd3NjWVotTEZsNTB0VWxXUGFOYm5pTFRaZkJSQWVpZThTdFJxNy1YUkZjUVRVV2k1RkJIb1BLRDFnT1lQQmFnZFdya1hXbVJDSXdoZkhXWE1sSnpHaXRYN041NEFyQWk3Z1dqdUNLZEx6MVpwdkJTczdnMkNwWXFrNWdvR0YxV1pWMVVQOF9QSHlzR2pJYmdaVmZpam1zd3NpcklXVExUS2NvT0IyU3NxXzIxSDBJQzFtTGxKbC1KQVJn?oc=5",
+  "q": [
+   "- الاتفاق يشمل إعداد دراسات فنية واقتصادية، وإنشاء موانئ جافة ومراكز لوجستية، مع التركيز على تحديث الخط الحديدي الحجازي في سورية، وتبسيط إجراءات العبور الحدودي.",
+   "وأعطى الاتفاق الأولوية لإعادة تأهيل وتحديث مسارات الخط الحديدي الحجازي في سورية، ضمن خطة إسعافية للربط الإقليمي."
+  ],
+  "sum": "اتفق الأردن وسورية وتركيا في دمشق على خريطة طريق لاستكمال الربط السككي وتأهيل الطرق الدولية، بهدف ربط البحر الأحمر بالمتوسط وفتح طرق تجارية نحو أوروبا.",
+  "au": "أنور الزيادات ــ عمّان,",
+  "v": "okundu",
+  "tr": "Ürdün, Suriye ve Türkiye demiryolu bağlantısı için bir yol haritası üzerinde anlaştı",
+  "sumTr": "Ürdün, Suriye ve Türkiye, Kızıldeniz'i Akdeniz'e bağlamak ve Avrupa'ya doğru ticaret yollarını açmak amacıyla demiryolu bağlantısını tamamlamak ve uluslararası karayollarını iyileştirmek için Şam'da bir yol haritası üzerinde anlaşmaya vardı.",
+  "qTr": [
+   "Anlaşma, Suriye'deki Hicaz demiryolunun modernizasyonuna odaklanarak teknik ve ekonomik çalışmaların hazırlanmasını, kuru limanlar ve lojistik merkezlerin kurulmasını ve sınır geçiş prosedürlerinin basitleştirilmesini içeriyor.",
+   "Anlaşmada, bölgesel bağlantıya yönelik acil durum planının bir parçası olarak Suriye'deki Hicaz Demiryolunun raylarının rehabilitasyonu ve modernizasyonuna öncelik verildi."
+  ],
+  "kod": [
+   "C2",
+   "D1",
+   "F9",
+   "G6"
+  ],
+  "kat": "Güncel gelişme",
+  "yildiz": 3,
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "rel": [
+   1397,
+   1330
+  ]
  },
  {
   "id": "e24a7e07d891",

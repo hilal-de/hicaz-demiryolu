@@ -1,5 +1,41 @@
 [
  {
+  "id": "1534b3aa2b48",
+  "title": "الحديدي الحجازي يحيل ملف سرقة 7 كيلومترات من الخط إلى المدعي العام",
+  "desc": "",
+  "url": "https://husna.fm/%D9%85%D8%AD%D9%84%D9%8A/%D8%B3%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A",
+  "source": "إذاعة حسنى",
+  "lang": "ar",
+  "date": "2026-12-30T11:49:01.000Z",
+  "found": "2026-12-30T12:51:36.149Z",
+  "site": "husna.fm",
+  "topics": [
+   "haber"
+  ],
+  "countries": [],
+  "no": 1438,
+  "g": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlluYVlFZ3RyZXlYTTdOLWhBY21aN3Jwa1JUVkw5ZUZPWGhadnhsbmsydndsSTZWV2oybV9PZE5QT1U2T1dVaExlWXVLSUMtM2diR3ZQOHBkbnNjNy10WlNkMHBoV01Hd0FoVE5xSG94cnBZVlN2S1Etc0dsa05fNjdaSXF4RkNOU2x1bzlxV1NOMGVPdEtrbVBSYi1vRXRFQ1N4TEZyT0lvdTJUN2NnWk5FYm1kd2NJbllnWWV6TVNJN1A2MG9lbndMcjF4NEhENE1nZmE5eGx6NGlhS1UtWkt0UkdLTzkxem1xekgyRWtGOWJ3YUNQM1UxaGFoeXRMcVR5ZGZYdHk?oc=5",
+  "q": [
+   "أعلنت مؤسسة الخط الحديدي الحجازي الأردني -اليوم الأربعاء- إحالة الملفات والوثائق المتعلقة باعتداءات وسرقات طالت أجزاء من المسار الحديدي الذي كانت تعمل عليه شركة سكة حديد العقبة إلى المدعي العام، مؤكدة أن التحقيقات ما تزال متواصلة، وأن الأجهزة الأمنية ضبطت عددا من الأشخاص المتورطين في أعمال السرقة.",
+   "وأوضحت المؤسسة، في بيان صحفي، وصل إلى حسنى، أن الاعتداءات الأخيرة طالت نحو 7 كيلومترات من مكونات الخط الذي أنشأته شركة سكة حديد العقبة داخل حرم الخط الحديدي الحجازي، مشيرة إلى اتخاذ الإجراءات القانونية اللازمة لمتابعة القضية بالتنسيق مع الجهات المختصة."
+  ],
+  "sum": "أعلنت مؤسسة الخط الحديدي الحجازي الأردني -اليوم الأربعاء- إحالة الملفات والوثائق المتعلقة باعتداءات وسرقات طالت أجزاء من المسار ال",
+  "au": "Husna FM",
+  "v": "okundu",
+  "tr": "El Hadidi El Hicazi, hattın 7 kilometrelik hırsızlığıyla ilgili dosyayı savcılığa sevk etti",
+  "sumTr": "Bugün Çarşamba günü, Ürdün Hicazi Demiryolu Şirketi güzergahın bazı kısımlarını etkileyen saldırı ve hırsızlıklarla ilgili dosya ve belgelerin transfer edildiğini duyurdu.",
+  "qTr": [
+   "Ürdün Hicazi Demiryolu Şirketi bugün, Çarşamba günü, Akabe Demiryolu Şirketi'nin faaliyet gösterdiği demiryolu hattının bazı kısımlarını etkileyen saldırı ve hırsızlıklarla ilgili dosya ve belgelerin Cumhuriyet Savcılığına havale edildiğini duyurarak, soruşturmaların halen devam ettiğini ve güvenlik servislerinin hırsızlıklara karışan çok sayıda kişiyi tutukladığını vurguladı.",
+   "Şirket, Hüsna'dan ulaştığı basın açıklamasında, son saldırılarda Hicaz Demiryolu yerleşkesi içerisinde Akabe Demiryolu Şirketi'nin kurduğu hattın yaklaşık 7 kilometrelik kısmını etkilediğini belirterek, konunun yetkili makamlarla koordineli olarak takip edilmesi için gerekli hukuki tedbirlerin alındığını kaydetti."
+  ],
+  "kod": [
+   "C3"
+  ],
+  "kat": "Güncel gelişme",
+  "yildiz": 2,
+  "neden": "Dolaylı ilişkili haber"
+ },
+ {
   "id": "b04d5ff69621",
   "title": "\"الحجازي الاردني\" تتابع الاعتداءات على المسارات الحديدية وتتخذ الإجراءات القانونية اللازمة",
   "desc": "",
@@ -111,9 +147,44 @@
    "JO"
   ],
   "no": 1433,
-  "tries": 1,
+  "tries": 2,
   "tr": "Demiryolu hattı aksamlarının çalınmasına ilişkin dosyaların Cumhuriyet Savcılığına sevk edilmesi",
   "descTr": "Ürdün Hicazi Demiryolu Şirketi Çarşamba günü, Akabe Demiryolu Şirketi'nin üzerinde çalıştığı demiryolu hattının bazı kısımlarını etkileyen saldırı ve hırsızlık olaylarını takip ettiğini doğruladı.",
+  "kod": [],
+  "kat": "Güncel gelişme",
+  "yildiz": 1,
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı",
+  "v": "kapali"
+ },
+ {
+  "id": "2ee487bd1628",
+  "title": "إحالة قضية سرقة مكونات الخط الحديدي إلى المدعي العام.. وضبط عدد من المتورطين",
+  "desc": "أخبار حياة – أكدت مؤسسة الخط الحديدي الحجازي الأردني في بيانها الصحفي اليوم متابعتها لوقائع الاعتداءات والسرقات التي شهدتها مؤخرا أجزاء من المسار الحديدي الذي كانت تعمل عليه شركة سكة حديد ...",
+  "url": "https://akhbarhayat.com/1279945/%d8%a5%d8%ad%d8%a7%d9%84%d8%a9-%d9%82%d8%b6%d9%8a%d8%a9-%d8%b3%d8%b1%d9%82%d8%a9-%d9%85%d9%83%d9%88%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%ae%d8%b7-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%af%d9%8a-%d8%a5%d9%84",
+  "source": "akhbarhayat.com",
+  "lang": "ar",
+  "date": "2026-12-29T17:49:00.000Z",
+  "found": "2026-12-30T12:51:36.149Z",
+  "topics": [
+   "haber"
+  ],
+  "countries": [
+   "JO"
+  ],
+  "no": 1437,
+  "q": [
+   "وفيما يتعلق بالاعتداءات الأخيرة، أوضحت المؤسسة أن نحو سبعة كيلومترات من مكونات الخط الحديدي الذي أنشأته شركة سكة حديد العقبة على حرم الخط الحديدي الحجازي تعرضت للسرقة، مؤكدة أن هذه الواقعة تخضع للمتابعة والتحقيق .",
+   "وأكدت المؤسسة استمرارها في متابعة الملف واتخاذ ما يلزم من إجراءات قانونية وفنية وميدانية، وعدم ادخار أي جهد في حماية ممتلكاتها وصون الإرث التاريخي للخط الحديدي الحجازي الاردني ، والمحافظة عليه باعتباره جزءا من الذاكرة الوطنية الأردنية وأحد أصول المال العام."
+  ],
+  "sum": "أخبار حياة – أكدت مؤسسة الخط الحديدي الحجازي الأردني في بيانها الصحفي اليوم متابعتها لوقائع الاعتداءات والسرقات التي شهدتها مؤخرا أجزاء من المسار الحديدي الذي كانت تعمل عليه شركة سكة حديد الع…",
+  "v": "okundu",
+  "tr": "Demiryolu bileşenlerinin çalınması davası Cumhuriyet Savcılığına sevk edildi... ve olaya karışanlardan bazıları tutuklandı",
+  "sumTr": "Hayat Haber - Ürdün Hicazi Demiryolu Kurumu bugün yaptığı basın açıklamasında, Ürdün Demiryolu Şirketi'nin üzerinde çalıştığı demiryolu hattının bazı kısımlarında son dönemde meydana gelen saldırı ve hırsızlık olaylarını takip ettiğini doğruladı.",
+  "qTr": [
+   "Son dönemde yaşanan saldırılarla ilgili olarak, Akabe Demiryolu Şirketi'nin Hicaz Demiryolu yerleşkesinde kurduğu demiryolu hattının yaklaşık 7 kilometrelik kısmının çalındığını açıklayan kurum, bu olayın takip ve soruşturmaya tabi olduğunu vurguladı.",
+   "Vakıf, dosyayı takip etmeye devam ettiğini, gerekli hukuki, teknik ve saha tedbirlerini aldığını, Ürdün Hicaz Demiryolu'nun mülkünün korunması ve tarihi mirasının muhafaza edilmesi, Ürdün'ün ulusal hafızasının bir parçası ve kamu fonlarının bir varlığı olarak muhafaza edilmesi konusunda her türlü çabadan kaçındığını teyit etti."
+  ],
+  "descTr": "Hayat Haber - Ürdün Hicazi Demiryolu Kurumu, bugün yaptığı basın açıklamasıyla, Ürdün Demiryolu Şirketi'nin üzerinde çalıştığı demiryolu hattının bazı kısımlarında son dönemde meydana gelen saldırı ve hırsızlık olaylarını takip ettiğini doğruladı.",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,
@@ -326,13 +397,14 @@
    "JO"
   ],
   "no": 1428,
-  "tries": 1,
+  "tries": 2,
   "tr": "Ürdün.. 7 kilometre demiryolu hattı çalındı.. dosya savcılığa sevk edildi",
   "descTr": "Khabarni - Ürdün Hicazi Demiryolu Şirketi, Akabe Demiryolu Şirketi tarafından 2012 yılında kurulan demiryolu hattının bazı kısımlarını etkileyen saldırı ve hırsızlık olaylarının takibini doğruladı.",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,
-  "neden": "Tema kodu bulunamadı, arşiv için saklandı"
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı",
+  "v": "kapali"
  },
  {
   "id": "d7a251d57879",
@@ -23664,7 +23736,8 @@
    "n": "3",
    "p": "1113-1128"
   },
-  "issn": "2667-4262"
+  "issn": "2667-4262",
+  "pdf": "https://dergipark.org.tr/en/download/article-file/4860948"
  },
  {
   "id": "e00a449eb06a",

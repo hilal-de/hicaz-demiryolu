@@ -50,12 +50,13 @@
   "countries": [],
   "no": 1441,
   "g": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxNb2NPSDJiaHdNZkxIMTZNQmV3bDk4Y3MtY2tHQUZ5UzlpTjNtd2p5SXVYZkROVFBEcE9xRm1ncDN1RE1aaHZ5WlRCSEZvdEhWdGpYeGNuODZjWkpmU0pZZUpCWkdzbDRKQ2huTHpvWE55dUdPV2JscXNJaWdZbVpESlBxUm5TRDRoQmpBbmxaS1ZIZU5SMkdUVVdCRVFoQlU4NVcwTlJydzAtMFExaGVLWlhGQUFYS0FQbkc5YUtiQkoyMnpmU1F4cFFwMTJwd28wLVliY004TWhCSDZpcFhqb2tUdmozYnJ4YnJHUy15SndmRlh0OERpRXRISTM1eDFJQkI1TkJCd1htc1hGMWtUemhDa05jUlJMM0xYMWU1MzRwbmdiUEJadGtva25nMWNvUHExNkxnaFg4bGI4elpBb1RmMjB2Z2xMNm9ISmM1RFlFeDlfQjdEUnlmRVFiRWJSNHFXNzRraGFLNkZobzRHWGV3WkZrd1VZeHNzaUJlSTMxSm1HUFBtc3J6OHVwZnJ5bWZ0ZW5ubE1Gb1ZSNFQySG01a1V3N3l6aGJ4bFBxZDE4MUtfdTB4NlVqX1drS0hIUVRuS28zTVZlbG0yVUlYNHlQMllDX2UyTFR3VkY4RkhjNEZKWktpZGI3aUphV3dPLS1iNklEWlE2ZXF3M2lSbDZnWEdWT0pmOHlhWFZLWkF0R2duOFBKTzdoLUFydVpBaGtraFE1cEVVV1pRbHRPWXpqZExkUDJaaDE1RFZEV3RLLWJjMTc1TkxlZ0dmZ2J5RHU3dlFYM0M0b1NiWG5EeERoTjdvZkhLbFBlM3pn?oc=5",
-  "tries": 1,
+  "tries": 2,
   "tr": "Al-Qaryouti: Zorlu arazi koşulları ve ekipman eksikliği, Hicaz demiryolu hattının bazı bölgelerinin korunmasını engelliyor",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "v": "kapali"
  },
  {
   "id": "1534b3aa2b48",
@@ -146,12 +147,13 @@
   ],
   "no": 1440,
   "g": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxON01STDhQcV9kRXpzaTUxMXhISW5walZseTJaYzFGdTg2Y0VKTm91al9mSEtHdlo0aW4yY2gtUDVQVXBCQVVFZnEyM2ZkR0JjMmhzY2JYcDBESlVpSDFic0RIeGNEa1RyQlFzWkNzZ3hrdnBndXNvMDM1SFJQYkVua0ZSM2YweFRybURxSC1UbS15dTlFaV9EZTE1NnltekR5aG5PYW91Ykx3OGRjSEczYk1QZ3FFQ0hTZTFseFVjUzJ5RTcwbWlGSFN6LUdZV1pnSnhMVUp0ZzQ3TF9keGkzelh6NmhfNWY1cEhIem1vLUs1cjhFd0VkUEF1aE9yV2piSTZjblRHbi1MTnRKbExrTzN5TTZxejJLODFGLURQUmVjZW02SW54RXdpNVg1UTM4dTZKVVNabHdtVDFtZ2pHcEc1cEdNbDdjRzBvcldoM0RLVTBXTERHYkRjNHd0a3ZyNmdGUXBNTkMzRUstVGlqRG04ckZDWFlHQ2VLc01rSEJoLTRaRHJsZDdhUm1UY1BpUDdScE1SY0t1d3BmSE9YV2dWeUM4OGtSc2Znc0pQNjQzSUUxNU4zX1RfX21jUFJLVFhDMEhlcmxQOWFJSXY0cG5ucHh4VWJSckdxdE9tT0syR25QXzZQV2NweGRpZDVMYmFGbks5ZGRnTm5KOHM1ZkJDUkFDcHJ5N2c3c1VHSXhYNFZoSEc2LTZuN0dOV0VoTl9CS0ttb0cwQnBYXzJSUGFQd1I2RWVtX24wRHl4SGpWQzZfZDJQckRuamZCLUVtS2kzNTlKVmM?oc=5",
-  "tries": 1,
+  "tries": 2,
   "tr": "Hicazi Demiryolu, Akabe Demiryolunun 7 kilometrelik aksamını çalmaya devam ediyor",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 2,
-  "neden": "Dolaylı ilişkili haber"
+  "neden": "Dolaylı ilişkili haber",
+  "v": "kapali"
  },
  {
   "id": "8d0bfc63177d",
@@ -215,6 +217,30 @@
   "v": "gecmiyor",
   "tr": "Akabe demiryolu hattının 7 kilometresinin çalınması ve davanın savcılığa götürülmesi",
   "descTr": "Al-Dustour - Ürdün Hicazi Demiryolu Şirketi bugün Çarşamba günü, Akabe Demiryolu Şirketi'nin üzerinde çalıştığı demiryolu hattının bazı kısımlarını etkileyen saldırı ve hırsızlık olaylarını takip ettiğini doğruladı.",
+  "kod": [],
+  "kat": "Güncel gelişme",
+  "yildiz": 1,
+  "neden": "Tema kodu bulunamadı, arşiv için saklandı"
+ },
+ {
+  "id": "1bbaf72a9733",
+  "title": "مؤسسة الخط الحديدي تدرس خيارات التعامل مع خط معان",
+  "desc": "صراحة نيوز - قال مدير عام مؤسسة الخط الحديدي الحجازي بالوكالة محمد القريوتي،الأربعاء، إن المؤسسة تدرس عدة خيارات للتعامل مع خط السكة الحديدية الممتد من معان ...",
+  "url": "https://www.sarahanews.net/1430573-%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85/",
+  "source": "صراحة نيوز",
+  "lang": "ar",
+  "date": "2026-12-29T23:27:00.000Z",
+  "found": "2026-12-30T17:42:20.415Z",
+  "topics": [
+   "haber"
+  ],
+  "countries": [
+   "JO"
+  ],
+  "no": 1443,
+  "tries": 1,
+  "tr": "Demiryolu Şirketi, Ma'an hattıyla ilgilenmek için seçenekler üzerinde çalışıyor",
+  "descTr": "Sarahah News - Hicazi Demiryolu Şirketi Genel Müdür Vekili Muhammad Al-Qaryouti Çarşamba günü yaptığı açıklamada, şirketin Ma'an'dan uzanan demiryolu hattıyla ilgilenmek için çeşitli seçenekler üzerinde çalıştığını söyledi...",
   "kod": [],
   "kat": "Güncel gelişme",
   "yildiz": 1,

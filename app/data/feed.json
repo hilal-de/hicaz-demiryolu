@@ -67,6 +67,38 @@
   "neden": "Dolaylı ilişkili haber"
  },
  {
+  "id": "701778adab0b",
+  "title": "تجاوزات صارخة في الخط الحجازي الأردني .. أين الرقابة؟",
+  "desc": "عمان جو- خاصتشير معلومات مرصودة في مؤسسة الخط الحديدي الحجازي الأردني إلى استمرار المدير العام بالوكالة بصفته رغم انتهاء المدة القانونية ...",
+  "url": "https://www.ammanjo.co/article/286174",
+  "source": "وكالة عمان جو الاخبارية",
+  "lang": "ar",
+  "date": "2026-12-30T16:00:00.000Z",
+  "found": "2026-12-31T13:34:19.745Z",
+  "topics": [
+   "haber"
+  ],
+  "countries": [
+   "JO"
+  ],
+  "no": 1452,
+  "q": [
+   "تشير معلومات مرصودة في مؤسسة الخط الحديدي الحجازي الأردني إلى استمرار المدير العام بالوكالة بصفته رغم انتهاء المدة القانونية لتكليفه بتاريخ 23/12/2026، في شبهة مخالفة صريحة لأحكام المادة (45/أ) من نظام إدارة الموارد البشرية في القطاع العام رقم (33) لسنة 2024 وتعديلاته، التي حددت سقف الوكالة بستة أشهر."
+  ],
+  "sum": "عمان جو- خاصتشير معلومات مرصودة في مؤسسة الخط الحديدي الحجازي الأردني إلى استمرار المدير العام بالوكالة بصفته رغم انتهاء المدة القانونية لتكليفه...",
+  "v": "okundu",
+  "tr": "Ürdün Hicazi hattında bariz ihlaller... Denetim nerede?",
+  "sumTr": "Amman Air - Ürdün Hicazi Demiryolu Şirketi'nde izlenen Özel Bilgiler, genel müdür vekilinin yasal görev süresinin dolmasına rağmen görevine devam ettiğini gösteriyor...",
+  "qTr": [
+   "Ürdün Hicazi Demiryolu İşletmesi nezdinde izlenen bilgiler, Genel Müdür Vekili'nin, 2024 tarihli (33) Sayılı Kamuda İnsan Kaynakları Yönetim Sistemi'nin (45/A) maddesi ve acentelik tavanını altı ay olarak belirleyen değişiklik hükümlerinin açık bir şekilde ihlal edildiği şüphesiyle, 23.12.2026 tarihinde görevlendirilmesine ilişkin yasal sürenin dolmasına rağmen görevine devam ettiğine işaret etmektedir."
+  ],
+  "descTr": "Amman Air - Ürdün Hicazi Demiryolu Şirketi'nde izlenen Özel Bilgiler, genel müdür vekilinin yasal sürenin dolmasına rağmen görevine devam ettiğini gösteriyor...",
+  "kod": [],
+  "kat": "Güncel gelişme",
+  "yildiz": 2,
+  "neden": "Dolaylı ilişkili haber"
+ },
+ {
   "id": "6d37edfdb094",
   "title": "القريوتي: صعوبة التضاريس وغياب المعدات يعيقان حماية بعض مناطق خط الحديد الحجازي",
   "desc": "",

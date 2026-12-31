@@ -17,7 +17,7 @@
   ],
   "no": 1451,
   "g": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQSnVPTlk1S0k5Y09MeXdMeE1vcmR3QzFjMGlEUnFRSUFjcElfYWxJNmllZTBwTmFmMHU1NnZta2JHLXdia0hqS2hGeFNTOHBVQl9hY3pJMEV5eGhUUEE1T0V5Vi16WjI5N3NpS3pVVVhpdEd5ZTlucEtGbW84QW1QU0h2WEppV3JuUTFfRHlZRUQwX3NldmxtQXI4a1lkbzJKRVBKS09OYzduZTdfZzdYQThxeTJiWGZ2R3lJWG93SVk5a3duSG1sR2k5VzhWb2RCTnFEajV5eDAwYUNFM0YzREY0TERpaUVlOVdDSXA2RzlFQ0lsX2F0SzJ2cjNaQlJHX2FVbXhBei1VVVBrejlVVTYycVhDWjR4djdlZ1FDSEFJdGlNTU9WZkEwV09jUXdoQ2J5UVVpVG9nNEpVSFJvT0JiMThCZHZ2eGlHaDRlUmszeTlpZEhkYWVPa05pb3RYZV9SY0czemtLS19LNlQ3YlRuTXhrOFB4R2tBSlNBUjJJdlV4SFk0cDZHOERQVllURDl2OHE2aVE2b2Z4aWxzR2FXMGdyYXV6ZXNBS1ZjUzVWejJOc0g5bnVFX2R6YUp4WlhKc3lRalVvTUJyMzd3MUJVNTJZMDM5XzAtUXJ2eEZETU41R0llSGVlS3V3UWg2cUFicWJhR0otVHlsRmYwSllsdElhaF9YQTYyMEd0cnJCQTNNRlRpbEJ5cF9oU2lKRHdBWXZzc2U4Zw?oc=5",
-  "tries": 1,
+  "tries": 2,
   "tr": "Ticaret ve bölgesel rekabet haritalarını yeniden çizen proje Hicaz Demiryolu'nu yeniden canlandırıyor",
   "kod": [
    "D1",
@@ -28,7 +28,8 @@
   "stage14": 1,
   "hat": "isletme",
   "yildiz": 3,
-  "neden": "Tarih anlatımı veya miras teması içeren haber"
+  "neden": "Tarih anlatımı veya miras teması içeren haber",
+  "v": "kapali"
  },
  {
   "id": "25d6c61cd2c4",
